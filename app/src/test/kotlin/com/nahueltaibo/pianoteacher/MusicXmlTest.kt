@@ -128,6 +128,8 @@ class MusicXmlTest {
         assertEquals(tooLong, problem(xml("", listOf("<forward><duration>1e300</duration></forward>" + quarter("C4"))).toByteArray()))
         val nowhere = "<attributes><divisions>1e-300</divisions></attributes><forward><duration>1e300</duration></forward><backup><duration>1e300</duration></backup>"
         assertEquals(tooLong, problem(xml("", listOf(nowhere + quarter("C4"))).toByteArray()))
+        val lost = "<attributes><divisions>1e-308</divisions></attributes><forward><duration>1e10</duration></forward><backup><duration>1e10</duration></backup><forward><duration>1</duration></forward>"
+        assertEquals("It’s too long.", problem(xml("", listOf(quarter("C4") + lost, "<attributes><divisions>1</divisions></attributes>" + quarter("C4"))).toByteArray()))
     }
 
     @Test fun `a piece with too many bar lines is refused`() {

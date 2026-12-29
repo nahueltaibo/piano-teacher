@@ -383,7 +383,7 @@ private class ScoreReader {
             if (n == 0 && length < sig.bar - 0.001) pickup = length
             at += length
             lines += length / sig.bar
-            if (at > MAX_BEATS || lines > MAX_BAR_LINES) throw BadScore("It’s too long.")
+            if (!(at <= MAX_BEATS && lines <= MAX_BAR_LINES)) throw BadScore("It’s too long.")
         }
         return Music(join(hands[0], Hand.RIGHT), join(hands[1], Hand.LEFT), tempo ?: 90.0, key ?: "C", sigs.ifEmpty { listOf(now) }, thousandths(pickup))
     }
