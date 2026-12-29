@@ -4,6 +4,7 @@ An Android app that teaches piano from sheet music. It listens to a real piano, 
 
 - `app/`: the app. `listen/` hears the piano, `music/` lays out the notes, `play/` judges what was played, `content/` reads the songs and lessons, `update/` installs new versions, `data/` keeps each player's progress, `ui/` has the screens.
 - `content/`: songs and lessons, and the tools that make them. See `content/README.md`.
+- `tools/listening/`: makes recordings of pianos and voices (`make.py`) and measures how well the app tells them apart (`bench.sh`). Run it after changing `NoteDetector`.
 - `poc/` (branch `poc`): the first test version.
 
 ## Build
