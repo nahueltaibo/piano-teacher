@@ -1,5 +1,10 @@
 package com.nahueltaibo.pianoteacher.ui
 
+import kotlin.math.min
+import androidx.compose.ui.unit.Density
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalConfiguration
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -62,6 +67,22 @@ val Music = FontFamily(Font(R.font.noto_music))
 
 /** The design has two sizes: tablet, 960 by 600, and phone, 854 by 384. */
 val LocalPhone = compositionLocalOf { false }
+internal const val PHONE_HEIGHT = 480
+
+/** How much larger than the design to draw, so that a screen of this size in dp is filled the way the design's is. */
+internal fun fit(width: Int, height: Int): Float =
+    if (height < PHONE_HEIGHT) min(width / 854f, height / 384f).coerceIn(0.8f, 1.2f) else min(width / 960f, height / 600f).coerceIn(0.8f, 1.8f)
+
+@Composable
+fun FitScreen(fontScale: Float, content: @Composable () -> Unit) {
+    val screen = LocalConfiguration.current
+    val scale = fit(screen.screenWidthDp, screen.screenHeightDp)
+    CompositionLocalProvider(
+        LocalDensity provides Density(LocalDensity.current.density * scale, fontScale),
+        LocalPhone provides (screen.screenHeightDp < PHONE_HEIGHT), content = content,
+    )
+}
+
 @Composable fun <T> pick(tablet: T, phone: T): T = if (LocalPhone.current) phone else tablet
 
 @Composable

@@ -2,6 +2,7 @@ package com.nahueltaibo.pianoteacher.play
 
 import com.nahueltaibo.pianoteacher.music.Piece
 import kotlin.math.abs
+import kotlin.math.max
 import kotlin.math.roundToInt
 
 enum class Mode { LEARN, PERFORM }
@@ -14,11 +15,11 @@ class Performance(val piece: Piece, val mode: Mode, var speed: Int) {
     companion object {
         /** C2 to C7: the family's piano, and all the microphone can tell apart. */
         val KEYS = 36..96
-        private const val WINDOW = 0.35 // seconds either side of the line in Perform mode
+        private const val EARLY = 0.2 // seconds before the line that still count as on time
+        private const val WINDOW = 0.35 // seconds after the line that still count in Perform mode
         private const val DECIDING = 0.2 // a microphone needs this long to tell which note it heard
         private const val ON_TIME = 0.15
         private const val ECHO = 0.15
-        private const val EARLY = 1.05 // beats; anything played sooner is ignored
         private const val LATE_CREDIT = 0.6
     }
 
@@ -36,6 +37,7 @@ class Performance(val piece: Piece, val mode: Mode, var speed: Int) {
     private val credit = DoubleArray(piece.notes.size)
     private var target = 0
     private var clock = 0.0
+    private var waitingSince = 0.0
     private var lastKeys = emptySet<Int>()
     private var lastAt = -10.0
 
@@ -63,11 +65,13 @@ class Performance(val piece: Piece, val mode: Mode, var speed: Int) {
     fun advance(seconds: Double) {
         clock += seconds
         var next = pos + seconds * perSecond
+        val waited = waiting
         waiting = false
         if (mode == Mode.LEARN) {
             if (target < piece.steps.size && next >= piece.steps[target].beat) {
                 next = piece.steps[target].beat
                 waiting = true
+                if (!waited) waitingSince = clock
             }
         } else {
             while (target < piece.steps.size && next > piece.steps[target].beat + (WINDOW + DECIDING) * perSecond) {
@@ -78,16 +82,28 @@ class Performance(val piece: Piece, val mode: Mode, var speed: Int) {
         pos = next.coerceAtMost(finish)
     }
 
-    /** @param ago seconds since the keys were struck. */
-    fun heard(keys: IntArray, ago: Double = 0.0) {
+    /**
+     * @param ago seconds since the keys were struck.
+     * @return the keys that were right, and played on time.
+     */
+    fun heard(keys: IntArray, ago: Double = 0.0): Set<Int> {
+        val before = marks.copyOf()
+        judge(keys, ago)
+        return marks.indices.filter { marks[it] != before[it] }.map(::midi).toSet()
+    }
+
+    private fun judge(keys: IntArray, ago: Double) {
         if (keys.isEmpty() || done) return
         // One strike can be reported twice, or arrive again once the step it belongs to is finished.
         if (clock - lastAt < ECHO && keys.all { it in lastKeys }) return
-        if (mode == Mode.LEARN) learn(keys) else perform(keys, pos - ago * perSecond)
+        if (mode == Mode.LEARN) learn(keys, ago) else perform(keys, pos - ago * perSecond)
     }
 
-    private fun learn(keys: IntArray) {
-        if (target >= piece.steps.size || piece.steps[target].beat - pos > EARLY) return
+    private fun learn(keys: IntArray, ago: Double) {
+        if (target >= piece.steps.size) return
+        // Once the piece waits, the line has stood still for a while already.
+        val struck = pos - max(0.0, if (waiting) ago - (clock - waitingSince) else ago) * perSecond
+        if (piece.steps[target].beat - struck > EARLY * perSecond + 1e-6) return
         val hit = open(target).filter { midi(it) in keys }
         if (hit.isEmpty()) {
             slipped[target] = true
@@ -105,10 +121,11 @@ class Performance(val piece: Piece, val mode: Mode, var speed: Int) {
     }
 
     private fun perform(keys: IntArray, at: Double) {
-        val reach = WINDOW * perSecond
+        val from = at - WINDOW * perSecond
+        val to = at + EARLY * perSecond
         for (key in keys) {
-            val step = (target until piece.steps.size).asSequence().takeWhile { piece.steps[it].beat <= at + reach }
-                .filter { s -> abs(piece.steps[s].beat - at) <= reach && open(s).any { midi(it) == key } }
+            val step = (target until piece.steps.size).asSequence().takeWhile { piece.steps[it].beat <= to }
+                .filter { s -> piece.steps[s].beat >= from && open(s).any { midi(it) == key } }
                 .minByOrNull { abs(piece.steps[it].beat - at) } ?: continue
             val late = abs(piece.steps[step].beat - at) / perSecond
             open(step).filter { midi(it) == key }.forEach {

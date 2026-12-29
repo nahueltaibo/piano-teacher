@@ -57,6 +57,37 @@ class PerformanceTest {
         assertTrue(p.waiting); assertFalse(p.wrong)
     }
 
+    @Test fun `a right key played ahead of time does not count in learn mode`() {
+        for (early in listOf(0.9, 0.5, 0.3)) {
+            val p = learn("C4 D4"); p.run(3.0); p.heard(intArrayOf(60)); p.run(1 - early)
+            assertEquals(emptySet<Int>(), p.heard(intArrayOf(62)))
+            assertEquals("$early early", AHEAD, p.marks[1])
+            p.run(2.0); assertTrue(p.waiting); assertFalse(p.wrong)
+            assertEquals(setOf(62), p.heard(intArrayOf(62))); assertEquals(GOOD, p.marks[1])
+        }
+    }
+
+    @Test fun `a hair early is on time`() {
+        val p = learn("C4 D4"); p.run(3.0); p.heard(intArrayOf(60)); p.run(0.85); p.heard(intArrayOf(62)); assertEquals(GOOD, p.marks[1])
+    }
+
+    @Test fun `on time is measured in seconds, however fast the piece goes`() {
+        val p = Performance(piece(line("C4 D4")), Mode.LEARN, 40); p.run(6.0); p.heard(intArrayOf(60)); p.run(2.0)
+        assertEquals("half a second early", emptySet<Int>(), p.heard(intArrayOf(62)))
+    }
+
+    @Test fun `learn mode goes by when the key was struck, not when it was recognised`() {
+        fun struck(early: Double): Mark {
+            val p = learn("C4 D4"); p.run(3.0); p.heard(intArrayOf(60)); p.run(1.0 - early + 0.3); p.heard(intArrayOf(62), 0.3); return p.marks[1]
+        }
+        assertEquals(AHEAD, struck(0.4)); assertEquals(GOOD, struck(0.1)); assertEquals(GOOD, struck(-1.0))
+    }
+
+    @Test fun `perform mode does not take a note ahead of time`() {
+        fun play(early: Double) = Performance(piece(line("C4")), Mode.PERFORM, 100).run { run(4.0 - early); heard(intArrayOf(60)); marks[0] }
+        assertEquals(AHEAD, play(0.3)); assertEquals(GOOD, play(0.1))
+    }
+
     @Test fun `perform mode never waits and misses what is not played`() {
         val p = Performance(piece(line("C4 D4")), Mode.PERFORM, 100); p.run(7.0)
         assertTrue(p.done); assertEquals(listOf(MISSED, MISSED), p.marks.toList()); assertEquals(0, p.percent)

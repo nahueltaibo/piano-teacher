@@ -8,7 +8,6 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.test.assertIsDisplayed
@@ -37,7 +36,7 @@ import java.io.File
 import java.time.LocalDate
 
 /** Draws every screen with real content. Run with -Pshots=<folder> to save the pictures. */
-abstract class ScreensTest(private val phone: Boolean) {
+abstract class ScreensTest(private val phone: Boolean, private val size: String = if (phone) "Phone" else "") {
     @get:Rule val rule = createComposeRule()
     private val context = ApplicationProvider.getApplicationContext<Context>()
     private val today = LocalDate.of(2026, 12, 31)
@@ -57,19 +56,21 @@ abstract class ScreensTest(private val phone: Boolean) {
 
     private lateinit var view: View
     private fun shoot(name: String, content: @Composable () -> Unit) {
-        rule.setContent { view = LocalView.current; CompositionLocalProvider(LocalPhone provides phone) { Box(Modifier.fillMaxSize().background(Felt)) { content() } } }
+        rule.setContent { view = LocalView.current; FitScreen(1f) { Box(Modifier.fillMaxSize().background(Felt)) { content() } } }
         save(name)
     }
 
     private fun save(name: String) {
         val folder = System.getProperty("shots").orEmpty().ifEmpty { return }
         File(folder).mkdirs()
-        File(folder, name + (if (phone) "Phone" else "") + ".png").outputStream().use { out ->
+        File(folder, name + size + ".png").outputStream().use { out ->
             val picture = Bitmap.createBitmap(view.width, view.height, Bitmap.Config.ARGB_8888)
             rule.runOnIdle { view.draw(Canvas(picture)) }
             picture.compress(Bitmap.CompressFormat.PNG, 100, out)
         }
     }
+
+    @Test fun `each screen size gets the layout it fits`() = shoot("Fit") { assertEquals(phone, LocalPhone.current) }
 
     @Test fun who() { family(); app.who(); shoot("Main") { WhoScreen(app) }; rule.onNodeWithText("Leo").performClick(); assertEquals("Leo", app.profile?.name) }
     @Test fun nobodyYet() { shoot("MainEmpty") { WhoScreen(app) } }
@@ -139,3 +140,7 @@ class TabletScreensTest : ScreensTest(phone = false)
 @RunWith(RobolectricTestRunner::class)
 @Config(sdk = [34], qualifiers = "w854dp-h384dp-land-mdpi")
 class PhoneScreensTest : ScreensTest(phone = true)
+
+@RunWith(RobolectricTestRunner::class)
+@Config(sdk = [34], qualifiers = "w1333dp-h800dp-land-mdpi")
+class LargeTabletScreensTest : ScreensTest(phone = false, size = "Large")

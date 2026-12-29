@@ -91,12 +91,10 @@ class MainActivity : ComponentActivity() {
 
 @Composable
 fun Root(app: AppState, piano: Piano, askForMic: (Boolean) -> Unit, close: () -> Unit) {
-    val density = LocalDensity.current
     // The screens fill the display exactly, so very large text settings would push things off it.
-    CompositionLocalProvider(LocalDensity provides Density(density.density, density.fontScale.coerceIn(1f, 1.1f))) {
+    FitScreen(LocalDensity.current.fontScale.coerceIn(1f, 1.1f)) {
         Box(Modifier.fillMaxSize().background(Felt).imePadding()) {
-            val phone = LocalConfiguration.current.screenHeightDp < 480
-            CompositionLocalProvider(LocalPhone provides phone) {
+            Box(Modifier.fillMaxSize()) {
                 BackHandler { if (!app.back()) close() }
                 val screen = app.screen
                 key(screen) {

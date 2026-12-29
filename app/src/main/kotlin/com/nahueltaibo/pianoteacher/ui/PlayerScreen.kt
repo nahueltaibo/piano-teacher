@@ -73,9 +73,7 @@ class Session(val engraving: Engraving, mode: Mode, speed: Int) {
     fun heard(keys: IntArray, ago: Double) {
         lastPlayed = clock
         if (!running || performance.done) return
-        val before = performance.wanted
-        performance.heard(keys, ago)
-        val hit = before intersect keys.toSet()
+        val hit = performance.heard(keys, ago)
         if (hit.isNotEmpty()) { right = hit; rightUntil = clock + 0.35 }
         show()
     }
