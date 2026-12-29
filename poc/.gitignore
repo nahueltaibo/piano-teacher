@@ -1,0 +1,7 @@
+build/
+*.apk
+*.keystore
+bench/out/
+bench/wav/
+bench/wav2/
+bench/shots/
