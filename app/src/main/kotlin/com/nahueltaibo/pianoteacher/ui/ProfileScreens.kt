@@ -123,6 +123,10 @@ fun ProfilesScreen(app: AppState, selected: Long) = Column(Modifier.fillMaxSize(
                 Modifier.fillMaxWidth().press(onClick = app::addProfile).height(height).background(Pale).padding(horizontal = pick(21, 18).dp),
                 Arrangement.spacedBy(pick(22, 18).dp), Alignment.CenterVertically,
             ) { Icon(PLUS, 24.dp, Ink, stroke = 2.4f); Txt("Add player", pick(20, 17), weight = 600) }
+            Row(
+                Modifier.fillMaxWidth().press { app.open(Screen.Folder) }.height(height).background(Pale).padding(horizontal = pick(21, 18).dp),
+                Arrangement.spacedBy(pick(22, 18).dp), Alignment.CenterVertically,
+            ) { Icon(FOLDER, 24.dp, Ink, stroke = 2.4f); Txt("Song folder", pick(20, 17), weight = 600) }
         }
         Box(Modifier.weight(1f).fillMaxHeight().background(White, RoundedCornerShape(14.dp)).padding(pick(30, 22).dp, pick(28, 18).dp)) {
             key(cur.id) {

@@ -3,6 +3,8 @@ package com.nahueltaibo.pianoteacher
 import android.content.Context
 import androidx.test.core.app.ApplicationProvider
 import com.nahueltaibo.pianoteacher.content.PieceRef
+import com.nahueltaibo.pianoteacher.content.ownSongs
+import com.nahueltaibo.pianoteacher.content.readScore
 import com.nahueltaibo.pianoteacher.data.Store
 import com.nahueltaibo.pianoteacher.play.Mode
 import com.nahueltaibo.pianoteacher.ui.todayText
@@ -78,6 +80,21 @@ class AppStateTest {
         player("Ana"); app.changeSpeed(60); app.playSong("ode-to-joy", "Melody"); play(90)
         player("Leo"); assertEquals(0, app.progress.xp); assertEquals(80, app.speed)
         app.choose(app.profiles.first()); assertEquals(60, app.speed); assertTrue(app.progress.xp > 0)
+    }
+
+    @Test fun `own songs can change while one is played`() {
+        fun tune(level: Int) = ownSongs(listOf("a.xml" to readScore("a.xml", scoreXml(title = "Test Tune", tags = mapOf("level" to "$level")).byteInputStream())!!)).songs
+        player("Ana"); app.useSongs(tune(9))
+        val song = app.library.songs.single { it.own }
+        val piece = PieceRef.OfSong(song.id, "Original")
+        app.open(Screen.SongPage(song.id)); app.playSong(song.id, "Original")
+        app.useSongs(emptyList())
+        assertEquals("Test Tune", app.title(piece)); assertEquals(9, app.library.version(piece)?.level)
+        val r = play(100) as Screen.Results
+        assertEquals("Test Tune", r.title); assertEquals(72, r.xp)
+        assertFalse(app.has(piece)); assertTrue(app.back()); assertEquals(Screen.SongPage(song.id), app.screen)
+        app.choose(app.profiles.last()); assertEquals(100, app.progress.best(piece))
+        app.useSongs(tune(3)); assertTrue(app.has(piece)); assertEquals(100, app.progress.best(piece))
     }
 
     @Test fun `new players get an animal nobody uses`() {

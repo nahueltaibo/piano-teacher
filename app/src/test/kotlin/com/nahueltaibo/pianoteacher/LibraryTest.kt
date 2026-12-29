@@ -61,11 +61,6 @@ class LibraryTest {
     }
 
     companion object {
-        val library by lazy { Library.load(FileFiles(File("../content"))) }
+        val library by lazy { Library.load { File("../content", it).takeIf { it.exists() }?.readText() } }
     }
-}
-
-class FileFiles(private val root: File) : ContentFiles {
-    override fun read(path: String) = File(root, path).takeIf { it.exists() }?.readText()
-    override fun list(folder: String) = File(root, folder).list()?.toList().orEmpty()
 }

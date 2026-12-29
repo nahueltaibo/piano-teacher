@@ -13,7 +13,7 @@ abstract class PackContent @Inject constructor(private val files: FileSystemOper
     @TaskAction fun pack() { files.sync { from(content.asFileTree); into(packed) } }
 }
 val packContent = tasks.register<PackContent>("packContent") {
-    content.from(fileTree(rootProject.file("content")) { include("catalog.json", "lessons.json", "CREDITS.md", "songs/*.json", "private-songs/*.json") })
+    content.from(fileTree(rootProject.file("content")) { include("catalog.json", "lessons.json", "CREDITS.md", "songs/*.json") })
 }
 androidComponents.onVariants { it.sources.assets?.addGeneratedSourceDirectory(packContent, PackContent::packed) }
 

@@ -1,4 +1,4 @@
-"""Shared by build.py and add_score.py: reading MIDI, spelling notes, difficulty, and writing song files."""
+"""Used by build.py: reading MIDI, spelling notes, difficulty and song summaries."""
 import json, os, re, statistics as st
 import mido
 from notation import pitch
@@ -119,19 +119,3 @@ def summary(v):
 
 def dump(path, data, **k):
     with open(path, 'w', encoding='utf8') as f: json.dump(data, f, ensure_ascii=False, **k)
-
-
-def write_song(out, info, versions):
-    """Adds or replaces versions of one song in out/songs and out/catalog.json."""
-    os.makedirs(out + '/songs', exist_ok=True)
-    path, cat = f"{out}/songs/{info['id']}.json", out + '/catalog.json'
-    old = json.load(open(path, encoding='utf8'))['versions'] if os.path.exists(path) else []
-    names = {v['name'] for v in versions}
-    allv = sorted([v for v in old if v['name'] not in names] + [{k: x for k, x in v.items() if x is not None} for v in versions],
-                  key=lambda v: (v['level'], ORDER.index(v['name']) if v['name'] in ORDER else 9))
-    dump(path, {**{k: info[k] for k in ('id', 'title', 'composer', 'year')}, 'versions': allv}, separators=(',', ':'))
-    songs = json.load(open(cat, encoding='utf8'))['songs'] if os.path.exists(cat) else []
-    entry = {**info, 'versions': [summary(v) for v in allv]}
-    songs = [s for s in songs if s['id'] != info['id']] + [entry]
-    dump(cat, dict(songs=sorted(songs, key=lambda s: (s['versions'][0]['level'], s['title']))), indent=1)
-    return entry
