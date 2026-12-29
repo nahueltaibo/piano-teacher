@@ -24,8 +24,11 @@ android {
         applicationId = "com.nahueltaibo.pianoteacher"
         minSdk = 26
         targetSdk = 35
-        versionCode = 2
-        versionName = "1.0.1"
+        // The release workflow passes both.
+        versionCode = providers.gradleProperty("versionCode").orNull?.toInt() ?: 2
+        versionName = providers.gradleProperty("versionName").orNull ?: "1.0.1"
+        val feed = providers.gradleProperty("updateFeed").orNull ?: "https://api.github.com/repos/nahueltaibo/piano-teacher/releases/latest"
+        buildConfigField("String", "UPDATE_FEED", "\"$feed\"")
     }
     signingConfigs {
         // One key for every build, so a new version installs over the old one and keeps everyone's progress.
@@ -45,7 +48,7 @@ android {
             signingConfig = signingConfigs.getByName("debug")
         }
     }
-    buildFeatures { compose = true }
+    buildFeatures { compose = true; buildConfig = true }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17

@@ -131,6 +131,7 @@ const val PLUG = "M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0zM12 17v4"
 const val MIC = "M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0v-5a3 3 0 0 1 3-3zM5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3"
 const val BACK = "M15 5l-7 7 7 7"
 const val PLUS = "M12 5v14M5 12h14"
+const val CLOSE = "M6 6l12 12M18 6L6 18"
 
 @Composable
 fun Stars(count: Int, size: Dp, off: Color, modifier: Modifier = Modifier, on: Color = Yellow, gap: Dp = 2.dp) =

@@ -8,6 +8,8 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.test.assertIsDisplayed
@@ -26,6 +28,10 @@ import com.nahueltaibo.pianoteacher.listen.Piano
 import com.nahueltaibo.pianoteacher.music.Engraving
 import com.nahueltaibo.pianoteacher.play.Mark
 import com.nahueltaibo.pianoteacher.play.Mode
+import com.nahueltaibo.pianoteacher.update.ReleaseHttp
+import com.nahueltaibo.pianoteacher.update.Updater
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
 import org.junit.Assert.*
 import org.junit.Rule
 import org.junit.Test
@@ -74,6 +80,29 @@ abstract class ScreensTest(private val phone: Boolean, private val size: String 
 
     @Test fun who() { family(); app.who(); shoot("Main") { WhoScreen(app) }; rule.onNodeWithText("Leo").performClick(); assertEquals("Leo", app.profile?.name) }
     @Test fun nobodyYet() { shoot("MainEmpty") { WhoScreen(app) } }
+    /** An updater that found a newer version. */
+    private fun updater(problem: String? = null) = Updater(1, "1.0.1", "", object : ReleaseHttp {
+        override suspend fun text(url: String) = """{"tag_name":"v1.1.7","assets":[{"name":"a.apk","browser_download_url":"https://example.com/a.apk"}]}"""
+        override suspend fun download(url: String, file: File, progress: (Float) -> Unit) {}
+    }, { problem }, File(""), CoroutineScope(Dispatchers.Unconfined))
+
+    @Test fun updateOffer() {
+        family(); app.who()
+        val updates = updater("Allow Piano teacher to install apps, then try again.").apply { check() }
+        shoot("Update") { Box { WhoScreen(app); UpdateOffer(updates, Modifier.align(Alignment.BottomCenter)) } }
+        rule.onNodeWithText("Update").performClick()
+        rule.onNodeWithText("Try again").assertIsDisplayed()
+        save("UpdateProblem")
+        rule.onNodeWithContentDescription("Not now").performClick()
+        rule.onNodeWithText("Try again").assertDoesNotExist()
+    }
+    @Test fun profilesWithVersion() {
+        family()
+        shoot("ProfilesVersion") { CompositionLocalProvider(LocalUpdater provides updater()) { ProfilesScreen(app, app.profiles[0].id) } }
+        rule.onNodeWithText("Version 1.0.1").assertIsDisplayed()
+        rule.onNodeWithText("Check for updates").performClick()
+        rule.onNodeWithText("Version 1.1.7 is ready to install.").assertIsDisplayed()
+    }
     @Test fun profiles() { family(); shoot("Profiles") { ProfilesScreen(app, app.profiles[0].id) } }
     @Test fun lessons() { family(); shoot("Home") { LessonsScreen(app, piano) } }
     @Test fun lessonsAtTheStart() { family(1); shoot("HomeStart") { LessonsScreen(app, piano) } }

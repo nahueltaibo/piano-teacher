@@ -107,9 +107,10 @@ private fun PersonKey(modifier: Modifier, fill: Color, name: String, below: Stri
 fun ProfilesScreen(app: AppState, selected: Long) = Column(Modifier.fillMaxSize()) {
     val cur = app.profiles.find { it.id == selected } ?: return@Column
     val pad = pick(28, 24).dp
-    Row(Modifier.height(pick(92, 60).dp).padding(horizontal = pad), Arrangement.spacedBy(6.dp), Alignment.CenterVertically) {
+    Row(Modifier.fillMaxWidth().height(pick(92, 60).dp).padding(horizontal = pad), Arrangement.spacedBy(6.dp), Alignment.CenterVertically) {
         Box(Modifier.offset(x = (-12).dp).press(CircleShape, "Back to who’s playing") { app.who() }.size(44.dp), contentAlignment = Alignment.Center) { Icon(BACK, 22.dp, Ink, stroke = 2.4f) }
         Txt("Manage profiles", pick(36, 24), Modifier.offset(x = (-12).dp), weight = 700)
+        LocalUpdater.current?.let { VersionLine(it, Modifier.weight(1f)) }
     }
     Row(Modifier.weight(1f).padding(start = pad, end = pad, bottom = pick(28, 16).dp), Arrangement.spacedBy(pick(28, 20).dp)) {
         Column(Modifier.width(pick(330, 280).dp).verticalScroll(rememberScrollState()), Arrangement.spacedBy(pick(6, 4).dp)) {
