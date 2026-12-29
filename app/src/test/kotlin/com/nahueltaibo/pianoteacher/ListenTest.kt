@@ -38,6 +38,29 @@ class ListenTest {
         assertEquals(listOf(60, 64, 67), hear(60, 64, 67))
     }
 
+    @Test fun `a voice sliding past the right note is not a key`() {
+        // Speech never holds a pitch: this one rises or falls three semitones in half a second, through middle C.
+        for (glide in listOf(-6.0, 6.0)) assertEquals(emptyList<Int>(), listen(60) { t -> voice(60 - glide * 0.1 + glide * t.coerceAtMost(0.5), t) })
+    }
+
+    @Test fun `a voice between two keys is not a key`() = assertEquals(emptyList<Int>(), listen(60) { t -> voice(60.35, t) })
+
+    private var phase = 0.0
+    private fun voice(pitch: Double, t: Double): Double {
+        phase += 2 * PI * 440 * 2.0.pow((pitch - 69) / 12) / NoteDetector.RATE
+        return (1..12).sumOf { h -> 0.05 / h * sin(phase * h) } * min(1.0, t / 0.01) * ((0.6 - t) / 0.1).coerceIn(0.0, 1.0)
+    }
+
+    private fun listen(expected: Int, sound: (Double) -> Double): List<Int> {
+        val out = sortedSetOf<Int>(); phase = 0.0
+        val d = NoteDetector { m, _, _, _ -> out += m.toList() }
+        d.setExpected(expected)
+        val rate = NoteDetector.RATE; val noise = java.util.Random(1)
+        val x = FloatArray(rate * 2) { i -> val t = i / rate.toDouble() - 0.5; (noise.nextGaussian() * 0.0003 + if (t > 0) sound(t) else 0.0).toFloat() }
+        d.feed(x, x.size)
+        return out.toList()
+    }
+
     private fun hear(vararg midi: Int): List<Int> {
         val out = sortedSetOf<Int>()
         val d = NoteDetector { m, _, _, _ -> out += m.toList() }

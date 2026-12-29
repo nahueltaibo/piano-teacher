@@ -11,6 +11,7 @@ import java.util.List;
  * 2. The spectrum just after the strike, minus the spectrum just before it, leaves only the new notes
  *    (notes still ringing cancel out).
  * 3. That difference is explained as a mix of per-note harmonic templates (non-negative fit).
+ * 4. Each note found has to behave like a piano key: in tune, and holding its pitch. A voice slides.
  *
  * The notes the player is meant to play get a lower bar, because we only have to confirm them.
  */
@@ -24,6 +25,8 @@ final class NoteDetector {
     }
 
     private static final int HOP = 512, FLUX_N = 1024, WIN = 4096, FFT_N = 8192, RING = 1 << 15;
+    private static final int LATER = 1536, STEP = 128; // the pitch is measured twice, this far apart, from two spectra a step apart
+    private static final int WAIT = HOP / 2 + LATER + STEP + WIN;
     private static final float BIN_HZ = (float) RATE / FFT_N;
     private static final int B0 = (int) (90 / BIN_HZ), B1 = (int) (5000 / BIN_HZ);
 
@@ -32,6 +35,7 @@ final class NoteDetector {
     float fluxMargin = 6f;         // how far a strike must stand out
     float openThreshold = 0.35f;   // share of the strongest note needed for an unexpected note
     float expectedThreshold = 0.14f;
+    float maxDrift = 7, maxDetune = 20, chordLeeway = 2.5f; // cents, a hundredth of a semitone. Voices drift by about 35, pianos by 1 or 2.
 
     private final Listener listener;
     private final float[] ring = new float[RING];
@@ -105,7 +109,7 @@ final class NoteDetector {
         lastLastFlux = lastFlux;
         lastFlux = flux;
 
-        while (!pending.isEmpty() && total >= pending.get(0) + WIN + HOP) analyse(pending.remove(0));
+        while (!pending.isEmpty() && total >= pending.get(0) + WAIT) analyse(pending.remove(0));
     }
 
     private void analyse(long onset) {
@@ -153,6 +157,8 @@ final class NoteDetector {
             on[best] = true;
             count++;
         }
+        count -= dropVoices(on, onset + HOP / 2);
+        if (count == 0) return;
         int[] notes = new int[count];
         float[] str = new float[count];
         int n = 0;
@@ -170,6 +176,72 @@ final class NoteDetector {
         reported = notes;
         reportedAt = onset;
         listener.onNotes(notes, str, onset, total);
+    }
+
+    /** Turns off the notes that don't hold a piano key's pitch. @return how many. */
+    private int dropVoices(boolean[] on, long start) {
+        double[][] was = pitches(on, start), is = pitches(on, start + LATER);
+        double[] off = new double[on.length]; // how far from a key's pitch each note is: 1 is the limit
+        int keys = 0, voices = 0, dropped = 0;
+        for (int i = 0; i < on.length; i++) {
+            if (!on[i]) continue;
+            double[] detune = new double[HARMONICS], drift = new double[HARMONICS], weight = new double[HARMONICS];
+            for (int h = 0; h < HARMONICS; h++) {
+                double[] a = was[i * HARMONICS + h], b = is[i * HARMONICS + h];
+                if (a == null) continue;
+                detune[h] = Math.abs(cents(a[0], hz(i + LOW) * (h + 1)));
+                drift[h] = Math.abs(cents(b[0], a[0]));
+                weight[h] = Math.sqrt(a[1]);
+            }
+            off[i] = Math.max(median(drift, weight) / maxDrift, median(detune, weight) / maxDetune);
+            if (off[i] <= 1) keys++; else voices++;
+        }
+        // The notes of a chord blur each other a little, so the clear ones vouch for the rest.
+        double limit = keys > 0 && keys >= voices ? chordLeeway : 1;
+        for (int i = 0; i < on.length; i++) if (on[i] && off[i] > limit) { on[i] = false; dropped++; }
+        return dropped;
+    }
+
+    private static final int HARMONICS = 8;
+
+    /** The exact {frequency, loudness} of each harmonic of the notes that are on, or null outside the range that's useful. */
+    private double[][] pitches(boolean[] on, long start) {
+        double[][] out = new double[on.length * HARMONICS][];
+        transform(start);
+        float[] re0 = re.clone(), im0 = im.clone();
+        transform(start + STEP);
+        for (int i = 0; i < on.length; i++) for (int h = 1; on[i] && h <= HARMONICS; h++) {
+            double f = hz(i + LOW) * h * Math.sqrt(1 + stretch(i + LOW) * h * h);
+            if (f < 120 || f > 4000) continue;
+            int best = 0;
+            double loudest = -1;
+            for (int k = (int) Math.round(f * 0.965 / BIN_HZ); k <= Math.round(f * 1.035 / BIN_HZ); k++) {
+                double m = Math.hypot(re0[k], im0[k]);
+                if (m > loudest) { loudest = m; best = k; }
+            }
+            // How far the phase turned in one step gives the frequency much more finely than the spectrum's bins do.
+            double turn = 2 * Math.PI * best * STEP / FFT_N;
+            double extra = Math.atan2(im[best], re[best]) - Math.atan2(im0[best], re0[best]) - turn;
+            extra -= 2 * Math.PI * Math.rint(extra / (2 * Math.PI));
+            out[i * HARMONICS + h - 1] = new double[]{(turn + extra) / STEP * RATE / (2 * Math.PI), loudest};
+        }
+        return out;
+    }
+
+    private static double cents(double f, double than) { return f <= 0 ? 1200 : 1200 * Math.log(f / than) / Math.log(2); }
+
+    /** The value that half of the weight lies below. */
+    private static double median(double[] values, double[] weights) {
+        double total = 0, sum = 0;
+        for (double w : weights) total += w;
+        boolean[] used = new boolean[values.length];
+        while (true) {
+            int least = -1;
+            for (int i = 0; i < values.length; i++) if (!used[i] && (least < 0 || values[i] < values[least])) least = i;
+            used[least] = true;
+            sum += weights[least];
+            if (sum >= total / 2) return values[least];
+        }
     }
 
     /** A louder, unexpected note a semitone or tone away means this one is probably just its shadow. */
@@ -215,11 +287,18 @@ final class NoteDetector {
 
     private static double hz(int midi) { return 440 * Math.pow(2, (midi - 69) / 12.0); }
 
-    private float[] spectrum(long start) {
+    /** How much sharper than a multiple of its pitch a string's harmonics run. */
+    private static double stretch(int midi) { return 0.0002 * Math.pow(2, (midi - 60) / 12.0); }
+
+    private void transform(long start) {
         Arrays.fill(re, 0);
         Arrays.fill(im, 0);
         for (int i = 0; i < WIN; i++) re[i] = ring[(int) ((start + i) & (RING - 1))] * win[i];
         fft.run(re, im);
+    }
+
+    private float[] spectrum(long start) {
+        transform(start);
         float[] out = new float[B1 - B0];
         for (int k = B0; k < B1; k++) out[k - B0] = (float) Math.hypot(re[k], im[k]);
         return out;
@@ -252,7 +331,7 @@ final class NoteDetector {
 
     private static float[] template(int midi) {
         double f0 = 440 * Math.pow(2, (midi - 69) / 12.0);
-        double b = 0.0002 * Math.pow(2, (midi - 60) / 12.0); // strings run sharp in high harmonics
+        double b = stretch(midi);
         float[] t = new float[B1 - B0];
         double width = 1.7 * RATE / WIN;
         for (int h = 1; h <= 20; h++) {
