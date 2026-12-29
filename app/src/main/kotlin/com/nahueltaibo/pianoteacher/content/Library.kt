@@ -7,6 +7,7 @@ import com.nahueltaibo.pianoteacher.music.Piece
 import com.nahueltaibo.pianoteacher.music.TimeSig
 import com.nahueltaibo.pianoteacher.music.pitch
 import java.text.Normalizer
+import kotlin.math.abs
 import org.json.JSONArray
 import org.json.JSONObject
 
@@ -30,8 +31,9 @@ sealed interface PieceRef {
 
 data class Version(val name: String, val level: Int, val hands: Int, val opensAt: Int, val fits: Boolean)
 
-class Song(val id: String, val title: String, val composer: String, val heardIn: List<String>, val subjects: List<String>, val versions: List<Version>, val folder: String) {
-    val byline = composer + heardIn.firstOrNull()?.let { ", heard in ${it.substringBefore(" (")}" }.orEmpty()
+class Song(val id: String, val title: String, val composer: String, val heardIn: List<String>, val subjects: List<String>, val versions: List<Version>, val own: Boolean = false) {
+    val byline = composer + heardIn.firstOrNull()?.let { (if (composer.isEmpty()) "Heard in " else ", heard in ") + it.substringBefore(" (") }.orEmpty()
+    internal val sorting = plain(title)
     internal val searchable = plain("$title $composer ${heardIn.joinToString(" ")}")
 }
 
@@ -46,17 +48,18 @@ data class SongFilter(val query: String = "", val subject: String? = null, val l
 
 class SongRow(val song: Song, val versions: List<Version>) { val opensAt = versions.minOf { it.opensAt } }
 
-interface ContentFiles {
+fun interface ContentFiles {
     fun read(path: String): String?
-    fun list(folder: String): List<String>
 }
 
 class AssetFiles(private val assets: AssetManager) : ContentFiles {
     override fun read(path: String) = runCatching { assets.open(path).bufferedReader().use { it.readText() } }.getOrNull()
-    override fun list(folder: String) = assets.list(folder)?.toList().orEmpty()
 }
 
-class Library(val songs: List<Song>, val units: List<LessonUnit>, private val drills: Map<PieceRef.Drill, JSONObject>, private val files: ContentFiles) {
+class Library(
+    val songs: List<Song>, val units: List<LessonUnit>, private val drills: Map<PieceRef.Drill, JSONObject>, private val files: ContentFiles,
+    private val own: Map<PieceRef.OfSong, Music> = emptyMap(),
+) {
     val lessons = units.flatMap { it.lessons }
     private val byId = songs.associateBy { it.id }
     private val opened = songs.flatMap { it.versions }.groupingBy { it.opensAt }.eachCount()
@@ -66,13 +69,28 @@ class Library(val songs: List<Song>, val units: List<LessonUnit>, private val dr
     fun version(ref: PieceRef) = (ref as? PieceRef.OfSong)?.let { r -> song(r.song)?.versions?.find { it.name == r.version } }
     fun credits() = files.read("CREDITS.md").orEmpty()
 
+    /** This library with [added] as the family's own songs, in place of any it had. */
+    fun with(added: List<OwnSong>): Library {
+        val ours = songs.filter { !it.own }
+        // Their versions open when others of that level do.
+        val usual = ours.flatMap { it.versions }.groupBy { it.level }.mapValues { e -> e.value.map { it.opensAt }.sorted().let { it[it.size / 2] } }
+        fun opensAt(level: Int) = usual.minByOrNull { abs(it.key - level) }?.value ?: 1
+        val theirs = added.map { s ->
+            Song(s.id, s.title, s.composer, s.heardIn, s.subjects, s.versions.map { Version(it.name, it.level, it.hands, opensAt(it.level), it.fits) }, own = true)
+        }
+        val music = added.flatMap { s -> s.versions.map { PieceRef.OfSong(s.id, it.name) to it.music } }.toMap()
+        return Library((ours + theirs).sortedBy { it.sorting }, units, drills, files, music)
+    }
+
     /** Reads the notes. Slow for long songs, so keep it off the main thread. */
     fun piece(ref: PieceRef): Piece = when (ref) {
         is PieceRef.Drill -> piece(drills.getValue(ref).getString("title"), drills.getValue(ref))
         is PieceRef.OfSong -> {
             val song = byId.getValue(ref.song)
-            val json = JSONObject(checkNotNull(files.read("${song.folder}/${song.id}.json")))
-            piece(song.title, json.getJSONArray("versions").objects().first { it.getString("name") == ref.version })
+            own[ref]?.let { Piece(song.title, it.right + it.left, it.bpm, it.key, it.sigs, it.pickup) } ?: run {
+                val json = JSONObject(checkNotNull(files.read("songs/${song.id}.json")))
+                piece(song.title, json.getJSONArray("versions").objects().first { it.getString("name") == ref.version })
+            }
         }
     }
 
@@ -101,13 +119,7 @@ class Library(val songs: List<Song>, val units: List<LessonUnit>, private val dr
 
     companion object {
         fun load(files: ContentFiles): Library {
-            val catalog = JSONObject(checkNotNull(files.read("catalog.json"))).getJSONArray("songs").objects()
-            val songs = catalog.map { song(it, "songs") }
-            // Songs made from the family's own sheet music aren't in the catalog. Theirs open when others of that level do.
-            val usual = songs.flatMap { it.versions }.groupBy { it.level }.mapValues { e -> e.value.map { it.opensAt }.sorted().let { it[it.size / 2] } }
-            val own = files.list("private-songs").filter { it.endsWith(".json") }.map { song(JSONObject(checkNotNull(files.read("private-songs/$it"))), "private-songs", usual) }
-            val ownIds = own.map { it.id }.toSet()
-
+            val songs = JSONObject(checkNotNull(files.read("catalog.json"))).getJSONArray("songs").objects().map(::song)
             val drills = HashMap<PieceRef.Drill, JSONObject>()
             val units = JSONObject(checkNotNull(files.read("lessons.json"))).getJSONArray("units").objects().map { u ->
                 LessonUnit(u.getString("title"), u.getJSONArray("lessons").objects().map { l ->
@@ -117,19 +129,15 @@ class Library(val songs: List<Song>, val units: List<LessonUnit>, private val dr
                     Lesson(number, l.getString("title"), own + played, l.getJSONArray("newSongs").strings())
                 })
             }
-            return Library((songs.filter { it.id !in ownIds } + own).sortedBy { plain(it.title) }, units, drills, files)
+            return Library(songs.sortedBy { it.sorting }, units, drills, files)
         }
 
-        private fun song(j: JSONObject, folder: String, usual: Map<Int, Int> = emptyMap()) = Song(
+        private fun song(j: JSONObject) = Song(
             j.getString("id"), j.getString("title"), j.optString("composer"),
             j.optJSONArray("heardIn")?.strings().orEmpty(), j.optJSONArray("subjects")?.strings().orEmpty(),
             j.getJSONArray("versions").objects().map { v ->
-                val level = v.optInt("level", 5)
-                Version(v.getString("name"), level,
-                    if (v.has("hands")) v.getInt("hands") else if (v.getJSONArray("lh").length() > 0 && v.getJSONArray("rh").length() > 0) 2 else 1,
-                    if (v.has("opensAtLesson")) v.getInt("opensAtLesson") else usual[level] ?: 1,
-                    v.optBoolean("fits61Keys", true))
-            }.sortedBy { it.level }, folder)
+                Version(v.getString("name"), v.getInt("level"), v.getInt("hands"), v.getInt("opensAtLesson"), v.getBoolean("fits61Keys"))
+            }.sortedBy { it.level })
 
         private fun piece(title: String, j: JSONObject): Piece {
             fun hand(name: String, hand: Hand) = j.getJSONArray(name).let { a ->
@@ -146,6 +154,6 @@ class Library(val songs: List<Song>, val units: List<LessonUnit>, private val dr
 
 fun plural(n: Int, word: String) = if (n == 1) word else word + "s"
 
-private fun plain(s: String) = Normalizer.normalize(s, Normalizer.Form.NFD).replace(Regex("\\p{M}+"), "").lowercase()
+internal fun plain(s: String) = Normalizer.normalize(s, Normalizer.Form.NFD).replace(Regex("\\p{M}+"), "").lowercase()
 private fun JSONArray.objects() = List(length()) { getJSONObject(it) }
 private fun JSONArray.strings() = List(length()) { getString(it) }

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
+<score-partwise version="4.0">
+  <work><work-title>The Test Bench Waltz</work-title></work>
+  <movement-title>Not this one</movement-title>
+  <identification>
+    <creator type="lyricist">Nobody</creator>
+    <creator type="composer">Ada Example</creator>
+    <miscellaneous>
+      <miscellaneous-field name="Subjects">kids, FOLK, Plumbing</miscellaneous-field>
+      <miscellaneous-field name="from">The Made-Up Film (2001); Another One</miscellaneous-field>
+      <miscellaneous-field name="level">4</miscellaneous-field>
+      <miscellaneous-field name="version">full</miscellaneous-field>
+    </miscellaneous>
+  </identification>
+  <part-list><score-part id="P1"><part-name>Piano</part-name></score-part></part-list>
+  <part id="P1">
+    <measure number="0" implicit="yes">
+      <attributes><divisions>12</divisions><key><fifths>-2</fifths><mode>minor</mode></key><time><beats>3</beats><beat-type>4</beat-type></time><staves>2</staves><clef number="1"><sign>G</sign><line>2</line></clef><clef number="2"><sign>F</sign><line>4</line></clef></attributes>
+      <direction placement="above"><direction-type><metronome><beat-unit>quarter</beat-unit><beat-unit-dot/><per-minute>72</per-minute></metronome></direction-type><sound tempo="100"/></direction>
+      <note><pitch><step>D</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><staff>1</staff></note>
+      <backup><duration>12</duration></backup>
+      <note><rest/><duration>12</duration><voice>5</voice><staff>2</staff></note>
+    </measure>
+    <measure number="1">
+      <barline location="left"><repeat direction="forward"/></barline>
+      <harmony><root><root-step>G</root-step></root><kind>minor</kind></harmony>
+      <note><grace/><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><voice>1</voice><type>eighth</type><staff>1</staff></note>
+      <note><pitch><step>G</step><octave>4</octave></pitch><duration>24</duration><voice>1</voice><staff>1</staff></note>
+      <note><chord/><pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch><duration>24</duration><voice>1</voice><staff>1</staff></note>
+      <note><pitch><step>A</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><staff>1</staff></note>
+      <backup><duration>36</duration></backup>
+      <forward><duration>12</duration></forward>
+      <note><pitch><step>D</step><octave>4</octave></pitch><duration>24</duration><voice>2</voice><staff>1</staff></note>
+      <backup><duration>36</duration></backup>
+      <note><pitch><step>G</step><octave>2</octave></pitch><duration>36</duration><tie type="start"/><voice>5</voice><staff>2</staff></note>
+      <note><chord/><pitch><step>G</step><octave>3</octave></pitch><duration>36</duration><voice>5</voice><staff>2</staff></note>
+    </measure>
+    <measure number="2">
+      <note><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>4</duration><voice>1</voice><staff>1</staff></note>
+      <note><pitch><step>G</step><octave>4</octave></pitch><duration>4</duration><voice>1</voice><staff>1</staff></note>
+      <note><pitch><step>A</step><octave>4</octave></pitch><duration>4</duration><voice>1</voice><staff>1</staff></note>
+      <note><pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch><duration>24</duration><tie type="start"/><voice>1</voice><staff>1</staff></note>
+      <backup><duration>36</duration></backup>
+      <note><pitch><step>G</step><octave>2</octave></pitch><duration>12</duration><tie type="stop"/><voice>5</voice><staff>2</staff></note>
+      <note><pitch><step>D</step><octave>3</octave></pitch><duration>24</duration><voice>5</voice><staff>2</staff></note>
+    </measure>
+    <measure number="3">
+      <barline location="left"><ending number="1" type="start"/></barline>
+      <note><pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch><duration>12</duration><tie type="stop"/><voice>1</voice><staff>1</staff></note>
+      <note><pitch><step>A</step><octave>4</octave></pitch><duration>24</duration><voice>1</voice><staff>1</staff></note>
+      <backup><duration>36</duration></backup>
+      <note><pitch><step>D</step><octave>3</octave></pitch><duration>36</duration><voice>5</voice><staff>2</staff></note>
+      <barline location="right"><ending number="1" type="stop"/><repeat direction="backward"/></barline>
+    </measure>
+    <measure number="4">
+      <barline location="left"><ending number="2" type="start"/></barline>
+      <note><pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch><duration>12</duration><tie type="stop"/><voice>1</voice><staff>1</staff></note>
+      <note><pitch><step>G</step><octave>4</octave></pitch><duration>24</duration><voice>1</voice><staff>1</staff></note>
+      <backup><duration>36</duration></backup>
+      <note><pitch><step>G</step><octave>2</octave></pitch><duration>36</duration><voice>5</voice><staff>2</staff></note>
+      <barline location="right"><ending number="2" type="stop"/></barline>
+    </measure>
+    <measure number="5">
+      <attributes><time><beats>2</beats><beat-type>4</beat-type></time></attributes>
+      <note><pitch><step>G</step><octave>4</octave></pitch><duration>24</duration><voice>1</voice><staff>1</staff></note>
+      <backup><duration>24</duration></backup>
+      <note><pitch><step>G</step><octave>2</octave></pitch><duration>24</duration><voice>5</voice><staff>2</staff></note>
+      <note><chord/><pitch><step>D</step><octave>3</octave></pitch><duration>24</duration><voice>5</voice><staff>2</staff></note>
+    </measure>
+  </part>
+</score-partwise>

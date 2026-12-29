@@ -13,15 +13,23 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.test.assertIsDisplayed
+import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onNodeWithContentDescription
+import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollTo
+import androidx.compose.ui.test.performScrollToNode
 import androidx.test.core.app.ApplicationProvider
 import com.nahueltaibo.pianoteacher.AppState
+import com.nahueltaibo.pianoteacher.FakeFolders
 import com.nahueltaibo.pianoteacher.LibraryTest
 import com.nahueltaibo.pianoteacher.Screen
+import com.nahueltaibo.pianoteacher.fixture
+import com.nahueltaibo.pianoteacher.scoreXml
 import com.nahueltaibo.pianoteacher.content.PieceRef
+import com.nahueltaibo.pianoteacher.content.SongFolder
 import com.nahueltaibo.pianoteacher.data.Store
 import com.nahueltaibo.pianoteacher.listen.MicState
 import com.nahueltaibo.pianoteacher.listen.Piano
@@ -104,6 +112,71 @@ abstract class ScreensTest(private val phone: Boolean, private val size: String 
         rule.onNodeWithText("Version 1.1.7 is ready to install.").assertIsDisplayed()
     }
     @Test fun profiles() { family(); shoot("Profiles") { ProfilesScreen(app, app.profiles[0].id) } }
+    private val folders = FakeFolders()
+    private fun folder() = SongFolder(folders, context.getSharedPreferences("f", 0), CoroutineScope(Dispatchers.Unconfined), Dispatchers.Unconfined) { app.useSongs(it) }
+    private val scores = android.net.Uri.parse("content://files/tree/Scores")
+
+    @Test fun songFolderRow() {
+        family(); app.select(app.profiles[0].id); shoot("ProfilesFolder") { ProfilesScreen(app, app.profiles[0].id) }
+        rule.onNodeWithText("Song folder").performScrollTo().assertIsDisplayed().performClick()
+        assertEquals(Screen.Folder, app.screen); app.back(); assertTrue(app.screen is Screen.Profiles)
+    }
+    @Test fun songFolderNone() {
+        family(); val folder = folder(); var asked = 0
+        shoot("FolderNone") { SongFolderContent(folder, emptyList(), {}) { asked++; folder.cannotChoose() } }
+        rule.onNodeWithText("Read again").assertDoesNotExist()
+        rule.onNodeWithText("Choose folder").assertIsDisplayed().performClick()
+        assertEquals(1, asked); rule.onNodeWithText("This device has no app for choosing folders.").assertIsDisplayed()
+    }
+    @Test fun songFolder() {
+        family()
+        for (i in 1..12) folders.put("broken $i.musicxml", "<score-partwise>")
+        folders.put("tune.musicxml", scoreXml(title = "Test Tune"))
+        val folder = folder().apply { choose(scores) }
+        shoot("Folder") { SongFolderScreen(app, folder) }
+        for (text in listOf("Scores", "1 song read", "12 files left out", "Songs above a player’s lesson appear with “Show harder songs”.", "Change folder")) rule.onNodeWithText(text).assertIsDisplayed()
+        folders.files.clear(); rule.onNodeWithText("Read again").assertIsDisplayed().performClick()
+        rule.onNodeWithText("There are no MusicXML files in this folder.").assertIsDisplayed()
+        folders.error = SecurityException(); rule.onNodeWithText("Read again").performClick()
+        rule.onNodeWithText("The app isn’t allowed to read this folder any more. Choose it again.").assertIsDisplayed()
+        rule.onNodeWithText("Stop using this folder").assertIsDisplayed().performClick()
+        rule.onNodeWithText("No folder chosen").assertIsDisplayed()
+    }
+    @Test fun songFolderList() {
+        family()
+        for (i in 1..60) folders.put("tune $i.musicxml", scoreXml(title = "Test Tune $i with quite a long name to fit", tags = mapOf("level" to "${1 + i % 10}")))
+        folders.put("waltz.musicxml", fixture("two-staves.musicxml").decodeToString()); folders.put("zz.musicxml", "")
+        val folder = folder().apply { choose(scores) }
+        shoot("FolderSongs") { SongFolderScreen(app, folder) }
+        rule.onNodeWithText("61 songs read").assertIsDisplayed(); rule.onNodeWithText("1 file left out").assertIsDisplayed()
+        val waltz = app.library.songs.single { it.title == "The Test Bench Waltz" }
+        rule.onNodeWithTag("files").performScrollToNode(hasText(waltz.title))
+        save("FolderSongsEnd")
+        for (v in waltz.versions) rule.onNodeWithText("${v.name}, level ${v.level}, from lesson ${v.opensAt}").assertIsDisplayed()
+    }
+    @Test fun ownSongOnItsScreens() {
+        family(); folders.put("tune.musicxml", scoreXml(title = "Test Tune", tags = mapOf("level" to "1")))
+        val folder = folder().apply { choose(scores) }
+        val piece = PieceRef.OfSong(app.library.songs.single { it.own }.id, "Original")
+        store.savePlay(app.profile!!.id, piece, Mode.LEARN, 70, 30); app.choose(app.profile!!)
+        app.tab(Screen.Progress)
+        shoot("OwnSong") {
+            when (val s = app.screen) {
+                Screen.Progress -> ProgressScreen(app, piano)
+                Screen.Songs -> SongsScreen(app, piano)
+                is Screen.SongPage -> app.library.song(s.song)?.let { SongScreen(app, it) } ?: SongGone(app)
+                is Screen.Results -> ResultsScreen(app, s)
+                else -> {}
+            }
+        }
+        rule.onNodeWithText("Test Tune").performScrollTo().assertIsDisplayed()
+        folder.stop(); rule.onNodeWithText("Test Tune").assertDoesNotExist()
+        app.open(Screen.Results(piece, "Test Tune", null, 70, 60, 20, null)); rule.onNodeWithText("Play it again").assertDoesNotExist()
+        app.open(Screen.SongPage(piece.song)); rule.onNodeWithText("This song isn’t in your folder any more.").assertIsDisplayed()
+        folder.choose(scores); rule.onNodeWithText("Test Tune").assertIsDisplayed()
+        app.tab(Screen.Songs); app.filter = app.filter.copy(query = "test tune", harder = true); rule.onNodeWithText("Test Tune").assertIsDisplayed()
+        folder.stop(); rule.onNodeWithText("No songs match.").assertIsDisplayed()
+    }
     @Test fun lessons() { family(); shoot("Home") { LessonsScreen(app, piano) } }
     @Test fun lessonsAtTheStart() { family(1); shoot("HomeStart") { LessonsScreen(app, piano) } }
     @Test fun lessonsAtTheEnd() { family(39); shoot("HomeEnd") { LessonsScreen(app, piano) } }

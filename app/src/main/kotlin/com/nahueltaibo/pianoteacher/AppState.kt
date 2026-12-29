@@ -6,6 +6,7 @@ import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import com.nahueltaibo.pianoteacher.content.Library
+import com.nahueltaibo.pianoteacher.content.OwnSong
 import com.nahueltaibo.pianoteacher.content.PieceRef
 import com.nahueltaibo.pianoteacher.content.SongFilter
 import com.nahueltaibo.pianoteacher.data.LESSON_XP
@@ -29,6 +30,7 @@ sealed interface Screen {
     data object Progress : Screen
     data object Connect : Screen
     data object Credits : Screen
+    data object Folder : Screen
     data class SongPage(val song: String) : Screen
     /** @param lesson the lesson this is part of, if any. */
     data class Player(val piece: PieceRef, val lesson: Int?) : Screen
@@ -38,9 +40,26 @@ sealed interface Screen {
 }
 
 /** Who is playing, where they are in the app, and what happens when they finish something. */
-class AppState(val library: Library, private val store: Store, private val prefs: SharedPreferences, val today: () -> LocalDate = LocalDate::now) {
+class AppState(library: Library, private val store: Store, private val prefs: SharedPreferences, val today: () -> LocalDate = LocalDate::now) {
     private val stack = mutableStateListOf<Screen>(Screen.Who)
     val screen get() = stack.last()
+
+    var library by mutableStateOf(library)
+        private set
+    private var waiting: List<OwnSong>? = null
+
+    /** Puts the family's own songs in the library. A song being played finishes first, so its name and level stay. */
+    fun useSongs(own: List<OwnSong>) { waiting = own; settle() }
+
+    private fun settle() {
+        if (screen is Screen.Player) return
+        waiting?.let { if (it.isNotEmpty() || library.songs.any { s -> s.own }) library = library.with(it) }
+        waiting = null
+    }
+
+    private inline fun go(move: () -> Unit) { move(); settle() }
+
+    fun has(piece: PieceRef) = piece is PieceRef.Drill || library.version(piece) != null
 
     var profiles by mutableStateOf(store.profiles())
         private set
@@ -59,22 +78,22 @@ class AppState(val library: Library, private val store: Store, private val prefs
     val lessonsLeft get() = progress.lesson <= library.lessons.size
     val streak get() = streak(progress.daysPlayed(), today())
 
-    fun open(screen: Screen) { stack += screen }
+    fun open(screen: Screen) = go { stack += screen }
 
     /** @return false when there is nowhere to go back to. */
     fun back(): Boolean {
         if (stack.size == 1) return false
-        stack.removeAt(stack.lastIndex)
+        go { stack.removeAt(stack.lastIndex) }
         return true
     }
 
     /** Switches between the three main screens, which don't pile up. */
-    fun tab(screen: Screen) {
+    fun tab(screen: Screen) = go {
         stack.clear()
         stack += listOf(Screen.Who, screen)
     }
 
-    fun who() { stack.clear(); stack += Screen.Who }
+    fun who() = go { stack.clear(); stack += Screen.Who }
 
     // Profiles
 
@@ -167,5 +186,5 @@ class AppState(val library: Library, private val store: Store, private val prefs
     }
 
     /** Puts [screen] in place of the current one, so going back skips it. */
-    fun replace(screen: Screen) { stack.removeAt(stack.lastIndex); stack += screen }
+    fun replace(screen: Screen) = go { stack.removeAt(stack.lastIndex); stack += screen }
 }

@@ -30,8 +30,10 @@ import androidx.core.view.WindowInsetsCompat
 import androidx.core.view.WindowInsetsControllerCompat
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
+import com.nahueltaibo.pianoteacher.content.AndroidFolders
 import com.nahueltaibo.pianoteacher.content.AssetFiles
 import com.nahueltaibo.pianoteacher.content.Library
+import com.nahueltaibo.pianoteacher.content.SongFolder
 import com.nahueltaibo.pianoteacher.data.Store
 import com.nahueltaibo.pianoteacher.listen.Piano
 import com.nahueltaibo.pianoteacher.ui.*
@@ -46,11 +48,12 @@ class MainModel(application: Application) : AndroidViewModel(application) {
     val updater = androidUpdater(application, viewModelScope) { stop -> addCloseable { stop() } }
     var app by mutableStateOf<AppState?>(null)
         private set
+    val folder = SongFolder(AndroidFolders(application.contentResolver), application.getSharedPreferences("settings", 0), viewModelScope) { app?.useSongs(it) }
 
     init {
         viewModelScope.launch {
             val library = withContext(Dispatchers.IO) { Library.load(AssetFiles(application.assets)) }
-            app = AppState(library, Store(application), application.getSharedPreferences("settings", 0))
+            app = AppState(library, Store(application), application.getSharedPreferences("settings", 0)).apply { useSongs(folder.songs) }
         }
     }
 }
@@ -63,13 +66,14 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
-        setContent { model.app?.let { Root(it, model.piano, model.updater, ::askForMic, ::finish) } ?: Box(Modifier.fillMaxSize().background(Felt)) }
+        setContent { model.app?.let { Root(it, model.piano, model.updater, model.folder, ::askForMic, ::finish) } ?: Box(Modifier.fillMaxSize().background(Felt)) }
     }
 
     override fun onStart() {
         super.onStart()
         model.piano.start()
         model.updater.cameBack()
+        model.folder.refresh()
         // Builds made while working on the app only look for updates when asked.
         if (!BuildConfig.DEBUG) model.updater.checkIfDue()
     }
@@ -99,7 +103,7 @@ class MainActivity : ComponentActivity() {
 }
 
 @Composable
-fun Root(app: AppState, piano: Piano, updater: Updater, askForMic: (Boolean) -> Unit, close: () -> Unit) {
+fun Root(app: AppState, piano: Piano, updater: Updater, folder: SongFolder, askForMic: (Boolean) -> Unit, close: () -> Unit) {
     // The screens fill the display exactly, so very large text settings would push things off it.
     FitScreen(LocalDensity.current.fontScale.coerceIn(1f, 1.1f)) {
         Box(Modifier.fillMaxSize().background(Felt).imePadding()) {
@@ -115,7 +119,8 @@ fun Root(app: AppState, piano: Piano, updater: Updater, askForMic: (Boolean) -> 
                         Screen.Progress -> ProgressScreen(app, piano)
                         Screen.Connect -> ConnectScreen(app, piano, askForMic)
                         Screen.Credits -> CreditsScreen(app)
-                        is Screen.SongPage -> app.library.song(screen.song)?.let { SongScreen(app, it) }
+                        Screen.Folder -> SongFolderScreen(app, folder)
+                        is Screen.SongPage -> app.library.song(screen.song)?.let { SongScreen(app, it) } ?: SongGone(app)
                         is Screen.Player -> PlayerScreen(app, piano, screen) { askForMic(false) }
                         is Screen.Results -> ResultsScreen(app, screen)
                         is Screen.LessonDone -> LessonDoneScreen(app, screen)

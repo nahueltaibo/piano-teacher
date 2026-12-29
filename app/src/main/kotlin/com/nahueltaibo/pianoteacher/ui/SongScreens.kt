@@ -55,6 +55,7 @@ import androidx.compose.ui.unit.sp
 import com.nahueltaibo.pianoteacher.AppState
 import com.nahueltaibo.pianoteacher.Screen
 import com.nahueltaibo.pianoteacher.content.PieceRef
+import com.nahueltaibo.pianoteacher.content.SUBJECTS
 import com.nahueltaibo.pianoteacher.content.Song
 import com.nahueltaibo.pianoteacher.content.SongFilter
 import com.nahueltaibo.pianoteacher.content.SongRow
@@ -65,7 +66,6 @@ import com.nahueltaibo.pianoteacher.listen.Piano
 import com.nahueltaibo.pianoteacher.play.Mode
 import kotlin.math.roundToInt
 
-private val SUBJECTS = listOf("Disney", "Movies", "Classical", "Modern", "Jazz", "Kids", "Folk", "Holiday", "Hymns", "Opera", "Marches")
 private val LEVELS = listOf("Any level", "1–2", "3–4", "5–6", "7–8", "9–10")
 
 @Composable
@@ -73,8 +73,8 @@ fun SongsScreen(app: AppState, piano: Piano) = Column(Modifier.fillMaxSize()) {
     Header(app, piano)
     val filter = app.filter
     val reached = app.progress.lesson
-    val visible = remember(filter.harder, reached) { app.library.visible(filter.harder, reached) }
-    val rows = remember(filter, reached) { app.library.rows(filter, reached) }
+    val visible = remember(app.library, filter.harder, reached) { app.library.visible(filter.harder, reached) }
+    val rows = remember(app.library, filter, reached) { app.library.rows(filter, reached) }
     Row(Modifier.weight(1f).padding(start = pick(28, 24).dp, end = pick(28, 24).dp, top = pick(20, 12).dp), Arrangement.spacedBy(pick(24, 16).dp)) {
         Subjects(app, filter, reached, visible)
         Column(Modifier.weight(1f), Arrangement.spacedBy(pick(16, 10).dp)) {
@@ -92,7 +92,7 @@ fun SongsScreen(app: AppState, piano: Piano) = Column(Modifier.fillMaxSize()) {
 
 @Composable
 private fun NoSongs(app: AppState, early: Boolean) = Column(Modifier.padding(18.dp, 32.dp), Arrangement.spacedBy(14.dp)) {
-    val first = remember { app.library.songs.minOf { s -> s.versions.minOf { it.opensAt } } }
+    val first = remember(app.library) { app.library.songs.minOf { s -> s.versions.minOf { it.opensAt } } }
     Txt(if (early) "Your first song opens in lesson $first." else "No songs match.", 17)
     Btn(if (early) "Show harder songs" else "Show all songs", height = 44, size = 15, pad = 20, fill = Green, color = White) {
         app.filter = SongFilter(harder = early || app.filter.harder)
@@ -117,7 +117,7 @@ private fun Subjects(app: AppState, filter: SongFilter, reached: Int, visible: L
         ) { Txt("Show harder songs", pick(15, 14), weight = 600, lines = 1); Check(filter.harder, 24.dp) }
         Spacer(Modifier.height(pick(4, 2).dp))
         val here = remember(visible) { visible.flatMap { it.song.subjects }.toSet() }
-        val counts = remember(filter.copy(subject = null), reached) { app.library.rows(filter.copy(subject = null), reached) }
+        val counts = remember(app.library, filter.copy(subject = null), reached) { app.library.rows(filter.copy(subject = null), reached) }
         for (s in listOf(null) + (SUBJECTS + (here - SUBJECTS.toSet()).sorted()).filter { it in here || it == filter.subject }) {
             val on = s == filter.subject
             Row(
@@ -187,7 +187,7 @@ private fun Version.about(song: Song): String {
         "Easy" -> "Two hands, left holds long notes"
         "Medium" -> "Two hands, chords in the left"
         "Full" -> "Two hands, moving left hand"
-        "Original" -> if (song.folder == "songs") "Two hands, as ${song.composer.substringAfterLast(' ')} wrote it" else "Two hands, from your sheet music"
+        "Original" -> if (song.own) "Two hands, from your sheet music" else "Two hands, as ${song.composer.substringAfterLast(' ')} wrote it"
         else -> if (hands == 2) "Two hands" else "One hand"
     }
     return if (fits) what else "$what. Some notes are past a 61-key piano"
@@ -199,7 +199,7 @@ fun SongScreen(app: AppState, song: Song) = Column(Modifier.fillMaxSize()) {
     val reached = app.progress.lesson
     Row(Modifier.padding(start = pad, top = pick(8, 2).dp)) { BackLink("Songs") { app.back() } }
     // Starts on the hardest version this player has reached but not mastered.
-    var picked by remember(song.id) {
+    var picked by remember(song.id, song.versions) {
         val open = song.versions.filter { it.opensAt <= reached }
         mutableStateOf(open.firstOrNull { (app.progress.best(PieceRef.OfSong(song.id, it.name)) ?: 0) < 95 } ?: open.lastOrNull() ?: song.versions.first())
     }

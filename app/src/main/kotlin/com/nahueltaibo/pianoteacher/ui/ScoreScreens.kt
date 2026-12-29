@@ -67,7 +67,7 @@ fun ResultsScreen(app: AppState, r: Screen.Results) = Column(
         if (next != null) {
             Btn("Next", height = height, size = size, fill = Green, color = White) { app.replace(Screen.Player(next, r.lesson)) }
             Btn("Play it again", height = height, size = size) { again() }
-        } else Btn("Play it again", height = height, size = size, fill = Green, color = White) { again() }
+        } else if (app.has(r.piece)) Btn("Play it again", height = height, size = size, fill = Green, color = White) { again() }
         if (r.lesson != null) Btn("Back to lessons", height = height, size = size) { app.tab(Screen.Lessons) }
         else Btn("Back to songs", height = height, size = size) { app.tab(Screen.Songs) }
     }
@@ -78,8 +78,8 @@ fun LessonDoneScreen(app: AppState, r: Screen.LessonDone) = Row(
     Modifier.fillMaxSize().padding(pick(56, 32).dp, pick(40, 16).dp), Arrangement.spacedBy(pick(56, 28).dp), Alignment.CenterVertically,
 ) {
     val opened = r.lesson + 1
-    val songs = remember(r) { app.library.lesson(opened)?.newSongs.orEmpty().mapNotNull(app.library::song) }
-    val versions = remember(r) { if (songs.isNotEmpty()) emptyList() else app.library.songs.flatMap { s -> s.versions.filter { it.opensAt == opened }.map { s to it } } }
+    val songs = remember(app.library, r) { app.library.lesson(opened)?.newSongs.orEmpty().mapNotNull(app.library::song) }
+    val versions = remember(app.library, r) { if (songs.isNotEmpty()) emptyList() else app.library.songs.flatMap { s -> s.versions.filter { it.opensAt == opened }.map { s to it } } }
     Column(Modifier.weight(1f), Arrangement.spacedBy(pick(26, 14).dp)) {
         Stars(r.stars, pick(64, 48).dp, Color(0xFFAFC6BB))
         Column(verticalArrangement = Arrangement.spacedBy(pick(10, 4).dp)) {
@@ -128,7 +128,7 @@ fun ProgressScreen(app: AppState, piano: Piano) = Column(Modifier.fillMaxSize())
         Column(Modifier.weight(1f).verticalScroll(rememberScrollState()), Arrangement.spacedBy(pick(12, 8).dp)) {
             Txt("Beat your best", pick(22, 18), Modifier.padding(top = pick(6, 0).dp), weight = 600)
             // The songs played most recently, with what's left to master first.
-            val recent = remember(app.progress) {
+            val recent = remember(app.library, app.progress) {
                 app.progress.plays.asReversed().filter { it.piece is PieceRef.OfSong && app.library.version(it.piece) != null }.map { it.piece }.distinct().take(12)
                     .sortedBy { stars(app.progress.best(it) ?: 0) == 3 }
             }
