@@ -17,6 +17,13 @@ val packContent = tasks.register<PackContent>("packContent") {
 }
 androidComponents.onVariants { it.sources.assets?.addGeneratedSourceDirectory(packContent, PackContent::packed) }
 
+// Robolectric would download Android itself during the tests, with no cache or retry. Gradle has both.
+// As Robolectric 4.14.1 names them: the version in the tests' @Config, and its newest, which it always loads.
+val testAndroid = listOf("14-robolectric-10818077-i7", "15-robolectric-12650502-i7").map {
+    configurations.detachedConfiguration(dependencies.create("org.robolectric:android-all-instrumented:$it")).apply { isTransitive = false }
+}
+val copyTestAndroid = tasks.register<Sync>("copyTestAndroid") { from(testAndroid); into(layout.buildDirectory.dir("test-android")) }
+
 android {
     namespace = "com.nahueltaibo.pianoteacher"
     compileSdk = 36
@@ -59,6 +66,9 @@ android {
         all {
             it.maxHeapSize = "3g"
             it.maxParallelForks = 2
+            it.dependsOn(copyTestAndroid)
+            it.systemProperty("robolectric.offline", "true")
+            it.systemProperty("robolectric.dependency.dir", layout.buildDirectory.dir("test-android").get().asFile.path)
             it.systemProperty("robolectric.graphicsMode", "NATIVE")
             it.systemProperty("shots", project.findProperty("shots") ?: "")
         }

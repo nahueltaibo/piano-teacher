@@ -32,13 +32,6 @@ jobs:
 
       - uses: gradle/actions/setup-gradle@v5
 
-      # Robolectric downloads Android itself during the tests, outside Gradle's cache, and Maven Central sometimes refuses.
-      - uses: actions/cache@v4
-        with:
-          path: ~/.m2/repository/org/robolectric
-          key: robolectric-${{ hashFiles('app/build.gradle.kts') }}
-          restore-keys: robolectric-
-
       - name: Load the signing key
         if: github.event_name == 'push'
         env:
