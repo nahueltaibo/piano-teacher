@@ -19,13 +19,13 @@ androidComponents.onVariants { it.sources.assets?.addGeneratedSourceDirectory(pa
 
 android {
     namespace = "com.nahueltaibo.pianoteacher"
-    compileSdk = 35
+    compileSdk = 36
     defaultConfig {
         applicationId = "com.nahueltaibo.pianoteacher"
         minSdk = 26
         targetSdk = 35
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 2
+        versionName = "1.0.1"
     }
     signingConfigs {
         // One key for every build, so a new version installs over the old one and keeps everyone's progress.
