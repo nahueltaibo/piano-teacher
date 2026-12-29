@@ -21,9 +21,8 @@ import com.nahueltaibo.pianoteacher.update.Updater
 val LocalUpdater = staticCompositionLocalOf<Updater?> { null }
 
 fun updateText(state: UpdateState): String = when (state) {
-    UpdateState.Idle -> ""
+    UpdateState.Idle, UpdateState.UpToDate -> ""
     UpdateState.Checking -> "Checking for updates…"
-    UpdateState.UpToDate -> "You have the latest version."
     UpdateState.CheckFailed -> "Couldn’t check for updates. Try again with internet."
     is UpdateState.Available -> "Version ${state.release.version} is ready to install."
     is UpdateState.Downloading -> "Downloading ${state.release.version}: ${(state.done * 100).toInt()}%"
@@ -52,7 +51,8 @@ fun UpdateOffer(updater: Updater, modifier: Modifier = Modifier) {
 @Composable
 fun VersionLine(updater: Updater, modifier: Modifier = Modifier) = Row(modifier, Arrangement.spacedBy(14.dp, Alignment.End), Alignment.CenterVertically) {
     val state = updater.state
-    Txt(updateText(state).ifEmpty { "Version ${updater.version}" }, 14, Modifier.weight(1f, fill = false), color = Soft, lines = 2)
+    val text = updateText(state).ifEmpty { "Version ${updater.version}" + if (state == UpdateState.UpToDate) " is the latest." else "" }
+    Txt(text, 14, Modifier.weight(1f, fill = false), color = Soft, lines = 2)
     if (!updater.busy) {
         if (state is UpdateState.Available || state is UpdateState.Failed) Btn(if (state is UpdateState.Failed) "Try again" else "Update", height = 44, size = 15, pad = 18, onClick = updater::update)
         else Btn("Check for updates", height = 44, size = 15, pad = 18, onClick = updater::check)
