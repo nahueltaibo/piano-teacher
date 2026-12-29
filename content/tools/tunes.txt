@@ -1,0 +1,256 @@
+# One tune per block. mel/ch use a small LilyPond-like notation: relative octaves (' up, , down), s = sharp, f = flat.
+# "|" is a checked barline. Chords in a bar share it equally; "." repeats the previous chord.
+
+@hot-cross-buns | Hot Cross Buns | Traditional | 1767 | C | 4/4 | 120 | Kids
+mel e2 d | c1 | e2 d | c1 | c4 c c c | d d d d | e2 d | c1
+ch C | C | C | C | C | G | C | C
+
+@go-tell-aunt-rhody | Go Tell Aunt Rhody | Traditional American | 1752 | C | 4/4 | 90 | Kids, Folk
+mel e4 e8 d c4 c | d4 d e8 d c4 | g'4 g8 f e4 e | d8 c d e c2
+ch C | G C | C | G C
+
+@mary-had-a-little-lamb | Mary Had a Little Lamb | Traditional | 1830 | C | 4/4 | 100 | Kids
+mel e4 d c d | e e e2 | d4 d d2 | e4 g g2 | e4 d c d | e e e e | d d e d | c1
+ch C | C | G | C | C | C | G | C
+
+@twinkle-twinkle | Twinkle, Twinkle, Little Star | Traditional French | 1761 | C | 4/4 | 90 | Kids
+mel c4 c g' g | a a g2 | f4 f e e | d d c2 | g'4 g f f | e e d2 | g4 g f f | e e d2 | c4 c g' g | a a g2 | f4 f e e | d d c2
+ch C | F C | F C | G C | C F | C G | C F | C G | C | F C | F C | G C
+
+@ode-to-joy | Ode to Joy | Ludwig van Beethoven | 1824 | C | 4/4 | 100 | Classical, Movies | Die Hard (1988)
+mel e4 e f g | g f e d | c c d e | e4. d8 d2 | e4 e f g | g f e d | c c d e | d4. c8 c2 | d4 d e c | d e8 f e4 c | d e8 f e4 d | c d g,2 | e'4 e f g | g f e d | c c d e | d4. c8 c2
+ch C | G | C | C G | C | G | C | G C | G | G C | G C | D G | C | G | C | G C
+
+@jingle-bells | Jingle Bells (chorus) | James Lord Pierpont | 1857 | C | 4/4 | 120 | Holiday, Kids
+mel e4 e e2 | e4 e e2 | e4 g c,4. d8 | e1 | f4 f f4. f8 | f4 e e e8 e | e4 d d e | d2 g | e4 e e2 | e4 e e2 | e4 g c,4. d8 | e1 | f4 f f4. f8 | f4 e e e8 e | g4 g f d | c1
+ch C | C | C | C | F | C | D | G | C | C | C | C | F | C | G | C
+
+@london-bridge | London Bridge Is Falling Down | Traditional | 1744 | C | 4/4 | 100 | Kids
+mel g'4. a8 g4 f | e f g2 | d4 e f2 | e4 f g2 | g4. a8 g4 f | e f g2 | d2 g | e4 c2.
+ch C | C | G | C | C | C | G | C
+
+@row-your-boat | Row, Row, Row Your Boat | Traditional | 1852 | C | 6/8 | 100 | Kids
+mel c4. c | c4 d8 e4. | e4 d8 e4 f8 | g2. | c8 c c g g g | e e e c c c | g'4 f8 e4 d8 | c2.
+ch C | C | C | C | C | C | G | C
+
+@frere-jacques | Frère Jacques | Traditional French | 1780 | C | 4/4 | 100 | Kids, Folk
+mel c4 d e c | c d e c | e f g2 | e4 f g2 | g8 a g f e4 c | g'8 a g f e4 c | c g c2 | c4 g c2
+ch C | C | C | C | C | C | C G C . | C G C .
+
+@old-macdonald | Old MacDonald Had a Farm | Traditional | 1917 | F | 4/4 | 110 | Kids
+mel f4 f f c | d d c2 | a'4 a g g | f2. c4 | f f f c | d d c2 | a'4 a g g | f2. c8 c | f4 f f c8 c | f4 f f2 | f8 f f4 f8 f f4 | f8 f f f f4 f | f f f c | d d c2 | a'4 a g g | f1
+ch F | Bf F | F C | F | F | Bf F | F C | F | F | F | F | F | F | Bf F | F C | F
+
+@itsy-bitsy-spider | Itsy Bitsy Spider | Traditional | 1910 | C | 6/8 | 100 | Kids | pickup=0.5
+mel g8 | c4 c8 c4 d8 | e4. e4 e8 | d4 c8 d4 e8 | c2. | e4. e4 f8 | g2. | f4 e8 f4 g8 | e2. | c4. c4 d8 | e2. | d4 c8 d4 e8 | c4. g4. | c4 c8 c4 d8 | e4. e4 e8 | d4 c8 d4 e8 | c2.
+ch C | C | G | C | C | C | G | C | C | C | G | C | C | C | G | C
+
+@happy-birthday | Happy Birthday to You | Patty and Mildred Hill | 1893 | F | 3/4 | 100 | Kids, Holiday | pickup=1
+mel c8. c16 | d4 c f | e2 c8. c16 | d4 c g' | f2 c8. c16 | c'4 a f | e d bf'8. bf16 | a4 f g | f2.
+ch F | C | C | F | F | Bf | F . C | F
+
+@au-clair-de-la-lune | Au clair de la lune | Traditional French | 1775 | G | 4/4 | 100 | Kids, Folk
+mel g'4 g g a | b2 a | g4 b a a | g1 | g4 g g a | b2 a | g4 b a a | g1 | a4 a a a | e2 e | a4 g fs e | d1 | g4 g g a | b2 a | g4 b a a | g1
+ch G | G D | G D | G | G | G D | G D | G | D | A | A | D | G | G D | G D | G
+
+@lightly-row | Lightly Row | Traditional German | 1840 | C | 4/4 | 110 | Kids, Folk
+mel g'4 e e2 | f4 d d2 | c4 d e f | g g g2 | g4 e e2 | f4 d d2 | c4 e g g | c,1 | d4 d d d | d e f2 | e4 e e e | e f g2 | g4 e e2 | f4 d d2 | c4 e g g | c,1
+ch C | G | C | C | C | G | C | C | G | G | C | C | C | G | C | C
+
+@when-the-saints | When the Saints Go Marching In | Traditional | 1896 | C | 4/4 | 140 | Jazz, Hymns, Folk | pickup=3
+mel c4 e f | g1 | r4 c, e f | g1 | r4 c, e f | g2 e | c e | d1 | r4 e e d | c2. e4 | g2 g | f1 | r4 c e f | g2 e | c d | c1
+ch C | C | C | C | C | C | G | G | C | C7 | F | F | C | G | C
+
+@amazing-grace | Amazing Grace | Traditional (New Britain) | 1829 | F | 3/4 | 80 | Hymns, Folk | pickup=1
+mel c4 | f2 a8 f | a2 g4 | f2 d4 | c2 c4 | f2 a8 f | a2 g4 | c2.~ | c2 a4 | c4. a8 c a | f2 c4 | d4. f8 f d | c2 c4 | f2 a8 f | a2 g4 | f2.~ | f2.
+ch F | F | Bf | F | F | F | C | C | F | F | Bf | F | F | C | F | F
+
+@greensleeves | Greensleeves | Traditional English | 1580 | Am | 3/4 | 110 | Folk, Holiday | pickup=1
+mel a'4 | c2 d4 | e4. f8 e4 | d2 b4 | g4. a8 b4 | c2 a4 | a4. gs8 a4 | b2 gs4 | e2 a4 | c2 d4 | e4. f8 e4 | d2 b4 | g4. a8 b4 | c4. b8 a4 | gs4. fs8 gs4 | a2.~ | a2 r4 | g'2. | g4. fs8 e4 | d2 b4 | g4. a8 b4 | c2 a4 | a4. gs8 a4 | b2 gs4 | e2. | g'2. | g4. fs8 e4 | d2 b4 | g4. a8 b4 | c4. b8 a4 | gs4. fs8 gs4 | a2.~ | a2.
+ch Am | Am | G | G | Am | Am | E | E | Am | Am | G | G | Am | E | Am | Am | C | C | G | G | Am | Am | E | E | C | C | G | G | Am | E | Am | Am
+
+@fur-elise-theme | Für Elise | Ludwig van Beethoven | 1810 | Am | 3/8 | 60 | Classical | pickup=0.5 | group=fur-elise
+mel e'16 ds | e ds e b d c | a8 r16 c, e a | b8 r16 e, gs b | c8 r16 e, e' ds | e ds e b d c | a8 r16 c, e a | b8 r16 e, c' b | a4.
+ch - | Am | E | Am | - | Am | E | Am
+
+@canon-theme | Canon in D (theme, in C) | Johann Pachelbel | 1690 | C | 4/4 | 80 | Classical, Movies | Ordinary People (1980)
+mel e'2 d | c b | a g | a b | g'2 f | e d | c b | c d | c4 e g f | e c e d | c a c g' | f a g f | e d c2
+ch C G | Am Em | F C | F G | C G | Am Em | F C | F G | C G | Am Em | F C | F G | C
+
+@mountain-king | In the Hall of the Mountain King | Edvard Grieg | 1875 | Am | 4/4 | 120 | Classical, Movies | The Social Network (2010); M (1931)
+mel a'8 b c d e c e4 | ds8 b ds4 d8 bf d4 | a8 b c d e c e a | g e c e g2 | e,8 fs gs a b gs b4 | c8 gs c4 b8 gs b4 | e,8 fs gs a b gs b4 | c8 gs c4 b2 | a8 b c d e c e4 | ds8 b ds4 d8 bf d4 | a8 b c d e c e a | g e c e a,2
+ch Am | B Bf | Am | C | E | Am E | E | Am E | Am | B Bf | Am | C C C Am
+
+@morning-mood | Morning Mood | Edvard Grieg | 1875 | C | 6/8 | 90 | Classical | group=morning-mood
+mel g'8 e d c d e | g e d c d16 e d e | g8 e g a e a | g e d c4. | g'8 e d c d e | g e d c d16 e d e | g8 e g a e a | g e d c4.
+ch C | C | C Am | C | C | C | C Am | C
+
+@swan-lake-theme | Swan Lake (main theme) | Pyotr Ilyich Tchaikovsky | 1876 | Am | 4/4 | 80 | Classical, Movies, Opera | Black Swan (2010); Billy Elliot (2000)
+mel e'2 a,8 b c d | e4. c8 e4. c8 | e4. a,8 c a f c' | a2 r8 d c b | e2 a,8 b c d | e4. c8 e4. c8 | e4. a,8 c a f c' | a1
+ch Am | Am | Am F | Am E | Am | Am | Am F | Am
+
+@new-world-largo | Largo from the New World Symphony | Antonín Dvořák | 1893 | C | 4/4 | 60 | Classical
+mel e4. g8 g2 | e4. d8 c2 | d4 e g4. e8 | d1 | e4. g8 g2 | e4. d8 c2 | d4 e d4. c8 | c1 | a'4. c8 c2 | b4 g a2 | a4 c b g | a1 | e4. g8 g2 | e4. d8 c2 | d4 e d4. c8 | c1
+ch C | C | G | G | C | C | G | C | F | Em Am | F G | Am | C | C | G | C
+
+@brahms-lullaby | Brahms' Lullaby | Johannes Brahms | 1868 | C | 3/4 | 80 | Classical, Kids | pickup=1
+mel e8 e | g4. e8 e4 | g2 e8 g | c4 b4. a8 | a4 g d8 e | f4 d d8 e | f2 d8 f | b a g4 b | c2 c,8 c | c'2 a8 f | g2 e8 c | f4 g a | g2 c,8 c | c'2 a8 f | g2 e8 c | f4 e d | c2.
+ch C | C | C | C | G | G | G | C | F | C | G | C | F | C | G | C
+
+@silent-night | Silent Night | Franz Xaver Gruber | 1818 | C | 6/8 | 67 | Holiday, Hymns
+mel g'8. a16 g8 e4. | g8. a16 g8 e4. | d'4 d8 b4. | c4 c8 g4. | a4 a8 c8. b16 a8 | g8. a16 g8 e4. | a4 a8 c8. b16 a8 | g8. a16 g8 e4. | d'4 d8 f8. d16 b8 | c4. e | c8. g16 e8 g8. f16 d8 | c2.
+ch C | C | G | C | F | C | F | C | G | C | C G | C
+
+@o-come-all-ye-faithful | O Come, All Ye Faithful | John Francis Wade | 1751 | G | 4/4 | 100 | Holiday, Hymns | pickup=1
+mel g'4 | g2 d4 g | a2 d, | b'4 a b c | b2 a4 g | g2 fs4 e | fs g a b | fs2 e4. d8 | d2. r4 | d'2 c4 b | c2 b | a4 b g a | fs4. e8 d4 g | g fs g a | g2 d4 b' | b a b c | b2 a4 b | c b a g | fs2 g4 c | b2 a4. g8 | g1
+ch G | D | G | G D | Em A | D | D A | D | G | D G | D Em | D | G | G | G | G D | Am G | D . G C | G D | G
+
+@joy-to-the-world | Joy to the World | Lowell Mason, after Handel | 1848 | C | 2/4 | 80 | Holiday, Hymns
+mel c'4 b8. a16 | g4. f8 | e4 d | c4. g'8 | a4. a8 | b4. b8 | c4. c8 | c b a g | g8. f16 e8 c' | c b a g | g8. f16 e8 e | e e e e16 f | g4. f16 e | d8 d d d16 e | f4. e16 d | c8 c'4 a8 | g8. f16 e8 f | e4 d | c2
+ch C | C | C G | C | F | G | C | C | C | C | C | C | C | G | G | C F | C | C G | C
+
+@deck-the-halls | Deck the Halls | Traditional Welsh | 1794 | C | 4/4 | 130 | Holiday
+mel g'4. f8 e4 d | c d e c | d8 e f d e4. d8 | c4 b c2 | g'4. f8 e4 d | c d e c | d8 e f d e4. d8 | c4 b c2 | d4. e8 f4 d | e4. f8 g4 d | e8 fs g4 a8 b c4 | b a g2 | g4. f8 e4 d | c d e c | a'8 a a a g4. f8 | e4 d c2
+ch C | C | G C | C G C . | C | C | G C | C G C . | G | C G | C D | G D G . | C | C | F C | C G C .
+
+@we-wish-you | We Wish You a Merry Christmas | Traditional English | 1935 | G | 3/4 | 150 | Holiday | pickup=1
+mel d4 | g g8 a g fs | e4 e e | a a8 b a g | fs4 d d | b' b8 c b a | g4 e d8 d | e4 a fs | g2 d4 | g g g | fs2 fs4 | g fs e | d2 a'4 | b a8 a g g | d'4 d, d8 d | e4 a fs | g2.
+ch G | C | A | D | B | Em | C D D | G | G | D | A | D | G | D | C D D | G
+
+@o-christmas-tree | O Christmas Tree | Traditional German | 1824 | F | 3/4 | 90 | Holiday | pickup=0.5
+mel c8 | f8. f16 f4. g8 | a8. a16 a4. a8 | g a bf4 e, | g f r8 c'8 | c a d4. c8 | c8. bf16 bf4. bf8 | bf g c4. bf8 | bf8. a16 a4. c,8 | f8. f16 f4. g8 | a8. a16 a4. a8 | g a bf4 e, | g f2
+ch F | F | C | F | F Bf Bf | Gm | C | F | F | F | C | F
+
+@good-king-wenceslas | Good King Wenceslas | Traditional (Piae Cantiones) | 1582 | G | 4/4 | 120 | Holiday
+mel g'4 g g a | g g d2 | e4 d e fs | g2 g | g4 g g a | g g d2 | e4 d e fs | g2 g | d'4 c b a | b a g2 | e4 d e fs | g2 g | d4 d e fs | g g a2 | d4 c b a | g2 c | g1
+ch G | G | C D | G | G | G | C D | G | G D | G | C D | G | G D | G D | G D | G C | G
+
+@first-noel | The First Noel | Traditional English | 1833 | C | 3/4 | 100 | Holiday, Hymns | pickup=1
+mel e8 d | c4. d8 e f | g2 a8 b | c4 b a | g2 a8 b | c4 b a | g a b | c g f | e2 e8 d | c4. d8 e f | g2 a8 b | c4 b a | g2 a8 b | c4 b a | g a b | c g f | e2 e8 d | c4. d8 e f | g2 c8 b | a2 a4 | g2. | c4 b a | g a b | c g f | e2.
+ch C | C | F | C | F | C . G | C C F | C | C | C | F | C | F | C . G | C C F | C | C | C | F | C | F | C . G | C C F | C
+
+@carol-of-the-bells | Carol of the Bells | Mykola Leontovych | 1914 | Am | 3/4 | 160 | Holiday, Movies | Home Alone (1990)
+mel c'4 b8 c a4 | c4 b8 c a4 | c4 b8 c a4 | c4 b8 c a4 | c4 b8 c a4 | c4 b8 c a4 | c4 b8 c a4 | c4 b8 c a4 | e'4 d8 e c4 | e4 d8 e c4 | e4 d8 e c4 | e4 d8 e c4 | c4 b8 c a4 | c4 b8 c a4 | c4 b8 c a4 | c4 b8 c a4
+ch Am | Am | F | F | Am | Am | F | F | C | C | Am | Am | F | F | Am | Am
+
+@auld-lang-syne | Auld Lang Syne | Traditional Scottish | 1799 | F | 4/4 | 90 | Holiday, Folk, Movies | It's a Wonderful Life (1946); When Harry Met Sally... (1989) | pickup=1
+mel c4 | f4. f8 f4 a | g4. f8 g4 a | f4. f8 a4 c | d2. d4 | c4. a8 a4 f | g4. f8 g4 a | f4. d8 d4 c | f2. d'4 | c4. a8 a4 f | g4. f8 g4 d' | c4. a8 a4 c | d2. d4 | c4. a8 a4 f | g4. f8 g4 a | f4. d8 d4 c | f2.
+ch F | C | F | Bf | F | C | Bf C | F | F | C | F | Bf | F | C | Bf C | F
+
+@danny-boy | Danny Boy (Londonderry Air) | Traditional Irish | 1855 | C | 4/4 | 70 | Folk | pickup=1.5
+mel b8 c d | e4. d8 e a g e | d c a4 r8 c e f | g4. a8 g e c e | d2 r8 b c d | e4. d8 e a g e | d c a4 r8 b c d | e4. f8 e d c d | c2 r8 g' a b | c4. b8 b a g a | g e c4 r8 g' a b | c4. b8 b a g e | d2 r8 g g g | e'4. d8 d c a c | g e c4 r8 b c d | e a g e d c a b | c1
+ch C | F | C | G | C | F | C G | C | F | C | Am F | G | C F | C | C G | C
+
+@yankee-doodle | Yankee Doodle | Traditional American | 1780 | C | 2/4 | 100 | Folk, Kids, Marches
+mel c'8 c d e | c e d4 | c8 c d e | c4 b | c8 c d e | f e d c | b g a b | c4 c | a8. b16 a8 g | a b c4 | g8. a16 g8 f | e4 g | a8. b16 a8 g | a b c a | g c b d | c4 c
+ch C | C G | C | C G | C | F | G | C | F | F | C | C | F | F | C G | C
+
+@this-old-man | This Old Man | Traditional English | 1906 | C | 4/4 | 120 | Kids
+mel g'4 e g2 | g4 e g2 | a4 g f e | d e f e8 f | g4 c,4 c8 c c4 | c8 d e f g2 | g4 d d f | e d c2
+ch C | C | F C | G | C | C | G | G C
+
+@pop-goes-the-weasel | Pop! Goes the Weasel | Traditional English | 1852 | C | 6/8 | 110 | Kids
+mel c4 c8 d4 d8 | e8 g e c4 r8 | c4 c8 d4 d8 | e4. c | c4 c8 d4 d8 | e8 g e c4 r8 | a'4. d,4 f8 | e4. c4 r8
+ch C G | C | C G | C | C G | C | F G | C
+
+@skip-to-my-lou | Skip to My Lou | Traditional American | 1844 | C | 4/4 | 120 | Kids, Folk
+mel e4 e c c | e e8 e g2 | d4 d b b | d d8 d f2 | e4 e c c | e e8 e g2 | d4 e8 f e4 d | c2 c
+ch C | C | G | G | C | C | G | C
+
+@bingo | Bingo | Traditional | 1780 | G | 4/4 | 120 | Kids | pickup=1
+mel d4 | g g d d | e e d d | g g a a | b2 g | b4 b c8 c c4 | a a b8 b b4 | g g a8 a a g | fs d e fs g4 g
+ch G | C G | G D | G | G C | D G | Em Am | D G
+
+@the-entertainer-theme | The Entertainer | Scott Joplin | 1902 | C | 4/4 | 120 | Jazz, Movies | The Sting (1973) | pickup=1 | group=the-entertainer
+mel d8 ds | e c'4 e,8 c'4 e,8 c'~ | c2~ c8 c d ds | e c d e~ e b d4 | c2. d,8 ds | e c'4 e,8 c'4 e,8 c'~ | c2. a8 g | fs a c e~ e d c a | d2. d,8 ds | e c'4 e,8 c'4 e,8 c'~ | c2~ c8 c d ds | e c d e~ e b d4 | c2. c8 d | e c d e~ e c d c | e c d e~ e c d c | e c d e~ e b d4 | c2.
+ch C | F | C G | C | C | F | D | G | C | F | C G | C | C | C | C G | C
+
+@bridal-chorus | Bridal Chorus (Here Comes the Bride) | Richard Wagner | 1850 | F | 2/4 | 60 | Classical, Opera
+mel c4 f8. f16 | f2 | c4 g'8. e16 | f2 | c4 f8. bf16 | bf4 a8. g16 | f4 e8. f16 | g2 | c,4 f8. f16 | f2 | c4 g'8. e16 | f2 | c4 f8. a16 | c4 a8. f16 | d4 g8. a16 | f2
+ch F | F | C | F | F Bf | Bf | F C | C | F | F | C | F | F | F | Gm C | F
+
+@surprise-symphony | Surprise Symphony (theme) | Joseph Haydn | 1791 | C | 2/4 | 60 | Classical, Kids
+mel c8 c e e | g g e4 | f8 f d d | b b g4 | c8 c e e | g g e4 | c'8 c fs, fs | g4 r
+ch C | C | G | G | C | C | C D | G
+
+@can-can | Can-Can (Infernal Galop) | Jacques Offenbach | 1858 | C | 4/4 | 140 | Classical, Opera, Movies | Moulin Rouge! (2001)
+mel c2 d8 f e d | g4 g g8 a e f | d4 d d8 f e d | c c' b a g f e d | c2 d8 f e d | g4 g g8 a e f | d4 d d8 f e d | c g' d e c4 r
+ch C | C | G | C G | C | C | G | C G C .
+
+@william-tell | William Tell Overture (finale) | Gioachino Rossini | 1829 | C | 2/4 | 100 | Classical, Opera, Movies, Disney | The Lone Ranger (2013) | pickup=0.5
+mel g'16 g | g8 g16 g g8 g16 g | c8 d e g,16 g | g8 g16 g c8 e16 e | d8 b g g16 g | g8 g16 g g8 g16 g | c8 d e c16 e | g4~ g16 f e d | c8 e c r
+ch C | C | C | G | C | C | C G | C
+
+@home-on-the-range | Home on the Range | Daniel E. Kelley | 1873 | F | 3/4 | 110 | Folk | pickup=1
+mel c4 | c f g | a2 f8 e | d4 bf' bf | bf2 a8 bf | c4 f, f | f e f | g2.~ | g2 c,4 | c f g | a2 f8 e | d4 bf' bf | bf2 bf8 bf | a4. g8 f4 | e4. f8 g4 | f2.~ | f2. | c'2. | bf4. a8 g4 | a2.~ | a2 c,8 c | f2 f4 | f4. e8 f4 | g2.~ | g2 c,4 | c f g | a2 f8 e | d4 bf' bf | bf2 bf8 bf | a4. g8 f4 | e4. f8 g4 | f2.~ | f2.
+ch F | F | Bf | Bf | F | G | C | C | F | F | Bf | Bf | F | C | F | F | F | C | F | F | Dm | G | C | C | F | F | Bf | Bf | F | C | F | F
+
+@drunken-sailor | Drunken Sailor | Traditional sea shanty | 1839 | Dm | 4/4 | 130 | Folk
+mel a'4 a8 a a4 a8 a | a4 d, f a | g4 g8 g g4 g8 g | g4 c, e g | a4 a8 a a4 a8 a | a4 b c d | c a g e | d2 d
+ch Dm | Dm | C | C | Dm | Dm | C | Dm
+
+@sakura | Sakura Sakura | Traditional Japanese | 1888 | Am | 4/4 | 80 | Folk
+mel a'4 a b2 | a4 a b2 | a4 b c b | a b8 a f2 | e4 c e f | e e8 c b2 | a'4 b c b | a b8 a f2 | e4 c e f | e e8 c b2 | a'4 a b2 | a4 a b2 | e,4 f b8 a f4 | e1
+ch Am | Am | Am | F | Am | E | Am | F | Am | E | Am | Am | F | Am
+
+@battle-hymn | Glory, Glory, Hallelujah (chorus) | William Steffe | 1856 | C | 4/4 | 100 | Marches, Hymns, Folk
+mel g'4. f8 e8. g16 c8. d16 | e2 c2 | a4. b8 c8. b16 c8. a16 | g2 e | g4. f8 e8. g16 c8. d16 | e2 c2 | d4 d c b | c1
+ch C | C | F | C | C | C Am | G | C
+
+@clementine | Oh My Darling, Clementine | Percy Montrose | 1884 | F | 3/4 | 110 | Folk | pickup=1
+mel f8. f16 | f4 c a'8. a16 | a4 f f8. a16 | c4 c bf8. a16 | g2 g8. a16 | bf4 bf a8. g16 | a4 f f8. a16 | g4. c,8 e8. g16 | f2.
+ch F | F | F | C | C | F | C | F
+
+@ride-of-the-valkyries | Ride of the Valkyries | Richard Wagner | 1856 | Am | 9/8 | 120 | Classical, Opera, Movies | Apocalypse Now (1979)
+mel a'8. e16 a8 c4. a | c8. a16 c8 e4. c | e8. c16 e8 g4. g, | c8. g16 c8 e2. | a,8. e16 a8 c4. a | c8. a16 c8 e4. c | e8. c16 e8 g4. g, | c8. g16 c8 e2.
+ch Am | Am | C | C | Am | Am | C | C
+
+@also-sprach-zarathustra | Also sprach Zarathustra (opening) | Richard Strauss | 1896 | C | 4/4 | 80 | Classical, Movies | 2001: A Space Odyssey (1968)
+mel c1 | g' | c | e8 ef8~ ef2. | c,1 | g' | c | ef8 e8~ e2.
+ch - | - | - | Cm | - | - | - | C
+
+@mozart-symphony-40 | Symphony No. 40 (theme) | Wolfgang Amadeus Mozart | 1788 | Am | 4/4 | 180 | Classical | pickup=1
+mel f8 e | e4 f8 e e4 f8 e | e4 c' r c8 b | a4 a8 g f4 f8 e | d4 d r e8 d | d4 e8 d d4 e8 d | d4 b' r b8 a | gs4 gs8 f e4 e8 d | c4 c r
+ch Am | Am | Dm | Dm | E | E | E | Am
+
+@eine-kleine | Eine kleine Nachtmusik (opening) | Wolfgang Amadeus Mozart | 1787 | C | 4/4 | 120 | Classical
+mel c'4 r8 g c4 r8 g | c g c e g4 r | f4 r8 d f4 r8 d | f d b d g,4 r | c4 r8 g c4 r8 g | c g c e g4 r | f4 r8 d f4 r8 d | f d b d g,4 r
+ch C | C | G | G | C | C | G | G
+
+# ---- Original pieces written for this app, so the modern styles aren't empty ----
+
+@twelve-bar-blues | Kitchen Blues | Written for this app | 2026 | C | 4/4 | 120 | Jazz, Modern
+mel c4 ef8 e g4 a | c2 a4 g | c,4 ef8 e g4 a | c1 | f,4 a c d | ef d c a | c,4 ef8 e g4 a | c2 g | g4 b d f | f, a c ef | c4 a g ef8 d | c1
+ch C7 | C7 | C7 | C7 | F7 | F7 | C7 | C7 | G7 | F7 | C7 | C7
+
+@four-chord-pop | Four Chords | Written for this app | 2026 | C | 4/4 | 100 | Modern
+mel e'4. d8 c4 d | d4. c8 b4 g | c4. b8 a4 c | a2. g8 a | c4. c8 e4 d | d4. e8 d4 b | c4. d8 e4 c | c2. d4 | g4 g8 e~ e4 d | d4 d8 b~ b4 d | e4 e8 c~ c4 a | c2. d4 | e4. g8 e4 d | d2 b4 g | a4. b8 c4 b | c1
+ch C | G | Am | F | C | G | Am | F | C | G | Am | F | C | G | F G | C
+
+@castle-ballroom | Castle Ballroom | Written for this app | 2026 | F | 3/4 | 110 | Modern, Kids
+mel c4 f a | c2 a4 | d2 c4 | c2. | d2 c4 | bf2 a4 | g2 a4 | g2. | c,4 f a | c2 a4 | d2 f4 | d2. | c4 bf a | g2 e4 | f2.~ | f2.
+ch F | F | Bf | F | Bf | Gm | C | C | F | F | Bf | Bf | F | C | F | F
+
+@island-breeze | Island Breeze | Written for this app | 2026 | C | 4/4 | 110 | Modern
+mel c8 e g4 a8 g e4 | f8 a c4 b8 a g4 | e8 g c4 d8 c a4 | g2 r4 g | a8 a c4 a8 g e4 | f8 a g4 e8 d c4 | d8 e f4 g8 f d4 | c2. r4 | c8 e g4 a8 g e4 | f8 a c4 b8 a g4 | e8 g c4 d8 c a4 | g2 r4 g | a8 a c4 a8 g e4 | f8 a g4 e8 d c4 | d8 e f4 g8 f d4 | c2. r4
+ch C | F G | C F | G | F C | F C | G | C | C | F G | C F | G | F C | F C | G | C
+
+@midnight-chase | Midnight Chase | Written for this app | 2026 | Am | 4/4 | 130 | Modern
+mel a'8 a c a e' e d c | b b d b f' e d b | a a c a e' a g e | f e d c b4 e, | a8 a c a e' e d c | b b d b f' e d b | c c e c a' g e c | b4 gs a2
+ch Am | E | Am | Dm E | Am | E | Am | E . Am .
+
+@rainy-window | Rainy Window | Written for this app | 2026 | Am | 4/4 | 70 | Modern
+mel e'2 c4 b | c2. a4 | d2 b4 a | g1 | c2 a4 g | a2. f4 | e f gs b | a1 | c2 d4 e | f2. e4 | d2 c4 b | c2 e | f2 d4 f | e2 c | b4 c d gs, | a1
+ch Am | F | G | C | F | Dm | E | Am | F | F | G | C Am | Dm | Am | E | Am
+
+@swing-street | Swing Street | Written for this app | 2026 | F | 4/4 | 130 | Jazz, Modern
+mel f4 a c d | ef2 d4 c | bf d f, a | g1 | g4 bf d e | f2 e4 d | c a g e | f1 | f4 a c d | ef2 d4 c | bf d f, a | g1 | g4 bf d e | f2 e4 d | c a g e | f1
+ch F | F7 | Bf | C | Gm | Bf | F C | F | F | F7 | Bf | C | Gm | Bf | F C | F
+
+@robot-dance | Robot Dance | Written for this app | 2026 | Dm | 4/4 | 120 | Modern
+mel d8 d f d a' g f4 | c8 c e c g' f e4 | bf8 bf d bf f' e d4 | a8 a cs a e' cs a4 | d8 d f d a' g f4 | c8 c e c g' f e4 | bf8 bf d bf f' e d4 | d8 f a d a f d4
+ch Dm | C | Bf | A | Dm | C | Bf | Dm
+
+@beethoven-fifth | Symphony No. 5 (opening) | Ludwig van Beethoven | 1808 | Cm | 2/4 | 160 | Classical, Movies, Disney | Fantasia 2000 (1999)
+mel r8 g' g g | ef2 | r8 f f f | d2~ | d2 | r8 g g g | ef af af af | g ef' ef ef | c2 | r8 g g g | d af' af af | g f' f f | d2
+ch - | - | - | - | - | - | Cm | Cm | Cm | - | G | G | G

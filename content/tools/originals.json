@@ -1,0 +1,6381 @@
+{
+ "ftp/AlkanCV/O31/alkan-op31-1/alkan-op31-1.ly": {
+  "id": "alkan-prelude",
+  "title": "Prélude",
+  "composer": "Charles-Valentin Alkan",
+  "year": 1846,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Karsten Hens, Mutopia Project, Mutopia-2009/12/15-1731"
+ },
+ "ftp/AlkanCV/O31/alkan-op31-2/alkan-op31-2.ly": {
+  "id": "alkan-prelude-no-2",
+  "title": "Prélude No. 2",
+  "composer": "Charles-Valentin Alkan",
+  "year": 1846,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Karsten Hens, Mutopia Project, Mutopia-2010/02/08-1742"
+ },
+ "ftp/AlkanCV/O31/alkan-op31-8/alkan-op31-8.ly": {
+  "id": "alkan-chanson-de-la-folle-au-bord-de-la-mer",
+  "title": "Chanson de la Folle au Bord de la Mer",
+  "composer": "Charles-Valentin Alkan",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Anonymous, Mutopia Project, Mutopia-2018/09/24-2232"
+ },
+ "ftp/Anonymous/lanative/lanative.ly": {
+  "id": "anonymous-la-native",
+  "title": "La Native",
+  "composer": "Anonymous",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Martin Usher, Mutopia Project, Mutopia-2006/02/25-679"
+ },
+ "ftp/Anonymous/lesgraces/lesgraces.ly": {
+  "id": "anonymous-les-graces",
+  "title": "Les Graces",
+  "composer": "Anonymous",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Martin Usher, Mutopia Project, Mutopia-2006/02/25-680"
+ },
+ "ftp/AscherJ/biga/biga.ly": {
+  "id": "ascher-alice-where-art-thou",
+  "title": "Alice, Where Art Thou?",
+  "composer": "Joseph Ascher",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stan Sanderson, Mutopia Project, Mutopia-2015/01/16-449"
+ },
+ "ftp/BachCPE/cpe-bach-rondo/cpe-bach-rondo.ly": {
+  "id": "bach-rondo-in-e-flat-major",
+  "title": "Rondo in E-flat Major",
+  "composer": "C. P. E. Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2015/04/03-177"
+ },
+ "ftp/BachJS/BWV1006a/bwv-1006a_1/bwv-1006a_1.ly": {
+  "id": "bach-bwv-1006a-prelude",
+  "title": "BWV 1006a - Prélude",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Hajo Dezelski, Mutopia Project, Mutopia-2008/07/13-1476"
+ },
+ "ftp/BachJS/BWV1006a/bwv-1006a_2/bwv-1006a_2.ly": {
+  "id": "bach-bwv-1006a-loure",
+  "title": "BWV 1006a - Loure",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Hajo Dezelski, Mutopia Project, Mutopia-2008/07/13-1477"
+ },
+ "ftp/BachJS/BWV1006a/bwv-1006a_3/bwv-1006a_3.ly": {
+  "id": "bach-bwv-1006a-gavotte-en-rondeau",
+  "title": "BWV 1006a - Gavotte en Rondeau",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Hajo Dezelski, Mutopia Project, Mutopia-2008/07/17-1480"
+ },
+ "ftp/BachJS/BWV1006a/bwv-1006a_4/bwv-1006a_4.ly": {
+  "id": "bach-bwv-1006a-menuet-i",
+  "title": "BWV 1006a - Menuet I",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Hajo Dezelski, Mutopia Project, Mutopia-2008/07/17-1481"
+ },
+ "ftp/BachJS/BWV1006a/bwv-1006a_5/bwv-1006a_5.ly": {
+  "id": "bach-bwv-1006a-menuet-ii",
+  "title": "BWV 1006a - Menuet II",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Hajo Dezelski, Mutopia Project, Mutopia-2008/07/17-1482"
+ },
+ "ftp/BachJS/BWV1006a/bwv-1006a_6/bwv-1006a_6.ly": {
+  "id": "bach-bwv-1006a-bourree",
+  "title": "BWV 1006a - Bourrée",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Hajo Dezelski, Mutopia Project, Mutopia-2008/07/17-1483"
+ },
+ "ftp/BachJS/BWV1006a/bwv-1006a_7/bwv-1006a_7.ly": {
+  "id": "bach-bwv-1006a-gigue",
+  "title": "BWV 1006a - Gigue",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Hajo Dezelski, Mutopia Project, Mutopia-2008/07/17-1484"
+ },
+ "ftp/BachJS/BWV117a/BWV-117a/BWV-117a.ly": {
+  "id": "bach-polonaise-in-f-major-bwv-117a",
+  "title": "Polonaise in F major, BWV 117a",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Steven McDougall, Mutopia Project, Mutopia-2007/07/26-1013"
+ },
+ "ftp/BachJS/BWV515/anna-magdalena-20a/anna-magdalena-20a.ly": {
+  "id": "bach-aria",
+  "title": "Aria",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Allen Garvin, Mutopia Project, Mutopia-2013/01/22-78"
+ },
+ "ftp/BachJS/BWV772/bach-invention-01/bach-invention-01.ly": {
+  "id": "bach-invention-1",
+  "title": "Invention 1",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by jeff covey, Mutopia Project, Mutopia-2008/06/15-40"
+ },
+ "ftp/BachJS/BWV773/bach-invention-02/bach-invention-02.ly": {
+  "id": "bach-invention-2",
+  "title": "Invention 2",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Allen Garvin, Mutopia Project, Mutopia-2008/06/15-58"
+ },
+ "ftp/BachJS/BWV774/bach-invention-03/bach-invention-03.ly": {
+  "id": "bach-invention-3",
+  "title": "Invention 3",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Allen Garvin, Mutopia Project, Mutopia-2008/06/15-70"
+ },
+ "ftp/BachJS/BWV775/bach-invention-04/bach-invention-04.ly": {
+  "id": "bach-invention-4",
+  "title": "Invention 4",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Allen Garvin, Mutopia Project, Mutopia-2008/06/15-67"
+ },
+ "ftp/BachJS/BWV776/bach-invention-05/bach-invention-05.ly": {
+  "id": "bach-invention-5",
+  "title": "Invention 5",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Allen Garvin, Mutopia Project, Mutopia-2008/06/15-55"
+ },
+ "ftp/BachJS/BWV777/bach-invention-06/bach-invention-06.ly": {
+  "id": "bach-invention-6",
+  "title": "Invention 6",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by jeff covey, Mutopia Project, Mutopia-2008/06/15-159"
+ },
+ "ftp/BachJS/BWV778/bach-invention-07/bach-invention-07.ly": {
+  "id": "bach-invention-7",
+  "title": "Invention 7",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Allen Garvin, Mutopia Project, Mutopia-2009/05/09-73"
+ },
+ "ftp/BachJS/BWV779/bach-invention-08/bach-invention-08.ly": {
+  "id": "bach-invention-8",
+  "title": "Invention 8",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Allen Garvin, Mutopia Project, Mutopia-2008/06/15-61"
+ },
+ "ftp/BachJS/BWV780/bach-invention-09/bach-invention-09.ly": {
+  "id": "bach-invention-9",
+  "title": "Invention 9",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by jeff covey, Mutopia Project, Mutopia-2008/06/15-171"
+ },
+ "ftp/BachJS/BWV781/bach-invention-10/bach-invention-10.ly": {
+  "id": "bach-invention-10",
+  "title": "Invention 10",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Allen Garvin, Mutopia Project, Mutopia-2008/06/15-62"
+ },
+ "ftp/BachJS/BWV782/bach-invention-11/bach-invention-11.ly": {
+  "id": "bach-invention-11",
+  "title": "Invention 11",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Allen Garvin, Mutopia Project, Mutopia-2008/06/15-71"
+ },
+ "ftp/BachJS/BWV783/bach-invention-12/bach-invention-12.ly": {
+  "id": "bach-invention-12",
+  "title": "Invention 12",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by jeff covey, Mutopia Project, Mutopia-2008/06/15-174"
+ },
+ "ftp/BachJS/BWV784/bach-invention-13/bach-invention-13.ly": {
+  "id": "bach-invention-13",
+  "title": "Invention 13",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Allen Garvin, Mutopia Project, Mutopia-2008/06/15-59"
+ },
+ "ftp/BachJS/BWV785/bach-invention-14/bach-invention-14.ly": {
+  "id": "bach-invention-14",
+  "title": "Invention 14",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Allen Garvin, Mutopia Project, Mutopia-2008/06/15-72"
+ },
+ "ftp/BachJS/BWV786/bach-invention-15/bach-invention-15.ly": {
+  "id": "bach-invention-15",
+  "title": "Invention 15",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Allen Garvin, Mutopia Project, Mutopia-2008/08/23-68"
+ },
+ "ftp/BachJS/BWV787/bwv787/bwv787.ly": {
+  "id": "bach-sinfonia-1",
+  "title": "Sinfonia 1",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Olivier Vermersch, Mutopia Project, Mutopia-2008/06/15-142"
+ },
+ "ftp/BachJS/BWV788/bwv788/bwv788.ly": {
+  "id": "bach-sinfonia-2",
+  "title": "Sinfonia 2",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Olivier Vermersch, Mutopia Project, Mutopia-2008/06/15-140"
+ },
+ "ftp/BachJS/BWV789/bwv789/bwv789.ly": {
+  "id": "bach-sinfonia-3",
+  "title": "Sinfonia 3",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Olivier Vermersch, Mutopia Project, Mutopia-2008/06/15-143"
+ },
+ "ftp/BachJS/BWV790/bwv790/bwv790.ly": {
+  "id": "bach-sinfonia-4",
+  "title": "Sinfonia 4",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Olivier Vermersch, Mutopia Project, Mutopia-2008/06/15-172"
+ },
+ "ftp/BachJS/BWV791/bwv791/bwv791.ly": {
+  "id": "bach-sinfonia-5",
+  "title": "Sinfonia 5",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Olivier Vermersch, Mutopia Project, Mutopia-2008/06/15-204"
+ },
+ "ftp/BachJS/BWV792/bwv792/bwv792.ly": {
+  "id": "bach-sinfonia-6",
+  "title": "Sinfonia 6",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Olivier Vermersch, Mutopia Project, Mutopia-2008/06/15-173"
+ },
+ "ftp/BachJS/BWV793/bwv793/bwv793.ly": {
+  "id": "bach-sinfonia-7",
+  "title": "Sinfonia 7",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Olivier Vermersch, Mutopia Project, Mutopia-2008/06/15-175"
+ },
+ "ftp/BachJS/BWV794/bwv794/bwv794.ly": {
+  "id": "bach-sinfonia-8",
+  "title": "Sinfonia 8",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Olivier Vermersch, Mutopia Project, Mutopia-2008/06/15-176"
+ },
+ "ftp/BachJS/BWV795/bwv795/bwv795.ly": {
+  "id": "bach-sinfonia-9",
+  "title": "Sinfonia 9",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Olivier Vermersch, Mutopia Project, Mutopia-2011/06/14-199"
+ },
+ "ftp/BachJS/BWV796/bwv796/bwv796.ly": {
+  "id": "bach-sinfonia-10",
+  "title": "Sinfonia 10",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Olivier Vermersch, Mutopia Project, Mutopia-2008/06/15-205"
+ },
+ "ftp/BachJS/BWV797/bwv797/bwv797.ly": {
+  "id": "bach-sinfonia-11",
+  "title": "Sinfonia 11",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Olivier Vermersch, Mutopia Project, Mutopia-2008/06/15-200"
+ },
+ "ftp/BachJS/BWV798/bwv798/bwv798.ly": {
+  "id": "bach-sinfonia-12",
+  "title": "Sinfonia 12",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Olivier Vermersch, Mutopia Project, Mutopia-2008/06/15-144"
+ },
+ "ftp/BachJS/BWV799/bwv799/bwv799.ly": {
+  "id": "bach-sinfonia-13",
+  "title": "Sinfonia 13",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Olivier Vermersch, Mutopia Project, Mutopia-2008/06/15-206"
+ },
+ "ftp/BachJS/BWV800/bwv800/bwv800.ly": {
+  "id": "bach-sinfonia-14",
+  "title": "Sinfonia 14",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Olivier Vermersch, Mutopia Project, Mutopia-2008/06/15-213"
+ },
+ "ftp/BachJS/BWV801/bwv801/bwv801.ly": {
+  "id": "bach-sinfonia-15",
+  "title": "Sinfonia 15",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Olivier Vermersch, Mutopia Project, Mutopia-2008/06/15-145"
+ },
+ "ftp/BachJS/BWV816/french-suite-5/french-suite-5-lys/french-suite-5-allemande.ly": {
+  "id": "bach-french-suite-no-5-allemande",
+  "title": "French Suite No. 5: Allemande",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Joel Mayes, Mutopia Project, Mutopia-2008/06/17-99"
+ },
+ "ftp/BachJS/BWV816/french-suite-5/french-suite-5-lys/french-suite-5-bourree.ly": {
+  "id": "bach-french-suite-no-5-bourree",
+  "title": "French Suite No. 5: Bourree",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Joel Mayes, Mutopia Project, Mutopia-2008/06/17-99"
+ },
+ "ftp/BachJS/BWV816/french-suite-5/french-suite-5-lys/french-suite-5-courante.ly": {
+  "id": "bach-french-suite-no-5-courante",
+  "title": "French Suite No. 5: Courante",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Joel Mayes, Mutopia Project, Mutopia-2008/06/17-99"
+ },
+ "ftp/BachJS/BWV816/french-suite-5/french-suite-5-lys/french-suite-5-gavotte.ly": {
+  "id": "bach-french-suite-no-5-gavotte",
+  "title": "French Suite No. 5: Gavotte",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Joel Mayes, Mutopia Project, Mutopia-2008/06/17-99"
+ },
+ "ftp/BachJS/BWV816/french-suite-5/french-suite-5-lys/french-suite-5-gigue.ly": {
+  "id": "bach-french-suite-no-5-gigue",
+  "title": "French Suite No. 5: Gigue",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Joel Mayes, Mutopia Project, Mutopia-2008/06/17-99"
+ },
+ "ftp/BachJS/BWV816/french-suite-5/french-suite-5-lys/french-suite-5-loure.ly": {
+  "id": "bach-french-suite-no-5-loure",
+  "title": "French Suite No. 5: Loure",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Joel Mayes, Mutopia Project, Mutopia-2008/06/17-99"
+ },
+ "ftp/BachJS/BWV816/french-suite-5/french-suite-5-lys/french-suite-5-sarabande.ly": {
+  "id": "bach-french-suite-no-5-sarabande",
+  "title": "French Suite No. 5: Sarabande",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Joel Mayes, Mutopia Project, Mutopia-2008/06/17-99"
+ },
+ "ftp/BachJS/BWV817/french-suite-6/french-suite-6-lys/bach-french-suite-6-allemande.ly": {
+  "id": "bach-french-suite-no-6-allemande",
+  "title": "French Suite No. 6: Allemande",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Knute Snortum, Mutopia Project, Mutopia-2014/04/27-1935"
+ },
+ "ftp/BachJS/BWV817/french-suite-6/french-suite-6-lys/bach-french-suite-6-bourree.ly": {
+  "id": "bach-french-suite-no-6-bourree",
+  "title": "French Suite No. 6: Bourree",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Knute Snortum, Mutopia Project, Mutopia-2014/04/27-1935"
+ },
+ "ftp/BachJS/BWV817/french-suite-6/french-suite-6-lys/bach-french-suite-6-courante.ly": {
+  "id": "bach-french-suite-no-6-courante",
+  "title": "French Suite No. 6: Courante",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Knute Snortum, Mutopia Project, Mutopia-2014/04/27-1935"
+ },
+ "ftp/BachJS/BWV817/french-suite-6/french-suite-6-lys/bach-french-suite-6-gavotte.ly": {
+  "id": "bach-french-suite-no-6-gavotte",
+  "title": "French Suite No. 6: Gavotte",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Knute Snortum, Mutopia Project, Mutopia-2014/04/27-1935"
+ },
+ "ftp/BachJS/BWV817/french-suite-6/french-suite-6-lys/bach-french-suite-6-gigue.ly": {
+  "id": "bach-french-suite-no-6-gigue",
+  "title": "French Suite No. 6: Gigue",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Knute Snortum, Mutopia Project, Mutopia-2014/04/27-1935"
+ },
+ "ftp/BachJS/BWV817/french-suite-6/french-suite-6-lys/bach-french-suite-6-menuet.ly": {
+  "id": "bach-french-suite-no-6-menuet",
+  "title": "French Suite No. 6: Menuet",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Knute Snortum, Mutopia Project, Mutopia-2014/04/27-1935"
+ },
+ "ftp/BachJS/BWV817/french-suite-6/french-suite-6-lys/bach-french-suite-6-polonaise.ly": {
+  "id": "bach-french-suite-no-6-polonaise",
+  "title": "French Suite No. 6: Polonaise",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY 4.0",
+  "credit": "Typeset by Javier Ruiz-Alma, Mutopia Project, Mutopia-2014/04/27-1935"
+ },
+ "ftp/BachJS/BWV817/french-suite-6/french-suite-6-lys/bach-french-suite-6-sarabande.ly": {
+  "id": "bach-french-suite-no-6-sarabande",
+  "title": "French Suite No. 6: Sarabande",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Knute Snortum, Mutopia Project, Mutopia-2014/04/27-1935"
+ },
+ "ftp/BachJS/BWV828/4-Partita/4-Partita-lys/bwv828.ly": {
+  "id": "bach-partita-4-bwv-828",
+  "title": "Partita 4, BWV 828",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Urs Metzger, Mutopia Project, Mutopia-2016/04/20-2114"
+ },
+ "ftp/BachJS/BWV846/wtk1-fugue1/wtk1-fugue1.ly": {
+  "id": "bach-well-tempered-clavier-i-fugue-i",
+  "title": "Well-Tempered Clavier I, Fugue I",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Andreas Scherer, Mutopia Project, Mutopia-2013/03/22-4"
+ },
+ "ftp/BachJS/BWV846/wtk1-prelude1/wtk1-prelude1.ly": {
+  "id": "bach-prelude-c",
+  "title": "Prelude in C major, BWV 846",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical",
+   "Movies"
+  ],
+  "heardIn": [
+   "Bagdad Cafe (1987)"
+  ],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Tobias Erbsland, Mutopia Project, Mutopia-2011/09/12-5"
+ },
+ "ftp/BachJS/BWV847/bwv847a/bwv847a.ly": {
+  "id": "bach-well-tempered-clavier-i-prelude-ii",
+  "title": "Well-Tempered Clavier I, Prelude II",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Davide Castellone, Mutopia Project, Mutopia-2006/07/02-550"
+ },
+ "ftp/BachJS/BWV847/fuga2/fuga2.ly": {
+  "id": "bach-well-tempered-clavier-i-fugue-ii",
+  "title": "Well-Tempered Clavier I, Fugue II",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Urs Metzger, Mutopia Project, Mutopia-2014/03/02-1941"
+ },
+ "ftp/BachJS/BWV848/bwv848a/bwv848a.ly": {
+  "id": "bach-well-tempered-clavier-i-prelude-iii",
+  "title": "Well-Tempered Clavier I, Prelude III",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Davide Castellone, Mutopia Project, Mutopia-2007/01/12-561"
+ },
+ "ftp/BachJS/BWV848/bwv848b/bwv848b.ly": {
+  "id": "bach-well-tempered-clavier-i-fugue-iii",
+  "title": "Well-Tempered Clavier I, Fugue III",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Davide Castellone, Mutopia Project, Mutopia-2007/01/12-569"
+ },
+ "ftp/BachJS/BWV849/bwv849a/bwv849a.ly": {
+  "id": "bach-well-tempered-clavier-i-prelude-iv",
+  "title": "Well-Tempered Clavier I, Prelude IV",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Davide Castellone, Mutopia Project, Mutopia-2006/07/02-562"
+ },
+ "ftp/BachJS/BWV849/bwv849b/bwv849b.ly": {
+  "id": "bach-well-tempered-clavier-i-fugue-iv",
+  "title": "Well-Tempered Clavier I, Fugue IV",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Davide Castellone, Mutopia Project, Mutopia-2006/07/02-596"
+ },
+ "ftp/BachJS/BWV850/bwv850a/bwv850a-lys/bwv850a.ly": {
+  "id": "bach-well-tempered-clavier-i-prelude-v",
+  "title": "Well-Tempered Clavier I, Prelude V",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Itay Perl, Mutopia Project, Mutopia-2008/07/30-1496"
+ },
+ "ftp/BachJS/BWV850/bwv850b/bwv850b-lys/bwv850b.ly": {
+  "id": "bach-well-tempered-clavier-i-fugue-v",
+  "title": "Well-Tempered Clavier I, Fugue V",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Sven Reichard, Mutopia Project, Mutopia-2018/10/08-2233"
+ },
+ "ftp/BachJS/BWV851/bwv851_fugue06/bwv851_fugue06.ly": {
+  "id": "bach-well-tempered-clavier-i-fugue-vi",
+  "title": "Well-Tempered Clavier I, Fugue VI",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stelios Samelis, Mutopia Project, Mutopia-2007/06/13-988"
+ },
+ "ftp/BachJS/BWV851/bwv851a/bwv851a.ly": {
+  "id": "bach-well-tempered-clavier-i-prelude-vi",
+  "title": "Well-Tempered Clavier I, Prelude VI",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Davide Castellone, Mutopia Project, Mutopia-2006/07/02-538"
+ },
+ "ftp/BachJS/BWV853/bwv853a/bwv853a.ly": {
+  "id": "bach-well-tempered-clavier-i-prelude-viii",
+  "title": "Well-Tempered Clavier I, Prelude VIII",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Davide Castellone, Mutopia Project, Mutopia-2008/05/21-563"
+ },
+ "ftp/BachJS/BWV853/bwv853b/bwv853b.ly": {
+  "id": "bach-well-tempered-clavier-i-fugue-viii",
+  "title": "Well-Tempered Clavier I, Fugue VIII",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Davide Castellone, Mutopia Project, Mutopia-2006/07/02-597"
+ },
+ "ftp/BachJS/BWV854/BWV854_Praeludium_IX_rh/BWV854_Praeludium_IX_rh.ly": {
+  "id": "bach-prelude-ix-bwv-854",
+  "title": "Prelude IX, BWV 854",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Mutopia contributor, Mutopia Project, Mutopia-2011/10/01-1791"
+ },
+ "ftp/BachJS/BWV855/bwv855a/bwv855a.ly": {
+  "id": "bach-well-tempered-clavier-i-prelude-x",
+  "title": "Well-Tempered Clavier I, Prelude X",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Davide Castellone, Mutopia Project, Mutopia-2006/07/02-545"
+ },
+ "ftp/BachJS/BWV855/bwv855b/bwv855b.ly": {
+  "id": "bach-well-tempered-clavier-i-fugue-x",
+  "title": "Well-Tempered Clavier I, Fugue X",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Davide Castellone, Mutopia Project, Mutopia-2006/07/02-546"
+ },
+ "ftp/BachJS/BWV856/BWV856_Fugue11/BWV856_Fugue11.ly": {
+  "id": "bach-well-tempered-clavier-i-fugue-xi",
+  "title": "Well-Tempered Clavier I, Fugue XI",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stelios Samelis, Mutopia Project, Mutopia-2007/04/21-964"
+ },
+ "ftp/BachJS/BWV856/BWV856_Praeludium11/BWV856_Praeludium11.ly": {
+  "id": "bach-well-tempered-clavier-i-prelude-xi",
+  "title": "Well-Tempered Clavier I, Prelude XI",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stelios Samelis, Mutopia Project, Mutopia-2007/04/21-963"
+ },
+ "ftp/BachJS/BWV857/BWV857_Fuga12/BWV857_Fuga12.ly": {
+  "id": "bach-well-tempered-clavier-i-fugue-xii",
+  "title": "Well-Tempered Clavier I, Fugue XII",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Sven Reichard, Mutopia Project, Mutopia-2018/06/04-2225"
+ },
+ "ftp/BachJS/BWV857/BWV857_Praeludium12/BWV857_Praeludium12.ly": {
+  "id": "bach-well-tempered-clavier-i-prelude-xii",
+  "title": "Well-Tempered Clavier I, Prelude XII",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Sven Reichard, Mutopia Project, Mutopia-2018/06/04-2226"
+ },
+ "ftp/BachJS/BWV860/BWV860_Fuga15/BWV860_Fuga15.ly": {
+  "id": "bach-fugue-15-bwv-860",
+  "title": "Fugue 15 - BWV 860",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stelios Samelis, Mutopia Project, Mutopia-2005/10/03-605"
+ },
+ "ftp/BachJS/BWV860/BWV860_Praeludium15/BWV860_Praeludium15.ly": {
+  "id": "bach-prelude-15-bwv-860",
+  "title": "Prelude 15 - BWV 860",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stelios Samelis, Mutopia Project, Mutopia-2005/10/02-604"
+ },
+ "ftp/BachJS/BWV861/BWV861_Fuga16/BWV861_Fuga16.ly": {
+  "id": "bach-well-tempered-clavier-i-fugue-xvi",
+  "title": "Well-Tempered Clavier I, Fugue XVI",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stelios Samelis, Mutopia Project, Mutopia-2011/10/12-805"
+ },
+ "ftp/BachJS/BWV861/BWV861_Praeludium16/BWV861_Praeludium16.ly": {
+  "id": "bach-well-tempered-clavier-i-prelude-xvi",
+  "title": "Well-Tempered Clavier I, Prelude XVI",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stelios Samelis, Mutopia Project, Mutopia-2006/08/17-806"
+ },
+ "ftp/BachJS/BWV862/bach-fugue17/bach-fugue17.ly": {
+  "id": "bach-well-tempered-clavier-i-fugue-xvii",
+  "title": "Well-Tempered Clavier I, Fugue XVII",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Andrew Hawryluk, Mutopia Project, Mutopia-2016/12/23-1375"
+ },
+ "ftp/BachJS/BWV862/bach-prelude17/bach-prelude17.ly": {
+  "id": "bach-well-tempered-clavier-i-prelude-xvii",
+  "title": "Well-Tempered Clavier I, Prelude XVII",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Andrew Hawryluk, Mutopia Project, Mutopia-2007/10/06-1045"
+ },
+ "ftp/BachJS/BWV865/BWV865_Fuga20/BWV865_Fuga20.ly": {
+  "id": "bach-well-tempered-clavier-i-fugue-xx",
+  "title": "Well-Tempered Clavier I, Fugue XX",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stelios Samelis, Mutopia Project, Mutopia-2015/08/21-807"
+ },
+ "ftp/BachJS/BWV865/BWV865_Praeludium20/BWV865_Praeludium20.ly": {
+  "id": "bach-well-tempered-clavier-i-prelude-xx",
+  "title": "Well-Tempered Clavier I, Prelude XX",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stelios Samelis, Mutopia Project, Mutopia-2015/09/01-670"
+ },
+ "ftp/BachJS/BWV869/BWV869_Praeludium24/BWV869_Praeludium24.ly": {
+  "id": "bach-well-tempered-clavier-i-prelude-24",
+  "title": "Well-Tempered Clavier I, Prelude 24",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Heikki Junes, Mutopia Project, Mutopia-2015/09/07-2049"
+ },
+ "ftp/BachJS/BWV869/bwv869b/bwv869b-lys/bwv869b.ly": {
+  "id": "bach-well-tempered-clavier-i-fugue-xxiv",
+  "title": "Well-Tempered Clavier I, Fugue XXIV",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Itay Perl, Mutopia Project, Mutopia-2015/09/01-1563"
+ },
+ "ftp/BachJS/BWV875/bwv875a/bwv875a.ly": {
+  "id": "bach-well-tempered-clavier-ii-prelude-vi",
+  "title": "Well-Tempered Clavier II, Prelude VI",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Gwenaël Joret, Mutopia Project, Mutopia-2007/05/11-974"
+ },
+ "ftp/BachJS/BWV878/f9/f9.ly": {
+  "id": "bach-well-tempered-clavier-ii-fugue-ix",
+  "title": "Well-Tempered Clavier II, Fugue IX",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Gérard Gréco, Mutopia Project, Mutopia-2008/03/04-1328"
+ },
+ "ftp/BachJS/BWV895/bwv895/bwv895-lys/bwv895.ly": {
+  "id": "bach-preludio-con-fugue-bwv-895",
+  "title": "Preludio con Fugue, BWV 895",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Andreas Scherer, Mutopia Project, Mutopia-2016/11/01-492"
+ },
+ "ftp/BachJS/BWV924/bwv924_prelude_c_major_mutopia/bwv924_prelude_c_major_mutopia.ly": {
+  "id": "bach-9-little-preludes-1-c-major-bwv-924",
+  "title": "9 Little Preludes - 1 - C Major, BWV 924",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by JD Erickson, Mutopia Project, Mutopia-2007/05/20-978"
+ },
+ "ftp/BachJS/BWV924/bwv924a_prelude_c_major_mutopia/bwv924a_prelude_c_major_mutopia.ly": {
+  "id": "bach-9-little-preludes-1-c-major-alternate-bwv-924a",
+  "title": "9 Little Preludes - 1 - C Major (Alternate), BWV 924a",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by JD Erickson, Mutopia Project, Mutopia-2007/05/20-983"
+ },
+ "ftp/BachJS/BWV924a/bach-prelude-bwv924a/bach-prelude-bwv924a.ly": {
+  "id": "bach-prelude-bwv-924a",
+  "title": "Prelude, BWV 924a",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by jeff covey, Mutopia Project, Mutopia-2007/08/22-1028"
+ },
+ "ftp/BachJS/BWV926/bach-praeludium-02/bach-praeludium-02.ly": {
+  "id": "bach-prelude-2",
+  "title": "Prelude 2",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Allen Garvin, Mutopia Project, Mutopia-2009/02/22-69"
+ },
+ "ftp/BachJS/BWV928/bach-praeludium-10/bach-praeludium-10.ly": {
+  "id": "bach-prelude-10",
+  "title": "Prelude 10",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Allen Garvin, Mutopia Project, Mutopia-2013/01/06-63"
+ },
+ "ftp/BachJS/BWV928/prelude_9/prelude_9.ly": {
+  "id": "bach-petite-prelude-no-9",
+  "title": "Petite Prélude No. 9",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Andreas Scherer, Mutopia Project, Mutopia-2013/03/22-493"
+ },
+ "ftp/BachJS/BWV933/bwv933/bwv933.ly": {
+  "id": "bach-prelude-no-1-bwv-933",
+  "title": "Prelude No. 1, BWV 933",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Hajo Dezelski, Mutopia Project, Mutopia-2008/09/28-1537"
+ },
+ "ftp/BachJS/BWV934/bwv-934/bwv-934.ly": {
+  "id": "bach-prelude-no-2-bwv-934",
+  "title": "Prelude No. 2, BWV 934",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Hajo Dezelski, Mutopia Project, Mutopia-2008/10/28-1572"
+ },
+ "ftp/BachJS/BWV935/bwv-935/bwv-935.ly": {
+  "id": "bach-prelude-no-3-bwv-935",
+  "title": "Prelude No. 3, BWV 935",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Hajo Dezelski, Mutopia Project, Mutopia-2008/10/28-1573"
+ },
+ "ftp/BachJS/BWV936/bwv-936/bwv-936.ly": {
+  "id": "bach-prelude-no-4-bwv-936",
+  "title": "Prelude No. 4, BWV 936",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Hajo Dezelski, Mutopia Project, Mutopia-2008/10/29-1576"
+ },
+ "ftp/BachJS/BWV937/bwv-937/bwv-937.ly": {
+  "id": "bach-prelude-no-5-bwv-937",
+  "title": "Prelude No. 5, BWV 937",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Hajo Dezelski, Mutopia Project, Mutopia-2008/11/05-1591"
+ },
+ "ftp/BachJS/BWV938/bwv-938/bwv-938.ly": {
+  "id": "bach-prelude-no-6-bwv-938",
+  "title": "Prelude No. 6, BWV 938",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Hajo Dezelski, Mutopia Project, Mutopia-2008/11/06-1592"
+ },
+ "ftp/BachJS/BWV939/bwv-939/bwv-939.ly": {
+  "id": "bach-prelude-no-1-bwv-939",
+  "title": "Prelude No. 1, BWV 939",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Hajo Dezelski, Mutopia Project, Mutopia-2008/11/06-1593"
+ },
+ "ftp/BachJS/BWV940/bwv-940/bwv-940.ly": {
+  "id": "bach-prelude-no-2-bwv-940",
+  "title": "Prelude No. 2, BWV 940",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Hajo Dezelski, Mutopia Project, Mutopia-2008/11/13-1594"
+ },
+ "ftp/BachJS/BWV941/bwv-941/bwv-941.ly": {
+  "id": "bach-prelude-no-3-bwv-941",
+  "title": "Prelude No. 3, BWV 941",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Hajo Dezelski, Mutopia Project, Mutopia-2008/11/13-1595"
+ },
+ "ftp/BachJS/BWV942/bwv-942/bwv-942.ly": {
+  "id": "bach-prelude-no-4-bwv-942",
+  "title": "Prelude No. 4, BWV 942",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Hajo Dezelski, Mutopia Project, Mutopia-2008/11/24-1599"
+ },
+ "ftp/BachJS/BWV943/bwv-943/bwv-943.ly": {
+  "id": "bach-prelude-in-c-major-bwv-943",
+  "title": "Prelude in C major, BWV 943",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Hajo Dezelski, Mutopia Project, Mutopia-2008/09/28-1533"
+ },
+ "ftp/BachJS/BWV944/bwv-944-1/bwv-944-1.ly": {
+  "id": "bach-fantasia-bwv-944",
+  "title": "Fantasia BWV 944",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Hajo Dezelski, Mutopia Project, Mutopia-2008/11/29-1601"
+ },
+ "ftp/BachJS/BWV944/bwv-944-2/bwv-944-2.ly": {
+  "id": "bach-fuge-in-a-minor-bwv-944",
+  "title": "Fuge in A minor BWV 944",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Hajo Dezelski, Mutopia Project, Mutopia-2009/01/01-1606"
+ },
+ "ftp/BachJS/BWV952/fugue-c-major/fugue-c-major.ly": {
+  "id": "bach-fugue-in-c-major",
+  "title": "Fugue in C major",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Jacob Lee, Mutopia Project, Mutopia-2013/03/03-254"
+ },
+ "ftp/BachJS/BWV988/bwv-988-aria/bwv-988-aria.ly": {
+  "id": "goldberg-aria",
+  "title": "Goldberg Variations: Aria",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical",
+   "Movies"
+  ],
+  "heardIn": [
+   "The Silence of the Lambs (1991)"
+  ],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by JD Erickson, Mutopia Project, Mutopia-2013/01/22-979"
+ },
+ "ftp/BachJS/BWV994/bach-applicatio/bach-applicatio.ly": {
+  "id": "bach-applicatio",
+  "title": "Applicatio",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Allen Garvin, Mutopia Project, Mutopia-2007/04/22-66"
+ },
+ "ftp/BachJS/BWVAnh113/anna-magdalena-03/anna-magdalena-03.ly": {
+  "id": "bach-minuet-in-a-minor",
+  "title": "Minuet in A minor",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Allen Garvin, Mutopia Project, Mutopia-2013/01/06-74"
+ },
+ "ftp/BachJS/BWVAnh114/anna-magdalena-04/anna-magdalena-04.ly": {
+  "id": "bach-minuet-in-g-major",
+  "title": "Minuet in G major",
+  "composer": "Christian Petzold (long credited to Bach)",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": true,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Allen Garvin, Mutopia Project, Mutopia-2017/01/19-75"
+ },
+ "ftp/BachJS/BWVAnh115/anna-magdalena-05/anna-magdalena-05.ly": {
+  "id": "bach-minuet-in-g-minor",
+  "title": "Minuet in G minor",
+  "composer": "Christian Petzold (long credited to Bach)",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": true,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Allen Garvin, Mutopia Project, Mutopia-2015/08/21-76"
+ },
+ "ftp/BachJS/BWVAnh116/anna-magdalena-07/anna-magdalena-07.ly": {
+  "id": "bach-minuet-in-g-major-no-7",
+  "title": "Minuet in G major (No. 7)",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Allen Garvin, Mutopia Project, Mutopia-2013/01/06-77"
+ },
+ "ftp/BachJS/BWVAnh118/BWV-118/BWV-118.ly": {
+  "id": "bach-minuet-in-b-flat-major-bwv-118",
+  "title": "Minuet in B-flat major, BWV 118",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Steven McDougall, Mutopia Project, Mutopia-2007/07/30-1014"
+ },
+ "ftp/BachJS/BWVAnh119/BWV-119/BWV-119.ly": {
+  "id": "bach-polonaise-in-g-minor-bwv-119",
+  "title": "Polonaise in G minor, BWV 119",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Steven McDougall, Mutopia Project, Mutopia-2007/07/30-1016"
+ },
+ "ftp/BachJS/BWVAnh120/BWV-120/BWV-120.ly": {
+  "id": "bach-minuet-in-a-minor-bwv-120",
+  "title": "Minuet in A minor, BWV 120",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Steven McDougall, Mutopia Project, Mutopia-2009/01/06-1612"
+ },
+ "ftp/BachJS/BWVAnh121/BWV-121/BWV-121.ly": {
+  "id": "bach-minuet-in-c-minor-bwv-121",
+  "title": "Minuet in C minor, BWV 121",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Steven McDougall, Mutopia Project, Mutopia-2011/06/15-1613"
+ },
+ "ftp/BachJS/BWVAnh126/anna-magdalena-22/anna-magdalena-22.ly": {
+  "id": "bach-musette-in-d-major",
+  "title": "Musette in D major",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": true,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Allen Garvin, Mutopia Project, Mutopia-2013/01/06-79"
+ },
+ "ftp/BachJS/BWVAnh127/BWV-127/BWV-127.ly": {
+  "id": "bach-march-in-e-flat-major-bwv-127",
+  "title": "March in E-flat major, BWV 127",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Steven McDougall, Mutopia Project, Mutopia-2009/01/06-1614"
+ },
+ "ftp/BachJS/BWVAnh128/BWV-128/BWV-128.ly": {
+  "id": "bach-polonaise-in-d-minor-bwv-128",
+  "title": "Polonaise in D minor, BWV 128",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Steven McDougall, Mutopia Project, Mutopia-2009/01/06-1615"
+ },
+ "ftp/BachJS/BWVAnh131/air/air.ly": {
+  "id": "bach-air-on-the-g-string",
+  "title": "Air on the G String",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": true,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Anonymous, Mutopia Project, Mutopia-2006/05/17-767"
+ },
+ "ftp/BachJS/BWVAnh691/BWV-691/BWV-691.ly": {
+  "id": "bach-chorale-prelude-wer-nur-den-lieben-gott-lat-walten-bwv",
+  "title": "Chorale prelude Wer nur den lieben Gott läßt walten, BWV 691",
+  "composer": "Johann Sebastian Bach",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Steven McDougall, Mutopia Project, Mutopia-2009/01/06-1616"
+ },
+ "ftp/BeethovenLv/O10/lvb_sonate_10no2_1/lvb_sonate_10no2_1.ly": {
+  "id": "beethoven-sonata-no-6-1st-movement-allegro",
+  "title": "Sonata No. 6 (1st Movement: Allegro)",
+  "composer": "Ludwig van Beethoven",
+  "year": 1796,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stelios Samelis, Mutopia Project, Mutopia-2007/06/24-992"
+ },
+ "ftp/BeethovenLv/O10/lvb_sonate_10no2_2/lvb_sonate_10no2_2.ly": {
+  "id": "beethoven-sonata-no-6-2nd-movement-allegretto",
+  "title": "Sonata No. 6 (2nd Movement: Allegretto)",
+  "composer": "Ludwig van Beethoven",
+  "year": 1796,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stelios Samelis, Mutopia Project, Mutopia-2007/06/24-993"
+ },
+ "ftp/BeethovenLv/O10/lvb_sonate_10no2_3/lvb_sonate_10no2_3.ly": {
+  "id": "beethoven-sonata-no-6-3rd-movement-presto",
+  "title": "Sonata No. 6 (3rd Movement: Presto)",
+  "composer": "Ludwig van Beethoven",
+  "year": 1796,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stelios Samelis, Mutopia Project, Mutopia-2007/06/24-994"
+ },
+ "ftp/BeethovenLv/O129/beethoven_rondo_op129/beethoven_rondo_op129-lys/beethoven_rondo_op129.ly": {
+  "id": "beethoven-rondo-a-capriccio",
+  "title": "Rondo A Capriccio",
+  "composer": "Ludwig van Beethoven",
+  "year": 1795,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Magnus Lewis-Smith, Mutopia Project, Mutopia-2015/01/17-498"
+ },
+ "ftp/BeethovenLv/O13/pathetique-1/pathetique-1.ly": {
+  "id": "pathetique-1",
+  "title": "Pathétique Sonata, 1st movement",
+  "composer": "Ludwig van Beethoven",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Chris Sawer, Mutopia Project, Mutopia-2009/09/13-299"
+ },
+ "ftp/BeethovenLv/O13/pathetique-2/pathetique-2.ly": {
+  "id": "pathetique-2",
+  "title": "Pathétique Sonata, 2nd movement",
+  "composer": "Ludwig van Beethoven",
+  "year": null,
+  "subjects": [
+   "Classical",
+   "Movies"
+  ],
+  "heardIn": [
+   "Immortal Beloved (1994)"
+  ],
+  "melody": true,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Chris Sawer, Mutopia Project, Mutopia-2011/10/25-295"
+ },
+ "ftp/BeethovenLv/O13/pathetique-3/pathetique-3.ly": {
+  "id": "pathetique-3",
+  "title": "Pathétique Sonata, 3rd movement",
+  "composer": "Ludwig van Beethoven",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Chris Sawer, Mutopia Project, Mutopia-2013/01/08-296"
+ },
+ "ftp/BeethovenLv/O2/LVB_Sonate_02no1_1/LVB_Sonate_02no1_1.ly": {
+  "id": "beethoven-sonata-no-1-1st-movement-allegro",
+  "title": "Sonata No. 1 (1st Movement: Allegro)",
+  "composer": "Ludwig van Beethoven",
+  "year": 1794,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stelios Samelis, Mutopia Project, Mutopia-2008/01/07-1211"
+ },
+ "ftp/BeethovenLv/O2/LVB_Sonate_02no1_2/LVB_Sonate_02no1_2-lys/beethoven-op2-no1-adagio.ly": {
+  "id": "beethoven-sonata-no-1-2nd-movement-adagio",
+  "title": "Sonata No. 1 (2nd Movement: Adagio)",
+  "composer": "Ludwig van Beethoven",
+  "year": 1794,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Javier Ruiz-Alma, Mutopia Project, Mutopia-2015/11/15-2070"
+ },
+ "ftp/BeethovenLv/O2/LVB_Sonate_02no1_3/LVB_Sonate_02no1_3.ly": {
+  "id": "beethoven-sonata-no-1-3rd-movement-allegretto",
+  "title": "Sonata No. 1 (3rd Movement: Allegretto)",
+  "composer": "Ludwig van Beethoven",
+  "year": 1794,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stelios Samelis, Mutopia Project, Mutopia-2008/02/13-1276"
+ },
+ "ftp/BeethovenLv/O2/LVB_Sonate_02no1_4/LVB_Sonate_02no1_4.ly": {
+  "id": "beethoven-sonata-no-1-4th-movement-prestissimo",
+  "title": "Sonata No. 1 (4th Movement: Prestissimo)",
+  "composer": "Ludwig van Beethoven",
+  "year": 1794,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stelios Samelis, Mutopia Project, Mutopia-2008/02/13-1277"
+ },
+ "ftp/BeethovenLv/O27/moonlight/moonlight-lys/moonlight1-a4.ly": {
+  "id": "moonlight-sonata-1",
+  "title": "Moonlight Sonata, 1st movement",
+  "composer": "Ludwig van Beethoven",
+  "year": 1802,
+  "subjects": [
+   "Classical",
+   "Movies"
+  ],
+  "heardIn": [
+   "Immortal Beloved (1994)"
+  ],
+  "melody": false,
+  "license": "CC BY-SA 2.5",
+  "credit": "Typeset by Stewart Holmes, Mutopia Project, Mutopia-2007/02/11-276"
+ },
+ "ftp/BeethovenLv/O27/moonlight/moonlight-lys/moonlight3-a4.ly": {
+  "id": "moonlight-sonata-3",
+  "title": "Moonlight Sonata, 3rd movement",
+  "composer": "Ludwig van Beethoven",
+  "year": 1802,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Stewart Holmes, Mutopia Project"
+ },
+ "ftp/BeethovenLv/O31/LVB_Sonate_31no2_1/LVB_Sonate_31no2_1.ly": {
+  "id": "beethoven-sonata-no-17-1st-movement-largo-allegro",
+  "title": "Sonata No. 17 (1st Movement: Largo - Allegro)",
+  "composer": "Ludwig van Beethoven",
+  "year": 1802,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stelios Samelis, Mutopia Project, Mutopia-2008/08/12-1509"
+ },
+ "ftp/BeethovenLv/O31/LVB_Sonate_31no2_2/LVB_Sonate_31no2_2.ly": {
+  "id": "beethoven-sonata-no-17-2nd-movement-adagio",
+  "title": "Sonata No. 17 (2nd Movement: Adagio)",
+  "composer": "Ludwig van Beethoven",
+  "year": 1802,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stelios Samelis, Mutopia Project, Mutopia-2016/11/08-1510"
+ },
+ "ftp/BeethovenLv/O49/LVB_Sonate_49no1_1/LVB_Sonate_49no1_1.ly": {
+  "id": "beethoven-sonata-no-19-1st-movement-andante",
+  "title": "Sonata No. 19 (1st Movement: Andante)",
+  "composer": "Ludwig van Beethoven",
+  "year": 1796,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stelios Samelis, Mutopia Project, Mutopia-2017/07/06-912"
+ },
+ "ftp/BeethovenLv/O49/LVB_Sonate_49no1_2/LVB_Sonate_49no1_2.ly": {
+  "id": "beethoven-sonata-no-19-2nd-movement-rondo-allegro",
+  "title": "Sonata No. 19 (2nd Movement: Rondo-Allegro)",
+  "composer": "Ludwig van Beethoven",
+  "year": 1796,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stelios Samelis, Mutopia Project, Mutopia-2007/01/25-913"
+ },
+ "ftp/BeethovenLv/O49/LVB_Sonate_49no2_1/LVB_Sonate_49no2_1.ly": {
+  "id": "beethoven-sonata-no-20-1st-movement-allegro-ma-non-troppo",
+  "title": "Sonata No. 20 (1st Movement: Allegro, ma non troppo)",
+  "composer": "Ludwig van Beethoven",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stelios Samelis, Mutopia Project, Mutopia-2006/06/05-776"
+ },
+ "ftp/BeethovenLv/O49/LVB_Sonate_49no2_2/LVB_Sonate_49no2_2.ly": {
+  "id": "beethoven-sonata-no-20-2nd-movement-tempo-di-menuetto",
+  "title": "Sonata No. 20 (2nd Movement: Tempo di Menuetto)",
+  "composer": "Ludwig van Beethoven",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stelios Samelis, Mutopia Project, Mutopia-2006/06/05-777"
+ },
+ "ftp/BeethovenLv/O57/LVB_Sonate_57_2/LVB_Sonate_57_2.ly": {
+  "id": "beethoven-sonata-no-23-appassionata-2nd-movement-andante-con",
+  "title": "Sonata No. 23 Appassionata (2nd Movement: Andante con moto)",
+  "composer": "Ludwig van Beethoven",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Andreas Scherer, Mutopia Project, Mutopia-2014/03/28-288"
+ },
+ "ftp/BeethovenLv/O76/Six_Variations_Opus76/Six_Variations_Opus76.ly": {
+  "id": "beethoven-six-variations",
+  "title": "Six Variations",
+  "composer": "Ludwig van Beethoven",
+  "year": 1809,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stelios Samelis, Mutopia Project, Mutopia-2007/03/04-934"
+ },
+ "ftp/BeethovenLv/O78/LVB_Sonate_78_1/LVB_Sonate_78_1.ly": {
+  "id": "beethoven-sonata-no-24-1st-movement-adagio-cantabile",
+  "title": "Sonata No. 24 (1st Movement: Adagio cantabile)",
+  "composer": "Ludwig van Beethoven",
+  "year": 1809,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stelios Samelis, Mutopia Project, Mutopia-2007/11/10-1137"
+ },
+ "ftp/BeethovenLv/O78/LVB_Sonate_78_2/LVB_Sonate_78_2.ly": {
+  "id": "beethoven-sonata-no-24-2nd-movement-allegro-vivace",
+  "title": "Sonata No. 24 (2nd Movement: Allegro vivace)",
+  "composer": "Ludwig van Beethoven",
+  "year": 1809,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stelios Samelis, Mutopia Project, Mutopia-2007/11/17-1161"
+ },
+ "ftp/BeethovenLv/O79/LVB_Sonate_79_1/LVB_Sonate_79_1.ly": {
+  "id": "beethoven-sonata-no-25-1st-movement-presto-alla-tedesca",
+  "title": "Sonata No. 25 (1st Movement: Presto alla tedesca)",
+  "composer": "Ludwig van Beethoven",
+  "year": 1809,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stelios Samelis, Mutopia Project, Mutopia-2007/04/15-955"
+ },
+ "ftp/BeethovenLv/O79/LVB_Sonate_79_2/LVB_Sonate_79_2.ly": {
+  "id": "beethoven-sonata-no-25-2nd-movement-andante",
+  "title": "Sonata No. 25 (2nd Movement: Andante)",
+  "composer": "Ludwig van Beethoven",
+  "year": 1809,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stelios Samelis, Mutopia Project, Mutopia-2007/04/15-956"
+ },
+ "ftp/BeethovenLv/O79/LVB_Sonate_79_3/LVB_Sonate_79_3.ly": {
+  "id": "beethoven-sonata-no-25-3rd-movement-vivace",
+  "title": "Sonata No. 25 (3rd Movement: Vivace)",
+  "composer": "Ludwig van Beethoven",
+  "year": 1809,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stelios Samelis, Mutopia Project, Mutopia-2007/04/15-957"
+ },
+ "ftp/BeethovenLv/O90/LVB_Sonate_90_1/LVB_Sonate_90_1.ly": {
+  "id": "beethoven-sonata-no-27-1st-movement-mit-lebhaftigkeit",
+  "title": "Sonata No. 27 (1st Movement: Mit Lebhaftigkeit)",
+  "composer": "Ludwig van Beethoven",
+  "year": 1814,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stelios Samelis, Mutopia Project, Mutopia-2007/01/10-906"
+ },
+ "ftp/BeethovenLv/O90/LVB_Sonate_90_2/LVB_Sonate_90_2.ly": {
+  "id": "beethoven-sonata-no-27-2nd-movement-nicht-zu-geschwind",
+  "title": "Sonata No. 27 (2nd Movement: Nicht zu geschwind)",
+  "composer": "Ludwig van Beethoven",
+  "year": 1814,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stelios Samelis, Mutopia Project, Mutopia-2017/11/06-909"
+ },
+ "ftp/BeethovenLv/WoO55/prelude_WoO55/prelude_WoO55.ly": {
+  "id": "beethoven-prelude-op-woo-55",
+  "title": "Prelude Op. WoO 55",
+  "composer": "Ludwig van Beethoven",
+  "year": 1787,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stelios Samelis, Mutopia Project, Mutopia-2007/03/24-939"
+ },
+ "ftp/BeethovenLv/WoO59/fur_Elise_WoO59/fur_Elise_WoO59.ly": {
+  "id": "fur-elise",
+  "title": "Für Elise",
+  "composer": "Ludwig van Beethoven",
+  "year": 1810,
+  "subjects": [
+   "Classical",
+   "Movies"
+  ],
+  "heardIn": [
+   "Rosemary's Baby (1968)"
+  ],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stelios Samelis, Mutopia Project, Mutopia-2015/08/18-931"
+ },
+ "ftp/BeethovenLv/WoO78/seven_variations_opuswoo78/seven_variations_opuswoo78.ly": {
+  "id": "beethoven-seven-variations-opus-woo-78",
+  "title": "Seven Variations - Opus WoO 78",
+  "composer": "Ludwig van Beethoven",
+  "year": 1803,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stelios Samelis, Mutopia Project, Mutopia-2007/08/14-1024"
+ },
+ "ftp/BeethovenLv/WoO82/menuett_WoO82/menuett_WoO82.ly": {
+  "id": "beethoven-menuett-op-woo-82",
+  "title": "Menuett Op. WoO 82",
+  "composer": "Ludwig van Beethoven",
+  "year": 1785,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stelios Samelis, Mutopia Project, Mutopia-2007/01/07-904"
+ },
+ "ftp/BendaJA/Benda_SonateG3/Benda_SonateG3.ly": {
+  "id": "benda-sonata-in-g-3rd-movement",
+  "title": "Sonata in G, 3rd movement",
+  "composer": "Georg Benda",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Rune Zedeler, Mutopia Project, Mutopia-2013/01/06-45"
+ },
+ "ftp/BizetG/actii/actii.ly": {
+  "id": "carmen-entracte",
+  "title": "Carmen: Entr'acte",
+  "composer": "Georges Bizet",
+  "year": 1874,
+  "subjects": [
+   "Classical",
+   "Opera"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Alex O'S, Mutopia Project, Mutopia-2006/01/05-649"
+ },
+ "ftp/BizetG/prelude/prelude.ly": {
+  "id": "bizet-carmen-prelude",
+  "title": "Carmen - Prelude",
+  "composer": "Georges Bizet",
+  "year": 1874,
+  "subjects": [
+   "Classical",
+   "Opera"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Alex O'S, Mutopia Project, Mutopia-2005/11/22-635"
+ },
+ "ftp/BlumenthalJ/mdeux/mdeux.ly": {
+  "id": "blumenthal-les-deux-anges",
+  "title": "Les Deux Anges",
+  "composer": "Jacques Blumenthal",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stan Sanderson, Mutopia Project, Mutopia-2005/10/24-611"
+ },
+ "ftp/BrahmsJ/O118/intermezzo/intermezzo.ly": {
+  "id": "brahms-intermezzo-no-2",
+  "title": "Intermezzo No. 2",
+  "composer": "Johannes Brahms",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Aron Fay, Mutopia Project, Mutopia-2013/03/23-535"
+ },
+ "ftp/BrahmsJ/O39/waltz-op39-10/waltz-op39-10.ly": {
+  "id": "brahms-waltz-no-10",
+  "title": "Waltz No. 10",
+  "composer": "Johannes Brahms",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by John Mamoun, Mutopia Project, Mutopia-2017/01/22-2164"
+ },
+ "ftp/BrahmsJ/O39/waltz-op39-15/waltz-op39-15.ly": {
+  "id": "brahms-waltz-15",
+  "title": "Waltz in A-flat, Op. 39 No. 15",
+  "composer": "Johannes Brahms",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": true,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Brian D. Rude, Mutopia Project, Mutopia-2006/07/30-794"
+ },
+ "ftp/BrownCJ/toccatina/toccatina.ly": {
+  "id": "brown-toccatina",
+  "title": "Toccatina",
+  "composer": "C. J. Brown",
+  "year": 2008,
+  "subjects": [
+   "Modern"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY 4.0",
+  "credit": "Typeset by Silas Brown, Mutopia Project, Mutopia-2008/06/09-1450"
+ },
+ "ftp/BurgmullerJFF/O100/25EF-01/25EF-01.ly": {
+  "id": "burgmuller-innocence-la-candeur",
+  "title": "Innocence (La Candeur)",
+  "composer": "Friedrich Burgmüller",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": true,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/01/12-202"
+ },
+ "ftp/BurgmullerJFF/O100/25EF-02/25EF-02.ly": {
+  "id": "burgmuller-arabesque",
+  "title": "Arabesque",
+  "composer": "Friedrich Burgmüller",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": true,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/01/12-203"
+ },
+ "ftp/BurgmullerJFF/O100/25EF-03/25EF-03.ly": {
+  "id": "burgmuller-pastorale",
+  "title": "Pastorale",
+  "composer": "Friedrich Burgmüller",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": true,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/01/12-218"
+ },
+ "ftp/BurgmullerJFF/O100/25EF-04/25EF-04.ly": {
+  "id": "burgmuller-the-little-party",
+  "title": "The Little Party",
+  "composer": "Friedrich Burgmüller",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/01/12-219"
+ },
+ "ftp/BurgmullerJFF/O100/25EF-05/25EF-05.ly": {
+  "id": "burgmuller-innocence",
+  "title": "Innocence",
+  "composer": "Friedrich Burgmüller",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/01/12-214"
+ },
+ "ftp/BurgmullerJFF/O100/25EF-06/25EF-06.ly": {
+  "id": "burgmuller-progress",
+  "title": "Progress",
+  "composer": "Friedrich Burgmüller",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/01/12-215"
+ },
+ "ftp/BurgmullerJFF/O100/25EF-07/25EF-07.ly": {
+  "id": "burgmuller-the-limpid-stream",
+  "title": "The Limpid Stream",
+  "composer": "Friedrich Burgmüller",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/01/12-216"
+ },
+ "ftp/BurgmullerJFF/O100/25EF-08/25EF-08.ly": {
+  "id": "burgmuller-gracefulness",
+  "title": "Gracefulness",
+  "composer": "Friedrich Burgmüller",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/01/12-217"
+ },
+ "ftp/BurgmullerJFF/O100/25EF-09/25EF-09.ly": {
+  "id": "burgmuller-the-hunt",
+  "title": "The Hunt",
+  "composer": "Friedrich Burgmüller",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/01/12-220"
+ },
+ "ftp/BurgmullerJFF/O100/25EF-10/25EF-10.ly": {
+  "id": "burgmuller-tender-flower",
+  "title": "Tender Flower",
+  "composer": "Friedrich Burgmüller",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/01/12-221"
+ },
+ "ftp/BurgmullerJFF/O100/25EF-11/25EF-11.ly": {
+  "id": "burgmuller-the-wagtail",
+  "title": "The Wagtail",
+  "composer": "Friedrich Burgmüller",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/01/12-222"
+ },
+ "ftp/BurgmullerJFF/O100/25EF-12/25EF-12.ly": {
+  "id": "burgmuller-farewell",
+  "title": "Farewell",
+  "composer": "Friedrich Burgmüller",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/01/12-223"
+ },
+ "ftp/BurgmullerJFF/O100/25EF-13/25EF-13.ly": {
+  "id": "burgmuller-consolation",
+  "title": "Consolation",
+  "composer": "Friedrich Burgmüller",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/01/12-224"
+ },
+ "ftp/BurgmullerJFF/O100/25EF-14/25EF-14.ly": {
+  "id": "burgmuller-styrienne",
+  "title": "Styrienne",
+  "composer": "Friedrich Burgmüller",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/01/12-225"
+ },
+ "ftp/BurgmullerJFF/O100/25EF-15/25EF-15.ly": {
+  "id": "burgmuller-ballade",
+  "title": "Ballade",
+  "composer": "Friedrich Burgmüller",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/01/12-227"
+ },
+ "ftp/BurgmullerJFF/O100/25EF-16/25EF-16.ly": {
+  "id": "burgmuller-sweet-sorrow",
+  "title": "Sweet Sorrow",
+  "composer": "Friedrich Burgmüller",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/01/12-228"
+ },
+ "ftp/BurgmullerJFF/O100/25EF-17/25EF-17.ly": {
+  "id": "burgmuller-the-chatterbox",
+  "title": "The Chatterbox",
+  "composer": "Friedrich Burgmüller",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/01/12-229"
+ },
+ "ftp/BurgmullerJFF/O100/25EF-18/25EF-18.ly": {
+  "id": "burgmuller-restlessness",
+  "title": "Restlessness",
+  "composer": "Friedrich Burgmüller",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/01/12-230"
+ },
+ "ftp/BurgmullerJFF/ploermel/ploermel.ly": {
+  "id": "burgmuller-el-perdon-de-ploermel",
+  "title": "El perdón de Ploërmel",
+  "composer": "Friedrich Burgmüller",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Alberto Corella, Mutopia Project, Mutopia-2007/05/01-972"
+ },
+ "ftp/ChopinFF/B130/TroisNouvellesEtudes_Chopin_n1/TroisNouvellesEtudes_Chopin_n1.ly": {
+  "id": "chopin-trois-nouvelles-etudes-no-1-f-minor",
+  "title": "Trois Nouvelles Etudes, No. 1 F Minor",
+  "composer": "Frédéric Chopin",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Romain Behar, Mutopia Project, Mutopia-2013/12/14-1895"
+ },
+ "ftp/ChopinFF/O10/10-02-i/10-02-i.ly": {
+  "id": "chopin-etude-in-a-minor-op-10-no-2",
+  "title": "Étude in A minor, Op. 10 No. 2",
+  "composer": "Frédéric Chopin",
+  "year": 1828,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Roland Goretzki, Mutopia Project, Mutopia-2013/03/23-508"
+ },
+ "ftp/ChopinFF/O10/chopin-op-10-09-wfi/chopin-op-10-09-wfi.ly": {
+  "id": "chopin-etude-in-f-minor-op-10-no-9",
+  "title": "Étude in F minor, Op. 10 No. 9",
+  "composer": "Frédéric Chopin",
+  "year": 1829,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Roland Goretzki, Mutopia Project, Mutopia-2013/03/23-484"
+ },
+ "ftp/ChopinFF/O10/chp-10-01/chp-10-01-lys/chp-10-01-a4.ly": {
+  "id": "chopin-etude-in-c-major-op-10-no-1",
+  "title": "Étude in C major, Op. 10 No. 1",
+  "composer": "Frédéric Chopin",
+  "year": 1828,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Roland Goretzki, Mutopia Project, Mutopia-2007/01/25-914"
+ },
+ "ftp/ChopinFF/O10/chp-10-05/chp-10-05-lys/chp-10-05-a4.ly": {
+  "id": "chopin-etude-in-g-flat-op-10-no-5",
+  "title": "Étude in G-flat, Op. 10 No. 5",
+  "composer": "Frédéric Chopin",
+  "year": 1828,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Roland Goretzki, Mutopia Project, Mutopia-2007/02/11-926"
+ },
+ "ftp/ChopinFF/O10/op-10-12-wfi/op-10-12-wfi.ly": {
+  "id": "chopin-etude-10-12",
+  "title": "Revolutionary Étude, Op. 10 No. 12",
+  "composer": "Frédéric Chopin",
+  "year": 1828,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Roland Goretzki, Mutopia Project, Mutopia-2018/05/15-743"
+ },
+ "ftp/ChopinFF/O18/chopin-waltz-op18/chopin-waltz-op18.ly": {
+  "id": "chopin-waltz-18",
+  "title": "Grande valse brillante",
+  "composer": "Frédéric Chopin",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Michael Tyznik, Mutopia Project"
+ },
+ "ftp/ChopinFF/O25/PS-chopin-25-02/PS-chopin-25-02-lys/a4-PS-chopin-25-02-i.ly": {
+  "id": "chopin-etude-in-f-minor-op-25-no-2",
+  "title": "Étude in F minor, Op. 25 No. 2",
+  "composer": "Frédéric Chopin",
+  "year": 1832,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Roland Goretzki, Mutopia Project, Mutopia-2006/05/10-757"
+ },
+ "ftp/ChopinFF/O25/chopin-op-25-01/chopin-op-25-01.ly": {
+  "id": "chopin-etude-in-a-flat-op-25-no-1",
+  "title": "Étude in A-flat, Op. 25 No. 1",
+  "composer": "Frédéric Chopin",
+  "year": 1828,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Roland Goretzki, Mutopia Project, Mutopia-2013/03/23-489"
+ },
+ "ftp/ChopinFF/O27/chopin-nocturne-8/chopin-nocturne-8.ly": {
+  "id": "chopin-nocturne-8-in-db-major",
+  "title": "Nocturne 8 in Db Major",
+  "composer": "Frédéric Chopin",
+  "year": 1835,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Keith OHara, Mutopia Project, Mutopia-2012/02/12-486"
+ },
+ "ftp/ChopinFF/O28/Chop-28-1/Chop-28-1.ly": {
+  "id": "chopin-prelude-op-28-no-1",
+  "title": "Prelude, Op. 28 No. 1",
+  "composer": "Frédéric Chopin",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Donald Axel, Mutopia Project, Mutopia-2014/02/24-411"
+ },
+ "ftp/ChopinFF/O28/Chop-28-10/Chop-28-10.ly": {
+  "id": "chopin-prelude-op-28-no-10",
+  "title": "Prelude, Op. 28 No. 10",
+  "composer": "Frédéric Chopin",
+  "year": 1837,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Knute Snortum, Mutopia Project, Mutopia-2017/02/10-2171"
+ },
+ "ftp/ChopinFF/O28/Chop-28-11/Chop-28-11.ly": {
+  "id": "chopin-prelude-op-28-no-11",
+  "title": "Prelude, Op. 28 No. 11",
+  "composer": "Frédéric Chopin",
+  "year": 1837,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Knute Snortum, Mutopia Project, Mutopia-2017/02/15-2172"
+ },
+ "ftp/ChopinFF/O28/Chop-28-12/Chop-28-12.ly": {
+  "id": "chopin-prelude-op-28-no-12",
+  "title": "Prelude, Op. 28 No. 12",
+  "composer": "Frédéric Chopin",
+  "year": 1837,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Knute Snortum, Mutopia Project, Mutopia-2017/02/15-2173"
+ },
+ "ftp/ChopinFF/O28/Chop-28-13/Chop-28-13.ly": {
+  "id": "chopin-prelude-op-28-no-13",
+  "title": "Prelude, Op. 28 No. 13",
+  "composer": "Frédéric Chopin",
+  "year": 1837,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Knute Snortum, Mutopia Project, Mutopia-2017/03/29-2174"
+ },
+ "ftp/ChopinFF/O28/Chop-28-14/Chop-28-14.ly": {
+  "id": "chopin-prelude-op-28-no-14",
+  "title": "Prelude, Op. 28 No. 14",
+  "composer": "Frédéric Chopin",
+  "year": 1837,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Knute Snortum, Mutopia Project, Mutopia-2017/03/29-2175"
+ },
+ "ftp/ChopinFF/O28/Chop-28-16/Chop-28-16.ly": {
+  "id": "chopin-prelude-op-28-no-16",
+  "title": "Prelude, Op. 28 No. 16",
+  "composer": "Frédéric Chopin",
+  "year": 1837,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Knute Snortum, Mutopia Project, Mutopia-2017/03/29-2176"
+ },
+ "ftp/ChopinFF/O28/Chop-28-17/Chop-28-17-lys/Chop-28-17.ly": {
+  "id": "chopin-prelude-op-28-no-17",
+  "title": "Prelude, Op. 28 No. 17",
+  "composer": "Frédéric Chopin",
+  "year": 1837,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Knute Snortum, Mutopia Project, Mutopia-2017/06/28-2190"
+ },
+ "ftp/ChopinFF/O28/Chop-28-18/Chop-28-18.ly": {
+  "id": "chopin-prelude-op-28-no-18",
+  "title": "Prelude, Op. 28 No. 18",
+  "composer": "Frédéric Chopin",
+  "year": 1837,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Knute Snortum, Mutopia Project, Mutopia-2017/06/28-2191"
+ },
+ "ftp/ChopinFF/O28/Chop-28-19/Chop-28-19.ly": {
+  "id": "chopin-prelude-op-28-no-19",
+  "title": "Prelude, Op. 28 No. 19",
+  "composer": "Frédéric Chopin",
+  "year": 1837,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Knute Snortum, Mutopia Project, Mutopia-2017/06/28-2192"
+ },
+ "ftp/ChopinFF/O28/Chop-28-2/Chop-28-2.ly": {
+  "id": "chopin-prelude-op-28-no-2",
+  "title": "Prelude, Op. 28 No. 2",
+  "composer": "Frédéric Chopin",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Donald Axel, Mutopia Project, Mutopia-2013/03/23-494"
+ },
+ "ftp/ChopinFF/O28/Chop-28-20/Chop-28-20.ly": {
+  "id": "chopin-prelude-20",
+  "title": "Prelude in C minor, Op. 28 No. 20",
+  "composer": "Frédéric Chopin",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Magnus Lewis-Smith, Mutopia Project, Mutopia-2011/06/19-472"
+ },
+ "ftp/ChopinFF/O28/Chop-28-21/Chop-28-21.ly": {
+  "id": "chopin-prelude-op-28-no-21",
+  "title": "Prelude, Op. 28 No. 21",
+  "composer": "Frédéric Chopin",
+  "year": 1837,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Knute Snortum, Mutopia Project, Mutopia-2017/10/15-2195"
+ },
+ "ftp/ChopinFF/O28/Chop-28-22/Chop-28-22.ly": {
+  "id": "chopin-prelude-op-28-no-22",
+  "title": "Prelude, Op. 28 No. 22",
+  "composer": "Frédéric Chopin",
+  "year": 1837,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Knute Snortum, Mutopia Project, Mutopia-2018/03/13-2214"
+ },
+ "ftp/ChopinFF/O28/Chop-28-23/Chop-28-23.ly": {
+  "id": "chopin-prelude-op-28-no-23",
+  "title": "Prelude, Op. 28 No. 23",
+  "composer": "Frédéric Chopin",
+  "year": 1837,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Knute Snortum, Mutopia Project, Mutopia-2018/05/15-2220"
+ },
+ "ftp/ChopinFF/O28/Chop-28-24/Chop-28-24.ly": {
+  "id": "chopin-prelude-op-28-no-24",
+  "title": "Prelude, Op. 28 No. 24",
+  "composer": "Frédéric Chopin",
+  "year": 1837,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Knute Snortum, Mutopia Project, Mutopia-2018/05/15-2221"
+ },
+ "ftp/ChopinFF/O28/Chop-28-3/Chop-28-3.ly": {
+  "id": "chopin-prelude-op-28-no-3",
+  "title": "Prelude, Op. 28 No. 3",
+  "composer": "Frédéric Chopin",
+  "year": 1837,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Knute Snortum, Mutopia Project, Mutopia-2017/01/10-2159"
+ },
+ "ftp/ChopinFF/O28/Chop-28-4/Chop-28-4.ly": {
+  "id": "chopin-prelude-4",
+  "title": "Prelude in E minor, Op. 28 No. 4",
+  "composer": "Frédéric Chopin",
+  "year": 1838,
+  "subjects": [
+   "Classical",
+   "Movies"
+  ],
+  "heardIn": [
+   "Five Easy Pieces (1970)"
+  ],
+  "melody": true,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Magnus Lewis-Smith, Mutopia Project, Mutopia-2016/10/28-468"
+ },
+ "ftp/ChopinFF/O28/Chop-28-5/Chop-28-5.ly": {
+  "id": "chopin-prelude-op-28-no-5",
+  "title": "Prelude, Op. 28 No. 5",
+  "composer": "Frédéric Chopin",
+  "year": 1837,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Knute Snortum, Mutopia Project, Mutopia-2017/01/10-2160"
+ },
+ "ftp/ChopinFF/O28/Chop-28-8/Chop-28-8.ly": {
+  "id": "chopin-prelude-op-28-no-8",
+  "title": "Prelude, Op. 28 No. 8",
+  "composer": "Frédéric Chopin",
+  "year": 1837,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Knute Snortum, Mutopia Project, Mutopia-2017/01/25-2166"
+ },
+ "ftp/ChopinFF/O28/Chop-28-9/Chop-28-9.ly": {
+  "id": "chopin-prelude-op-28-no-9",
+  "title": "Prelude, Op. 28 No. 9",
+  "composer": "Frédéric Chopin",
+  "year": 1837,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Knute Snortum, Mutopia Project, Mutopia-2017/01/27-2168"
+ },
+ "ftp/ChopinFF/O33/Mazurka-Op33-No1/Mazurka-Op33-No1.ly": {
+  "id": "chopin-mazurka-op-33-no-1",
+  "title": "Mazurka: Op.33, No.1",
+  "composer": "Frédéric Chopin",
+  "year": 1837,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY 4.0",
+  "credit": "Typeset by Ryan Prince, Mutopia Project, Mutopia-2009/06/21-1682"
+ },
+ "ftp/ChopinFF/O45/chopin_prelude_op45/chopin_prelude_op45.ly": {
+  "id": "chopin-prelude",
+  "title": "Prelude",
+  "composer": "Frédéric Chopin",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Keith OHara, Mutopia Project, Mutopia-2012/02/12-1776"
+ },
+ "ftp/ChopinFF/O6/Mazurka-Op6-No1/Mazurka-Op6-No1.ly": {
+  "id": "chopin-mazurka-op-6-no-1",
+  "title": "Mazurka: Op.6, No.1",
+  "composer": "Frédéric Chopin",
+  "year": 1830,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY 4.0",
+  "credit": "Typeset by Ryan Prince, Mutopia Project, Mutopia-2009/06/23-1687"
+ },
+ "ftp/ChopinFF/O6/Mazurka-Op6-No2/Mazurka-Op6-No2.ly": {
+  "id": "chopin-mazurka-in-c-sharp-minor",
+  "title": "Mazurka in C sharp minor",
+  "composer": "Frédéric Chopin",
+  "year": 1830,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Knute Snortum, Mutopia Project"
+ },
+ "ftp/ChopinFF/O66/chopin_fantaisie-impromptu/chopin_fantaisie-impromptu.ly": {
+  "id": "fantaisie-impromptu",
+  "title": "Fantaisie-Impromptu",
+  "composer": "Frédéric Chopin",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Guy D. Lederfein, Mutopia Project, Mutopia-2009/09/05-1693"
+ },
+ "ftp/ChopinFF/O7/Mazurka-Op7-No2/Mazurka-Op7-No2.ly": {
+  "id": "chopin-mazurka-in-a-minor",
+  "title": "Mazurka in A Minor",
+  "composer": "Frédéric Chopin",
+  "year": 1830,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Knute Snortum, Mutopia Project"
+ },
+ "ftp/ChopinFF/O72/nocturne_in_e_minor/nocturne_in_e_minor.ly": {
+  "id": "chopin-nocturne-no-19-in-e-minor",
+  "title": "Nocturne No. 19 in E minor",
+  "composer": "Frédéric Chopin",
+  "year": 1827,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Benjamin D. Esham, Mutopia Project, Mutopia-2017/01/04-509"
+ },
+ "ftp/ChopinFF/O9/chopin_nocturne_op9_n2/chopin_nocturne_op9_n2.ly": {
+  "id": "chopin-nocturne-9-2",
+  "title": "Nocturne in E-flat, Op. 9 No. 2",
+  "composer": "Frédéric Chopin",
+  "year": 1833,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": true,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Renato Biolcati Rinaldi, Mutopia Project, Mutopia-2014/12/18-1590"
+ },
+ "ftp/ChopinFF/O9/chopin_nocturne_op9_n3/chopin_nocturne_op9_n3.ly": {
+  "id": "chopin-nocturne-no-3",
+  "title": "Nocturne No. 3",
+  "composer": "Frédéric Chopin",
+  "year": 1832,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Glen Larsen, Mutopia Project, Mutopia-2014/05/26-1955"
+ },
+ "ftp/ChopinFF/O9/nocturne_in_b-flat_minor/nocturne_in_b-flat_minor.ly": {
+  "id": "chopin-nocturne-no-1-in-b-flat-minor",
+  "title": "Nocturne No. 1 in B-flat minor",
+  "composer": "Frédéric Chopin",
+  "year": 1827,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Benjamin D. Esham, Mutopia Project, Mutopia-2005/08/08-582"
+ },
+ "ftp/ClementiM/O36/sonatina-1/sonatina-1.ly": {
+  "id": "clementi-sonatina",
+  "title": "Sonatina",
+  "composer": "Muzio Clementi",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Brian D. Rude, Mutopia Project, Mutopia-2016/11/30-804"
+ },
+ "ftp/CzernyC/Op_821/Czerny_Op_821_No_001/Czerny_Op_821_No_001.ly": {
+  "id": "czerny-eight-bar-exercise-no-1",
+  "title": "Eight-Bar Exercise No. 1",
+  "composer": "Carl Czerny",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Manuel Castejon Limas, Mutopia Project, Mutopia-2015/11/06-2060"
+ },
+ "ftp/CzernyC/Op_821/Czerny_Op_821_No_002/Czerny_Op_821_No_002.ly": {
+  "id": "czerny-eight-bar-exercise-no-2",
+  "title": "Eight-Bar Exercise No. 2",
+  "composer": "Carl Czerny",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Manuel Castejon Limas, Mutopia Project, Mutopia-2015/11/06-2061"
+ },
+ "ftp/CzernyC/Op_821/Czerny_Op_821_No_003/Czerny_Op_821_No_003.ly": {
+  "id": "czerny-eight-bar-exercise-no-3",
+  "title": "Eight-Bar Exercise No. 3",
+  "composer": "Carl Czerny",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Manuel Castejon Limas, Mutopia Project, Mutopia-2015/11/09-2062"
+ },
+ "ftp/CzernyC/Op_821/Czerny_Op_821_No_004/Czerny_Op_821_No_004.ly": {
+  "id": "czerny-eight-bar-exercise-no-4",
+  "title": "Eight-Bar Exercise No. 4",
+  "composer": "Carl Czerny",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Manuel Castejon Limas, Mutopia Project, Mutopia-2015/11/09-2063"
+ },
+ "ftp/CzernyC/Op_821/Czerny_Op_821_No_005/Czerny_Op_821_No_005.ly": {
+  "id": "czerny-eight-bar-exercise-no-5",
+  "title": "Eight-Bar Exercise No. 5",
+  "composer": "Carl Czerny",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Manuel Castejon Limas, Mutopia Project, Mutopia-2015/11/11-2066"
+ },
+ "ftp/CzernyC/Op_821/Czerny_Op_821_No_006/Czerny_Op_821_No_006.ly": {
+  "id": "czerny-eight-bar-exercise-no-6",
+  "title": "Eight-Bar Exercise No. 6",
+  "composer": "Carl Czerny",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Manuel Castejon Limas, Mutopia Project, Mutopia-2015/11/12-2067"
+ },
+ "ftp/CzernyC/Op_821/Czerny_Op_821_No_007/Czerny_Op_821_No_007.ly": {
+  "id": "czerny-eight-bar-exercise-no-7",
+  "title": "Eight-Bar Exercise No. 7",
+  "composer": "Carl Czerny",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Manuel Castejon Limas, Mutopia Project, Mutopia-2015/11/13-2068"
+ },
+ "ftp/CzernyC/Op_821/Czerny_Op_821_No_008/Czerny_Op_821_No_008.ly": {
+  "id": "czerny-eight-bar-exercise-no-8",
+  "title": "Eight-Bar Exercise No. 8",
+  "composer": "Carl Czerny",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Manuel Castejon Limas, Mutopia Project, Mutopia-2015/11/15-2069"
+ },
+ "ftp/CzernyC/Op_821/Czerny_Op_821_No_009/Czerny_Op_821_No_009.ly": {
+  "id": "czerny-eight-bar-exercise-no-9",
+  "title": "Eight-Bar Exercise No. 9",
+  "composer": "Carl Czerny",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Manuel Castejon Limas, Mutopia Project, Mutopia-2015/11/16-2072"
+ },
+ "ftp/CzernyC/Op_821/Czerny_Op_821_No_010/Czerny_Op_821_No_010.ly": {
+  "id": "czerny-eight-bar-exercise-no-10",
+  "title": "Eight-Bar Exercise No. 10",
+  "composer": "Carl Czerny",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Manuel Castejon Limas, Mutopia Project, Mutopia-2015/11/16-2073"
+ },
+ "ftp/CzernyC/Op_821/Czerny_Op_821_No_011/Czerny_Op_821_No_011.ly": {
+  "id": "czerny-eight-bar-exercise-no-11",
+  "title": "Eight-Bar Exercise No. 11",
+  "composer": "Carl Czerny",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Manuel Castejon Limas, Mutopia Project, Mutopia-2015/11/20-2076"
+ },
+ "ftp/CzernyC/Op_821/Czerny_Op_821_No_012/Czerny_Op_821_No_012.ly": {
+  "id": "czerny-eight-bar-exercise-no-12",
+  "title": "Eight-Bar Exercise No. 12",
+  "composer": "Carl Czerny",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Manuel Castejon Limas, Mutopia Project, Mutopia-2015/11/24-2077"
+ },
+ "ftp/CzernyC/Op_821/Czerny_Op_821_No_013/Czerny_Op_821_No_013.ly": {
+  "id": "czerny-eight-bar-exercise-no-13",
+  "title": "Eight-Bar Exercise No. 13",
+  "composer": "Carl Czerny",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Manuel Castejon Limas, Mutopia Project, Mutopia-2015/11/25-2078"
+ },
+ "ftp/CzernyC/Op_821/Czerny_Op_821_No_014/Czerny_Op_821_No_014.ly": {
+  "id": "czerny-eight-bar-exercise-no-14",
+  "title": "Eight-Bar Exercise No. 14",
+  "composer": "Carl Czerny",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Manuel Castejon Limas, Mutopia Project, Mutopia-2015/11/27-2079"
+ },
+ "ftp/CzernyC/Op_821/Czerny_Op_821_No_015/Czerny_Op_821_No_015.ly": {
+  "id": "czerny-eight-bar-exercise-no-15",
+  "title": "Eight-Bar Exercise No. 15",
+  "composer": "Carl Czerny",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Manuel Castejon Limas, Mutopia Project, Mutopia-2015/12/03-2081"
+ },
+ "ftp/CzernyC/Op_821/Czerny_Op_821_No_016/Czerny_Op_821_No_016.ly": {
+  "id": "czerny-eight-bar-exercise-no-16",
+  "title": "Eight-Bar Exercise No. 16",
+  "composer": "Carl Czerny",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Manuel Castejon Limas, Mutopia Project, Mutopia-2015/12/03-2082"
+ },
+ "ftp/CzernyC/Op_821/Czerny_Op_821_No_017/Czerny_Op_821_No_017.ly": {
+  "id": "czerny-eight-bar-exercise-no-17",
+  "title": "Eight-Bar Exercise No. 17",
+  "composer": "Carl Czerny",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Manuel Castejon Limas, Mutopia Project, Mutopia-2015/12/07-2083"
+ },
+ "ftp/CzernyC/Op_821/Czerny_Op_821_No_018/Czerny_Op_821_No_018.ly": {
+  "id": "czerny-eight-bar-exercise-no-18",
+  "title": "Eight-Bar Exercise No. 18",
+  "composer": "Carl Czerny",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Manuel Castejon Limas, Mutopia Project, Mutopia-2015/12/07-2084"
+ },
+ "ftp/CzernyC/Op_821/Czerny_Op_821_No_019/Czerny_Op_821_No_019.ly": {
+  "id": "czerny-eight-bar-exercise-no-19",
+  "title": "Eight-Bar Exercise No. 19",
+  "composer": "Carl Czerny",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Manuel Castejon Limas, Mutopia Project, Mutopia-2015/12/07-2085"
+ },
+ "ftp/DebussyC/L117/L117-prel-4/L117-prel-4-lys/debussy-L117-prel-4.ly": {
+  "id": "debussy-prelude-4-les-sons-et-les-parfums-tournent-dans-l-ai",
+  "title": "Prélude 4: Les sons et les parfums tournent dans l'air du soir",
+  "composer": "Claude Debussy",
+  "year": 1910,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Knute Snortum, Mutopia Project, Mutopia-2015/03/25-2002"
+ },
+ "ftp/DebussyC/L66/debussy_Arabesque_1/debussy_Arabesque_1.ly": {
+  "id": "arabesque-1",
+  "title": "Arabesque No. 1",
+  "composer": "Claude Debussy",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Keith OHara, Mutopia Project, Mutopia-2011/10/25-1777"
+ },
+ "ftp/DebussyC/L66/debussy_Arabesque_2/debussy_Arabesque_2.ly": {
+  "id": "arabesque-2",
+  "title": "Arabesque No. 2",
+  "composer": "Claude Debussy",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Knute Snortum, Mutopia Project, Mutopia-2014/12/14-1994"
+ },
+ "ftp/DebussyC/L75/debussy_Ste_Bergamesq_Clair/debussy_Ste_Bergamesq_Clair.ly": {
+  "id": "clair-de-lune",
+  "title": "Clair de lune",
+  "composer": "Claude Debussy",
+  "year": null,
+  "subjects": [
+   "Classical",
+   "Movies"
+  ],
+  "heardIn": [
+   "Ocean's Eleven (2001)",
+   "Twilight (2008)"
+  ],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Keith OHara, Mutopia Project, Mutopia-2010/12/21-1778"
+ },
+ "ftp/DoonanSC/enchanted-island/enchanted-island.ly": {
+  "id": "doonan-enchanted-island",
+  "title": "Enchanted Island",
+  "composer": "S. C. Doonan",
+  "year": 1976,
+  "subjects": [
+   "Jazz",
+   "Modern"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Stephen C. Doonan, Mutopia Project, Mutopia-2005/08/06-536"
+ },
+ "ftp/DussekJL/O46/Dussek_Op46_1/Dussek_Op46_1.ly": {
+  "id": "dussek-six-sonates-faciles-pour-le-piano-forte-i",
+  "title": "Six sonates faciles pour le Piano Forte (I)",
+  "composer": "Jan Ladislav Dussek",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Kris Van Bruwaene, Mutopia Project, Mutopia-2009/01/05-1605"
+ },
+ "ftp/DussekJL/O46/Dussek_Op46_2/Dussek_Op46_2.ly": {
+  "id": "dussek-six-sonates-faciles-pour-le-piano-forte-ii",
+  "title": "Six sonates faciles pour le Piano Forte (II)",
+  "composer": "Jan Ladislav Dussek",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Kris Van Bruwaene, Mutopia Project, Mutopia-2009/01/05-1607"
+ },
+ "ftp/DussekJL/O46/Dussek_Op46_3/Dussek_Op46_3.ly": {
+  "id": "dussek-six-sonates-faciles-pour-le-piano-forte-iii",
+  "title": "Six sonates faciles pour le Piano Forte (III)",
+  "composer": "Jan Ladislav Dussek",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Kris Van Bruwaene, Mutopia Project, Mutopia-2009/01/05-1608"
+ },
+ "ftp/DussekJL/O46/Dussek_Op46_4/Dussek_Op46_4.ly": {
+  "id": "dussek-six-sonates-faciles-pour-le-piano-forte-iv",
+  "title": "Six sonates faciles pour le Piano Forte (IV)",
+  "composer": "Jan Ladislav Dussek",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Kris Van Bruwaene, Mutopia Project, Mutopia-2009/01/05-1609"
+ },
+ "ftp/DussekJL/O46/Dussek_Op46_5/Dussek_Op46_5.ly": {
+  "id": "dussek-six-sonates-faciles-pour-le-piano-forte-v",
+  "title": "Six sonates faciles pour le Piano Forte (V)",
+  "composer": "Jan Ladislav Dussek",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Kris Van Bruwaene, Mutopia Project, Mutopia-2009/01/05-1610"
+ },
+ "ftp/DussekJL/O46/Dussek_Op46_6/Dussek_Op46_6.ly": {
+  "id": "dussek-six-sonates-faciles-pour-le-piano-forte-vi",
+  "title": "Six sonates faciles pour le Piano Forte (VI)",
+  "composer": "Jan Ladislav Dussek",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Kris Van Bruwaene, Mutopia Project, Mutopia-2009/01/05-1611"
+ },
+ "ftp/FieldJ/H37/Field_Nocturne_5/Field_Nocturne_5.ly": {
+  "id": "field-nocturne",
+  "title": "Nocturne",
+  "composer": "John Field",
+  "year": 1817,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Alex Schreiber, Mutopia Project, Mutopia-2016/10/06-2137"
+ },
+ "ftp/FischerJKF/Fischer_EratoAllemande/Fischer_EratoAllemande.ly": {
+  "id": "fischer-erato-allemande",
+  "title": "Erato Allemande",
+  "composer": "J. K. F. Fischer",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Rune Zedeler, Mutopia Project, Mutopia-2013/02/21-129"
+ },
+ "ftp/FischerJKF/Fischer_EratoPraeludium/Fischer_EratoPraeludium.ly": {
+  "id": "fischer-erato-prelude",
+  "title": "Erato Prelude",
+  "composer": "J. K. F. Fischer",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Rune Zedeler, Mutopia Project, Mutopia-2013/02/21-128"
+ },
+ "ftp/FrobergerJJ/Suite7/Suite7.ly": {
+  "id": "froberger-suite-vii-in-e-minor",
+  "title": "Suite VII in E minor",
+  "composer": "Johann Jakob Froberger",
+  "year": 1656,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Alexandre Benéteau, Mutopia Project, Mutopia-2013/02/21-353"
+ },
+ "ftp/GobbaertsL/Les_Etoiles_dOr_No1/Les_Etoiles_dOr_No1.ly": {
+  "id": "gobbaerts-les-etoiles-d-or-no-1-valse",
+  "title": "Les étoiles d'or, No. 1 Valse",
+  "composer": "Louis Gobbaerts",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Masamichi Hosoda, Mutopia Project, Mutopia-2015/12/27-2092"
+ },
+ "ftp/GriegE/O12/No03_Albumblatt/No03_Albumblatt.ly": {
+  "id": "grieg-albumblatt-in-e-minor",
+  "title": "Albumblatt in E minor",
+  "composer": "Edvard Grieg",
+  "year": 1867,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Knute Snortum, Mutopia Project, Mutopia-2017/10/15-2194"
+ },
+ "ftp/GriegE/O46/02-lamortdase/02-lamortdase.ly": {
+  "id": "grieg-ase-s-death",
+  "title": "Åse's Death",
+  "composer": "Edvard Grieg",
+  "year": 1874,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Deborah Lowrey, Mutopia Project, Mutopia-2013/03/22-246"
+ },
+ "ftp/GriegE/O54/Troldtog/Troldtog.ly": {
+  "id": "march-of-the-trolls",
+  "title": "March of the Trolls",
+  "composer": "Edvard Grieg",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Anonymous, Mutopia Project, Mutopia-2015/06/14-2014"
+ },
+ "ftp/GriegE/O65/troldhaugen/troldhaugen.ly": {
+  "id": "grieg-wedding-day-at-troldhaugen",
+  "title": "Wedding Day at Troldhaugen",
+  "composer": "Edvard Grieg",
+  "year": 1896,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by David Whipple, Mutopia Project, Mutopia-2006/06/17-781"
+ },
+ "ftp/GriegE/O73/7-MountaineersSong/7-MountaineersSong.ly": {
+  "id": "grieg-lualat-the-mountaineer-s-song",
+  "title": "Lualåt (The Mountaineer's Song)",
+  "composer": "Edvard Grieg",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Ted Stanion, Mutopia Project, Mutopia-2009/02/11-1628"
+ },
+ "ftp/HandelGF/Aylesford/01-overture/01-overture.ly": {
+  "id": "handel-ouverture",
+  "title": "Ouvertüre",
+  "composer": "George Frideric Handel",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/02/21-149"
+ },
+ "ftp/HandelGF/Aylesford/02-entree/02-entree.ly": {
+  "id": "handel-entree",
+  "title": "Entrée",
+  "composer": "George Frideric Handel",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/02/21-150"
+ },
+ "ftp/HandelGF/Aylesford/03-gavotte/03-gavotte.ly": {
+  "id": "handel-gavotte",
+  "title": "Gavotte",
+  "composer": "George Frideric Handel",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/02/21-151"
+ },
+ "ftp/HandelGF/Aylesford/04-toccata/04-toccata.ly": {
+  "id": "handel-toccata",
+  "title": "Toccata",
+  "composer": "George Frideric Handel",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/02/21-152"
+ },
+ "ftp/HandelGF/Aylesford/05-fuga/05-fuga.ly": {
+  "id": "handel-fugue",
+  "title": "Fugue",
+  "composer": "George Frideric Handel",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/02/21-153"
+ },
+ "ftp/HandelGF/Aylesford/06-impertinence/06-impertinence.ly": {
+  "id": "handel-impertinence",
+  "title": "Impertinence",
+  "composer": "George Frideric Handel",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/02/21-154"
+ },
+ "ftp/HandelGF/Aylesford/07-concerto/07-concerto.ly": {
+  "id": "handel-concerto",
+  "title": "Concerto",
+  "composer": "George Frideric Handel",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/02/21-155"
+ },
+ "ftp/HandelGF/Aylesford/08-preludio/08-preludio.ly": {
+  "id": "handel-preludio",
+  "title": "Preludio",
+  "composer": "George Frideric Handel",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/02/21-156"
+ },
+ "ftp/HandelGF/Aylesford/09-menueti/09-menueti.ly": {
+  "id": "handel-menuet-i",
+  "title": "Menuet I",
+  "composer": "George Frideric Handel",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/02/21-157"
+ },
+ "ftp/HandelGF/Aylesford/10-menuetii/10-menuetii.ly": {
+  "id": "handel-menuet-ii-trio",
+  "title": "Menuet II (Trio)",
+  "composer": "George Frideric Handel",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/02/21-158"
+ },
+ "ftp/HandelGF/Aylesford/11-allegro/11-allegro.ly": {
+  "id": "handel-allegro",
+  "title": "Allegro",
+  "composer": "George Frideric Handel",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/02/21-160"
+ },
+ "ftp/HandelGF/Aylesford/12-menuet/12-menuet.ly": {
+  "id": "handel-menuet",
+  "title": "Menuet",
+  "composer": "George Frideric Handel",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/02/21-161"
+ },
+ "ftp/HandelGF/Aylesford/13-air/13-air.ly": {
+  "id": "handel-air-in-b-flat",
+  "title": "Air in B-flat",
+  "composer": "George Frideric Handel",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/02/21-162"
+ },
+ "ftp/HandelGF/Aylesford/14-menueti/14-menueti.ly": {
+  "id": "handel-menuet-i-2",
+  "title": "Menuet I (2)",
+  "composer": "George Frideric Handel",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/02/21-163"
+ },
+ "ftp/HandelGF/Aylesford/15-menuetii/15-menuetii.ly": {
+  "id": "handel-menuet-ii-trio-2",
+  "title": "Menuet II (Trio) (2)",
+  "composer": "George Frideric Handel",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/02/21-164"
+ },
+ "ftp/HandelGF/Aylesford/16-airmitvar/16-airmitvar.ly": {
+  "id": "handel-air-in-b-flat-2",
+  "title": "Air in B-flat (2)",
+  "composer": "George Frideric Handel",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/02/21-165"
+ },
+ "ftp/HandelGF/Aylesford/17-allemande/17-allemande.ly": {
+  "id": "handel-allemande",
+  "title": "Allemande",
+  "composer": "George Frideric Handel",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/02/21-166"
+ },
+ "ftp/HandelGF/Aylesford/18-passepied/18-passepied.ly": {
+  "id": "handel-passepied-et-menuet",
+  "title": "Passepied (et Menuet)",
+  "composer": "George Frideric Handel",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/02/21-167"
+ },
+ "ftp/HandelGF/Aylesford/19-menuet/19-menuet.ly": {
+  "id": "handel-menuet-trio",
+  "title": "Menuet (Trio)",
+  "composer": "George Frideric Handel",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/02/21-168"
+ },
+ "ftp/HandelGF/Aylesford/20-sonatina/20-sonatina.ly": {
+  "id": "handel-sonatina",
+  "title": "Sonatina",
+  "composer": "George Frideric Handel",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/02/21-169"
+ },
+ "ftp/HandelGF/BWV351/LaRej/LaRej.ly": {
+  "id": "handel-la-rejouissance-royal-fireworks",
+  "title": "La Réjouissance (Royal Fireworks)",
+  "composer": "George Frideric Handel",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": true,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Cyprien Lecourt, Mutopia Project, Mutopia-2017/11/24-1864"
+ },
+ "ftp/HandelGF/HWV585/sonatina-in-b-flat-major/sonatina-in-b-flat-major.ly": {
+  "id": "handel-sonatina-in-b-flat-major",
+  "title": "Sonatina in B-flat Major",
+  "composer": "George Frideric Handel",
+  "year": 1721,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by David Maddock, Mutopia Project, Mutopia-2013/03/22-98"
+ },
+ "ftp/HaydnFJ/HOB-XVI-27/hob-xvi-27-i-allegro-con-brio/hob-xvi-27-i-allegro-con-brio.ly": {
+  "id": "haydn-sonata-hob-xvi-27-movement-1",
+  "title": "Sonata Hob. XVI:27, movement 1",
+  "composer": "Joseph Haydn",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/07/07-185"
+ },
+ "ftp/HaydnFJ/HOB-XVI-27/hob-xvi-27-ii-menuet-trio/hob-xvi-27-ii-menuet-trio.ly": {
+  "id": "haydn-sonata-hob-xvi-27-movement-2",
+  "title": "Sonata Hob. XVI:27, movement 2",
+  "composer": "Joseph Haydn",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/07/07-186"
+ },
+ "ftp/HaydnFJ/HOB-XVI-27/hob-xvi-27-iii-presto/hob-xvi-27-iii-presto.ly": {
+  "id": "haydn-sonata-hob-xvi-27-movement-3",
+  "title": "Sonata Hob. XVI:27, movement 3",
+  "composer": "Joseph Haydn",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/07/07-187"
+ },
+ "ftp/HaydnFJ/HOB-XVI-28/hob-xvi-28-i-allegro-moderato/hob-xvi-28-i-allegro-moderato.ly": {
+  "id": "haydn-sonata-hob-xvi-28-movement-1",
+  "title": "Sonata Hob. XVI:28, movement 1",
+  "composer": "Joseph Haydn",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/07/07-210"
+ },
+ "ftp/HaydnFJ/HOB-XVI-28/hob-xvi-28-ii-menuetto/hob-xvi-28-ii-menuetto.ly": {
+  "id": "haydn-sonata-hob-xvi-28-movement-2",
+  "title": "Sonata Hob. XVI:28, movement 2",
+  "composer": "Joseph Haydn",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/07/07-211"
+ },
+ "ftp/HaydnFJ/HOB-XVI-28/hob-xvi-28-iii-presto/hob-xvi-28-iii-presto.ly": {
+  "id": "haydn-sonata-hob-xvi-28-movement-3",
+  "title": "Sonata Hob. XVI:28, movement 3",
+  "composer": "Joseph Haydn",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/07/07-212"
+ },
+ "ftp/HunterC/PossumAndTaters/PossumAndTaters.ly": {
+  "id": "hunter-possum-and-taters",
+  "title": "Possum And Taters",
+  "composer": "Charles Hunter",
+  "year": 1900,
+  "subjects": [
+   "Jazz"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Maxime Sinclair, Mutopia Project, Mutopia-2015/08/13-2012"
+ },
+ "ftp/IlievGK/A_Childs_Wish/A_Childs_Wish.ly": {
+  "id": "iliev-a-child-s-wish",
+  "title": "A Child's Wish",
+  "composer": "G. K. Iliev",
+  "year": 2006,
+  "subjects": [
+   "Modern"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY 4.0",
+  "credit": "Typeset by Grigor Iliev, Mutopia Project, Mutopia-2013/03/23-727"
+ },
+ "ftp/JoplinS/EliteSyncopations/EliteSyncopations.ly": {
+  "id": "joplin-elite-syncopations",
+  "title": "Elite Syncopations",
+  "composer": "Scott Joplin",
+  "year": 1902,
+  "subjects": [
+   "Jazz"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Benjamin Bloomfield, Mutopia Project, Mutopia-2008/09/19-1540"
+ },
+ "ftp/JoplinS/PineappleRag/PineappleRag.ly": {
+  "id": "pineapple-rag",
+  "title": "Pineapple Rag",
+  "composer": "Scott Joplin",
+  "year": 1908,
+  "subjects": [
+   "Jazz",
+   "Movies"
+  ],
+  "heardIn": [
+   "The Sting (1973)"
+  ],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Coyau, Mutopia Project, Mutopia-2014/01/12-1899"
+ },
+ "ftp/JoplinS/SomethingDoing/SomethingDoing.ly": {
+  "id": "joplin-something-doing",
+  "title": "Something Doing",
+  "composer": "Scott Joplin",
+  "year": 1903,
+  "subjects": [
+   "Jazz"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Benjamin Bloomfield, Mutopia Project, Mutopia-2008/09/19-1541"
+ },
+ "ftp/JoplinS/TheStrenuousLife/TheStrenuousLife.ly": {
+  "id": "joplin-the-strenuous-life",
+  "title": "The Strenuous Life",
+  "composer": "Scott Joplin",
+  "year": 1902,
+  "subjects": [
+   "Jazz"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Benjamin Bloomfield, Mutopia Project, Mutopia-2008/09/19-1542"
+ },
+ "ftp/JoplinS/WallStreetRag/WallStreetRag.ly": {
+  "id": "joplin-wall-street-rag",
+  "title": "Wall Street Rag",
+  "composer": "Scott Joplin",
+  "year": 1909,
+  "subjects": [
+   "Jazz"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Benjamin Bloomfield, Mutopia Project, Mutopia-2008/09/19-1543"
+ },
+ "ftp/JoplinS/a-breeze-from-alabama/a-breeze-from-alabama.ly": {
+  "id": "joplin-a-breeze-from-alabama",
+  "title": "A Breeze From Alabama",
+  "composer": "Scott Joplin",
+  "year": null,
+  "subjects": [
+   "Jazz"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Daniel Škarda, Mutopia Project, Mutopia-2013/03/03-485"
+ },
+ "ftp/JoplinS/entertainer/entertainer.ly": {
+  "id": "the-entertainer",
+  "title": "The Entertainer",
+  "composer": "Scott Joplin",
+  "year": 1902,
+  "subjects": [
+   "Jazz",
+   "Movies"
+  ],
+  "heardIn": [
+   "The Sting (1973)"
+  ],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Chris Sawer, Mutopia Project, Mutopia-2016/11/25-263"
+ },
+ "ftp/JoplinS/eugenia/eugenia.ly": {
+  "id": "joplin-eugenia",
+  "title": "Eugenia",
+  "composer": "Scott Joplin",
+  "year": null,
+  "subjects": [
+   "Jazz"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Jefferson dos Santos Felix, Mutopia Project, Mutopia-2004/11/15-496"
+ },
+ "ftp/JoplinS/magnetic/magnetic.ly": {
+  "id": "joplin-magnetic-rag",
+  "title": "Magnetic Rag",
+  "composer": "Scott Joplin",
+  "year": null,
+  "subjects": [
+   "Jazz"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Kurt Holtrop, Mutopia Project, Mutopia-2008/09/08-441"
+ },
+ "ftp/JoplinS/maple/maple.ly": {
+  "id": "joplin-maple-leaf-rag",
+  "title": "Maple Leaf Rag",
+  "composer": "Scott Joplin",
+  "year": 1899,
+  "subjects": [
+   "Jazz"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Chris Sawer, Mutopia Project, Mutopia-2011/11/13-23"
+ },
+ "ftp/JoplinS/original/original.ly": {
+  "id": "joplin-original-rags",
+  "title": "Original Rags",
+  "composer": "Scott Joplin",
+  "year": null,
+  "subjects": [
+   "Jazz"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Tom Harke, Mutopia Project, Mutopia-2013/01/08-345"
+ },
+ "ftp/JoplinS/peacherine/peacherine.ly": {
+  "id": "joplin-peacherine-rag",
+  "title": "Peacherine Rag",
+  "composer": "Scott Joplin",
+  "year": null,
+  "subjects": [
+   "Jazz"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Antonio Palamà, Mutopia Project, Mutopia-2007/10/29-335"
+ },
+ "ftp/JoplinS/search/search.ly": {
+  "id": "joplin-search-light-rag",
+  "title": "Search-Light Rag",
+  "composer": "Scott Joplin",
+  "year": null,
+  "subjects": [
+   "Jazz"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Chris Sawer, Mutopia Project, Mutopia-2014/02/25-275"
+ },
+ "ftp/JoplinS/sugar-cane/sugar-cane.ly": {
+  "id": "joplin-sugar-cane",
+  "title": "Sugar Cane",
+  "composer": "Scott Joplin",
+  "year": null,
+  "subjects": [
+   "Jazz"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Daniel Škarda, Mutopia Project, Mutopia-2015/01/17-467"
+ },
+ "ftp/JoplinS/sun-flower-slow-drag/sun-flower-slow-drag.ly": {
+  "id": "joplin-sun-flower-slow-drag",
+  "title": "Sun Flower Slow Drag",
+  "composer": "Scott Joplin",
+  "year": null,
+  "subjects": [
+   "Jazz"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Daniel Škarda, Mutopia Project, Mutopia-2013/03/03-465"
+ },
+ "ftp/JoplinS/winners/winners.ly": {
+  "id": "the-easy-winners",
+  "title": "The Easy Winners",
+  "composer": "Scott Joplin",
+  "year": null,
+  "subjects": [
+   "Jazz",
+   "Movies"
+  ],
+  "heardIn": [
+   "The Sting (1973)"
+  ],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Tom Harke, Mutopia Project, Mutopia-2013/01/08-352"
+ },
+ "ftp/Kruetzer/lodiska/lodiska.ly": {
+  "id": "kreutzer-ladoiska",
+  "title": "Ladoiska",
+  "composer": "Rodolphe Kreutzer",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Martin Usher, Mutopia Project, Mutopia-2006/02/25-678"
+ },
+ "ftp/KuhlauF/O20/sonatine-1-allegro/sonatine-1-allegro.ly": {
+  "id": "kuhlau-sonatina-op-20-no-1-allegro",
+  "title": "Sonatina Op. 20 No. 1: Allegro",
+  "composer": "Friedrich Kuhlau",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/02/21-232"
+ },
+ "ftp/KuhlauF/O20/sonatine-1-andante/sonatine-1-andante.ly": {
+  "id": "kuhlau-sonatina-op-20-no-1-andante",
+  "title": "Sonatina Op. 20 No. 1: Andante",
+  "composer": "Friedrich Kuhlau",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/02/21-233"
+ },
+ "ftp/KuhlauF/O20/sonatine-1-rondo/sonatine-1-rondo.ly": {
+  "id": "kuhlau-sonatina-op-20-no-1-rondo",
+  "title": "Sonatina Op. 20 No. 1: Rondo",
+  "composer": "Friedrich Kuhlau",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/02/21-234"
+ },
+ "ftp/KumarR/ailed/ailed.ly": {
+  "id": "kumar-prelude",
+  "title": "Prelude",
+  "composer": "R. Kumar",
+  "year": 2005,
+  "subjects": [
+   "Modern"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Ramana Kumar, Mutopia Project, Mutopia-2008/01/13-657"
+ },
+ "ftp/KumarR/flat/flat.ly": {
+  "id": "kumar-flat",
+  "title": "Flat",
+  "composer": "R. Kumar",
+  "year": 2007,
+  "subjects": [
+   "Modern"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Ramana Kumar, Mutopia Project, Mutopia-2008/01/13-1004"
+ },
+ "ftp/KumarR/jeanne/jeanne.ly": {
+  "id": "kumar-jumelle-qui-qoue",
+  "title": "Jumelle qui qoue",
+  "composer": "R. Kumar",
+  "year": 2004,
+  "subjects": [
+   "Modern"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Ramana Kumar, Mutopia Project, Mutopia-2006/02/04-661"
+ },
+ "ftp/KumarR/lani/lani.ly": {
+  "id": "kumar-lani",
+  "title": "Lani",
+  "composer": "R. Kumar",
+  "year": 2005,
+  "subjects": [
+   "Modern"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Ramana Kumar, Mutopia Project, Mutopia-2007/04/07-951"
+ },
+ "ftp/KumarR/unfixed/unfixed.ly": {
+  "id": "kumar-unfixed",
+  "title": "Unfixed",
+  "composer": "R. Kumar",
+  "year": 2006,
+  "subjects": [
+   "Modern"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Ramana Kumar, Mutopia Project, Mutopia-2007/04/08-952"
+ },
+ "ftp/KumarR/valse/valse.ly": {
+  "id": "kumar-valse",
+  "title": "Valse",
+  "composer": "R. Kumar",
+  "year": 2002,
+  "subjects": [
+   "Modern"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Ramana Kumar, Mutopia Project, Mutopia-2006/01/28-658"
+ },
+ "ftp/KumarR/vase/vase.ly": {
+  "id": "kumar-vase",
+  "title": "Vase",
+  "composer": "R. Kumar",
+  "year": 2006,
+  "subjects": [
+   "Modern"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Ramana Kumar, Mutopia Project, Mutopia-2008/01/13-1267"
+ },
+ "ftp/LisztF/S.172/liszt-consolation-no1/liszt-consolation-no1.ly": {
+  "id": "liszt-consolation-s-172-no-1",
+  "title": "Consolation, S.172 No.1",
+  "composer": "Franz Liszt",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY 4.0",
+  "credit": "Typeset by Ryan Prince, Mutopia Project, Mutopia-2009/06/03-1654"
+ },
+ "ftp/LisztF/S.172/liszt-consolation-no3/liszt-consolation-no3.ly": {
+  "id": "liszt-consolation-s-172-no-3",
+  "title": "Consolation, S.172 No.3",
+  "composer": "Franz Liszt",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY 4.0",
+  "credit": "Typeset by Ryan Prince, Mutopia Project, Mutopia-2019/06/23-1647"
+ },
+ "ftp/LisztF/S.172/liszt-consolation-no4/liszt-consolation-no4.ly": {
+  "id": "liszt-consolation-s-172-no-4",
+  "title": "Consolation, S.172 No.4",
+  "composer": "Franz Liszt",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY 4.0",
+  "credit": "Typeset by Ryan Prince, Mutopia Project, Mutopia-2009/06/29-1650"
+ },
+ "ftp/Mendelssohn-BartholdyF/O102/SongWW_opus102no3/SongWW_opus102no3.ly": {
+  "id": "mendelssohn-song-without-words-opus-102-no-3",
+  "title": "Song Without Words - Opus 102 No. 3",
+  "composer": "Felix Mendelssohn",
+  "year": 1845,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stelios Samelis, Mutopia Project, Mutopia-2005/08/14-589"
+ },
+ "ftp/Mendelssohn-BartholdyF/O16/mendelssohn-scherzo-eminor/mendelssohn-scherzo-eminor.ly": {
+  "id": "mendelssohn-scherzo-in-e-minor",
+  "title": "Scherzo in E minor",
+  "composer": "Felix Mendelssohn",
+  "year": 1819,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Andrew C. Norman, Mutopia Project, Mutopia-2009/06/02-1653"
+ },
+ "ftp/Mendelssohn-BartholdyF/O19/5.Inquietude/5.Inquietude.ly": {
+  "id": "mendelssohn-inquietude",
+  "title": "Inquiétude",
+  "composer": "Felix Mendelssohn",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Neil Puttock, Mutopia Project, Mutopia-2007/06/19-989"
+ },
+ "ftp/Mendelssohn-BartholdyF/O19/Lieder-ohne-Worte-Op19-No1/Lieder-ohne-Worte-Op19-No1.ly": {
+  "id": "mendelssohn-song-without-words-op-19-no-1",
+  "title": "Song Without Words, Op.19 No.1",
+  "composer": "Felix Mendelssohn",
+  "year": 1829,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Nora Widdecke, Mutopia Project"
+ },
+ "ftp/Mendelssohn-BartholdyF/O19/Lieder-ohne-Worte-Venetianisches-Gondellied-Op19-No6/Lieder-ohne-Worte-Venetianisches-Gondellied-Op19-No6.ly": {
+  "id": "mendelssohn-venetian-boat-song-op-19-no-6",
+  "title": "Venetian Boat Song, Op. 19 No. 6",
+  "composer": "Felix Mendelssohn",
+  "year": 1829,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": true,
+  "license": "CC BY 4.0",
+  "credit": "Typeset by Ryan Prince, Mutopia Project, Mutopia-2009/06/12-1679"
+ },
+ "ftp/Mendelssohn-BartholdyF/O30/LiederOhneWorte_-_Op30_No6/LiederOhneWorte_-_Op30_No6.ly": {
+  "id": "mendelssohn-venetian-boat-song-op-30-no-6",
+  "title": "Venetian Boat Song, Op. 30 No. 6",
+  "composer": "Felix Mendelssohn",
+  "year": 1833,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": true,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Ryan Prince, Mutopia Project, Mutopia-2010/02/03-1741"
+ },
+ "ftp/Mendelssohn-BartholdyF/O53/SongWW_opus53no5/SongWW_opus53no5.ly": {
+  "id": "mendelssohn-song-without-words-opus-53-no-5-volkslied",
+  "title": "Song Without Words - Opus 53 No. 5 - Volkslied",
+  "composer": "Felix Mendelssohn",
+  "year": 1841,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stelios Samelis, Mutopia Project, Mutopia-2005/08/18-592"
+ },
+ "ftp/Mendelssohn-BartholdyF/O85/LiederOhneWorte_-_Op85_No1/LiederOhneWorte_-_Op85_No1.ly": {
+  "id": "mendelssohn-song-without-words-op-85-no-1",
+  "title": "Song Without Words, Op.85 No.1",
+  "composer": "Felix Mendelssohn",
+  "year": 1833,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Ryan Prince, Mutopia Project, Mutopia-2010/02/28-1744"
+ },
+ "ftp/MinkusLA/bayadere-acteII/bayadere-acteII.ly": {
+  "id": "minkus-la-bayadere-acte-ii",
+  "title": "La Bayadère - Acte II",
+  "composer": "Ludwig Minkus",
+  "year": null,
+  "subjects": [
+   "Classical",
+   "Opera"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Laurence Sardain, Mutopia Project, Mutopia-2006/12/22-892"
+ },
+ "ftp/MozartWA/KV2/menuet_k2/menuet_k2.ly": {
+  "id": "mozart-minuet-k2",
+  "title": "Minuet in F, K. 2",
+  "composer": "Wolfgang Amadeus Mozart",
+  "year": 1762,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": true,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Nicolas Morant, Mutopia Project, Mutopia-2016/11/30-1770"
+ },
+ "ftp/MozartWA/KV309/KV309_1/KV309_1.ly": {
+  "id": "mozart-piano-sonata-in-c-major-kv-309-1st-part",
+  "title": "Piano Sonata in C Major - KV 309 (1st Part)",
+  "composer": "Wolfgang Amadeus Mozart",
+  "year": 1777,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stelios Samelis, Mutopia Project, Mutopia-2008/04/16-1379"
+ },
+ "ftp/MozartWA/KV331/KV331_1_1_tema/KV331_1_1_tema.ly": {
+  "id": "mozart-k331-theme",
+  "title": "Sonata K. 331: Theme",
+  "composer": "Wolfgang Amadeus Mozart",
+  "year": 1778,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": true,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stelios Samelis, Mutopia Project, Mutopia-2005/10/29-614"
+ },
+ "ftp/MozartWA/KV331/KV331_1_2_var1/KV331_1_2_var1.ly": {
+  "id": "mozart-sonata-k-331-variation-1",
+  "title": "Sonata K. 331: Variation 1",
+  "composer": "Wolfgang Amadeus Mozart",
+  "year": 1778,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stelios Samelis, Mutopia Project, Mutopia-2005/10/29-615"
+ },
+ "ftp/MozartWA/KV331/KV331_1_3_var2/KV331_1_3_var2.ly": {
+  "id": "mozart-sonata-k-331-variation-2",
+  "title": "Sonata K. 331: Variation 2",
+  "composer": "Wolfgang Amadeus Mozart",
+  "year": 1778,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stelios Samelis, Mutopia Project, Mutopia-2005/10/29-616"
+ },
+ "ftp/MozartWA/KV331/KV331_1_4_var3/KV331_1_4_var3.ly": {
+  "id": "mozart-sonata-k-331-variation-3",
+  "title": "Sonata K. 331: Variation 3",
+  "composer": "Wolfgang Amadeus Mozart",
+  "year": 1778,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stelios Samelis, Mutopia Project, Mutopia-2005/10/29-617"
+ },
+ "ftp/MozartWA/KV331/KV331_1_5_var4/KV331_1_5_var4.ly": {
+  "id": "mozart-sonata-k-331-variation-4",
+  "title": "Sonata K. 331: Variation 4",
+  "composer": "Wolfgang Amadeus Mozart",
+  "year": 1778,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stelios Samelis, Mutopia Project, Mutopia-2005/10/30-618"
+ },
+ "ftp/MozartWA/KV331/KV331_1_6_var5/KV331_1_6_var5.ly": {
+  "id": "mozart-sonata-k-331-variation-5",
+  "title": "Sonata K. 331: Variation 5",
+  "composer": "Wolfgang Amadeus Mozart",
+  "year": 1778,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stelios Samelis, Mutopia Project, Mutopia-2005/10/30-619"
+ },
+ "ftp/MozartWA/KV331/KV331_1_7_var6/KV331_1_7_var6.ly": {
+  "id": "mozart-sonata-k-331-variation-6",
+  "title": "Sonata K. 331: Variation 6",
+  "composer": "Wolfgang Amadeus Mozart",
+  "year": 1778,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stelios Samelis, Mutopia Project, Mutopia-2005/10/30-620"
+ },
+ "ftp/MozartWA/KV331/KV331_2_1_menuetto/KV331_2_1_menuetto.ly": {
+  "id": "mozart-sonata-k-331-menuetto",
+  "title": "Sonata K. 331 - Menuetto",
+  "composer": "Wolfgang Amadeus Mozart",
+  "year": 1778,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stelios Samelis, Mutopia Project, Mutopia-2005/10/29-613"
+ },
+ "ftp/MozartWA/KV331/KV331_3_RondoAllaTurca/KV331_3_RondoAllaTurca-lys/KV331_3_RondoAllaTurca.ly": {
+  "id": "turkish-march",
+  "title": "Rondo alla Turca (Turkish March)",
+  "composer": "Wolfgang Amadeus Mozart",
+  "year": null,
+  "subjects": [
+   "Classical",
+   "Movies"
+  ],
+  "heardIn": [
+   "The Truman Show (1998)"
+  ],
+  "melody": true,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Rune Zedeler and Chris Sawer, Mutopia Project, Mutopia-2015/08/13-108"
+ },
+ "ftp/MozartWA/KV397/Fantasia/Fantasia.ly": {
+  "id": "mozart-fantasia-d-minor",
+  "title": "Fantasia in D minor, K. 397",
+  "composer": "Wolfgang Amadeus Mozart",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Andrés Necochea, Mutopia Project, Mutopia-2015/07/09-2034"
+ },
+ "ftp/MozartWA/KV453a/k453a/k453a-lys/k453a.ly": {
+  "id": "mozart-marche-funebre-kv-453a",
+  "title": "Marche funebre KV 453a",
+  "composer": "Wolfgang Amadeus Mozart",
+  "year": 1784,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Maurizio Tomasi, Mutopia Project, Mutopia-2015/01/17-446"
+ },
+ "ftp/MozartWA/KV457/sonata1/sonata1.ly": {
+  "id": "mozart-piano-sonata-in-c-minor-kv-457-1st-movement",
+  "title": "Piano Sonata in C Minor - KV. 457 (1st Movement)",
+  "composer": "Wolfgang Amadeus Mozart",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Will Oram, Mutopia Project, Mutopia-2016/04/09-356"
+ },
+ "ftp/MozartWA/KV457/sonata2/sonata2.ly": {
+  "id": "mozart-piano-sonata-in-c-minor-kv-457-2nd-movement",
+  "title": "Piano Sonata in C Minor - KV. 457 (2nd Movement)",
+  "composer": "Wolfgang Amadeus Mozart",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Will Oram, Mutopia Project, Mutopia-2014/03/24-357"
+ },
+ "ftp/MozartWA/KV457/sonata3/sonata3.ly": {
+  "id": "mozart-piano-sonata-in-c-minor-kv-457-3rd-movement",
+  "title": "Piano Sonata in C Minor - KV. 457 (3rd Movement)",
+  "composer": "Wolfgang Amadeus Mozart",
+  "year": 1784,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Will Oram, Mutopia Project, Mutopia-2014/03/24-358"
+ },
+ "ftp/MozartWA/KV545/K545-1/K545-1.ly": {
+  "id": "mozart-k545-1",
+  "title": "Sonata in C, K. 545, 1st movement",
+  "composer": "Wolfgang Amadeus Mozart",
+  "year": 1788,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": true,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Alejandro Sierra, Mutopia Project, Mutopia-2013/09/01-998"
+ },
+ "ftp/MozartWA/KV545/K545-2/K545-2.ly": {
+  "id": "mozart-k545-2",
+  "title": "Sonata in C, K. 545, 2nd movement",
+  "composer": "Wolfgang Amadeus Mozart",
+  "year": 1788,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": true,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Alejandro Sierra, Mutopia Project, Mutopia-2007/07/22-1007"
+ },
+ "ftp/MozartWA/KV545/K545-3/K545-3.ly": {
+  "id": "mozart-k545-3",
+  "title": "Sonata in C, K. 545, 3rd movement",
+  "composer": "Wolfgang Amadeus Mozart",
+  "year": 1788,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Alejandro Sierra, Mutopia Project, Mutopia-2007/08/22-1027"
+ },
+ "ftp/MozartWA/KV574/k574/k574.ly": {
+  "id": "mozart-gigue-in-g-major",
+  "title": "Gigue in G Major",
+  "composer": "Wolfgang Amadeus Mozart",
+  "year": 1789,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Maurizio Tomasi, Mutopia Project, Mutopia-2013/02/21-239"
+ },
+ "ftp/MuellerAE/muller-siciliano/muller-siciliano.ly": {
+  "id": "muller-siciliano",
+  "title": "Siciliano",
+  "composer": "A. E. Müller",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/01/08-208"
+ },
+ "ftp/MussorgskyM/pictures-at-an-exhibition/pictures-at-an-exhibition-lys/bydlo.ly": {
+  "id": "mussorgsky-pictures-at-an-exhibition-bydlo",
+  "title": "Pictures at an Exhibition: Bydlo",
+  "composer": "Modest Mussorgsky",
+  "year": 1874,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Knute Snortum, Mutopia Project, Mutopia-2016/12/31-475"
+ },
+ "ftp/MussorgskyM/pictures-at-an-exhibition/pictures-at-an-exhibition-lys/great-gate.ly": {
+  "id": "mussorgsky-pictures-at-an-exhibition-the-great-gate-of-kiev",
+  "title": "Pictures at an Exhibition: The Great Gate of Kiev",
+  "composer": "Modest Mussorgsky",
+  "year": 1874,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Knute Snortum, Mutopia Project, Mutopia-2016/12/31-475"
+ },
+ "ftp/MussorgskyM/pictures-at-an-exhibition/pictures-at-an-exhibition-lys/il-vecchio-castello.ly": {
+  "id": "mussorgsky-pictures-at-an-exhibition-the-old-castle",
+  "title": "Pictures at an Exhibition: The Old Castle",
+  "composer": "Modest Mussorgsky",
+  "year": 1874,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Knute Snortum, Mutopia Project, Mutopia-2016/12/31-475"
+ },
+ "ftp/MussorgskyM/pictures-at-an-exhibition/pictures-at-an-exhibition-lys/promenade-1.ly": {
+  "id": "mussorgsky-pictures-at-an-exhibition-promenade",
+  "title": "Pictures at an Exhibition: Promenade",
+  "composer": "Modest Mussorgsky",
+  "year": 1873,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": true,
+  "license": "CC0 1.0",
+  "credit": "Typeset by stelios, Mutopia Project, Mutopia-2016/12/31-475"
+ },
+ "ftp/PeaseAH/amaryllis/amaryllis.ly": {
+  "id": "pease-amaryllis",
+  "title": "Amaryllis",
+  "composer": "Alfred H. Pease",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stan Sanderson, Mutopia Project, Mutopia-2005/10/09-606"
+ },
+ "ftp/PejacsevichD/O4/Gondellied/Gondellied.ly": {
+  "id": "pejacevic-gondellied",
+  "title": "Gondellied",
+  "composer": "Dora Pejačević",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stjepan Brbot, Mutopia Project, Mutopia-2007/10/13-1057"
+ },
+ "ftp/PleyelIJ/pleyel-menuett/pleyel-menuett.ly": {
+  "id": "pleyel-rondo",
+  "title": "Rondo",
+  "composer": "Ignaz Pleyel",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/01/06-191"
+ },
+ "ftp/RachmaninoffS/O23/rach-prelude23-01/rach-prelude23-01.ly": {
+  "id": "rachmaninoff-prelude-op-23-no-1",
+  "title": "Prelude, Op. 23 No. 1",
+  "composer": "Sergei Rachmaninoff",
+  "year": 1903,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Abel Cheung, Mutopia Project, Mutopia-2014/08/15-1958"
+ },
+ "ftp/RachmaninoffS/O23/rach-prelude23-02/rach-prelude23-02.ly": {
+  "id": "rachmaninoff-prelude-op-23-no-2",
+  "title": "Prelude, Op. 23 No. 2",
+  "composer": "Sergei Rachmaninoff",
+  "year": 1903,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Abel Cheung, Mutopia Project, Mutopia-2014/08/15-1960"
+ },
+ "ftp/RachmaninoffS/O23/rach-prelude23-03/rach-prelude23-03.ly": {
+  "id": "rachmaninoff-prelude-op-23-no-3",
+  "title": "Prelude, Op. 23 No. 3",
+  "composer": "Sergei Rachmaninoff",
+  "year": 1903,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Abel Cheung, Mutopia Project, Mutopia-2014/08/15-1990"
+ },
+ "ftp/RachmaninoffS/O23/rach-prelude23-04/rach-prelude23-04.ly": {
+  "id": "rachmaninoff-prelude-op-23-no-4",
+  "title": "Prelude, Op. 23 No. 4",
+  "composer": "Sergei Rachmaninoff",
+  "year": 1903,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Abel Cheung, Mutopia Project, Mutopia-2014/08/15-1993"
+ },
+ "ftp/RachmaninoffS/O23/rach-prelude23-05/rach-prelude23-05.ly": {
+  "id": "rachmaninoff-prelude-op-23-no-5",
+  "title": "Prelude, Op. 23 No. 5",
+  "composer": "Sergei Rachmaninoff",
+  "year": 1901,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Joram Berger, Mutopia Project, Mutopia-2015/09/28-2001"
+ },
+ "ftp/RachmaninoffS/O23/rach-prelude23-06/rach-prelude23-06.ly": {
+  "id": "rachmaninoff-prelude-op-23-no-6",
+  "title": "Prelude, Op. 23 No. 6",
+  "composer": "Sergei Rachmaninoff",
+  "year": 1903,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Abel Cheung, Mutopia Project, Mutopia-2014/12/14-1996"
+ },
+ "ftp/RachmaninoffS/O23/rach-prelude23-08/rach-prelude23-08.ly": {
+  "id": "rachmaninoff-prelude-op-23-no-8",
+  "title": "Prelude, Op. 23 No. 8",
+  "composer": "Sergei Rachmaninoff",
+  "year": 1901,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Glen Larsen, Mutopia Project, Mutopia-2015/10/21-2057"
+ },
+ "ftp/RachmaninoffS/O23/rach-prelude23-09/rach-prelude23-09.ly": {
+  "id": "rachmaninoff-prelude-op-23-no-9",
+  "title": "Prelude, Op. 23 No. 9",
+  "composer": "Sergei Rachmaninoff",
+  "year": 1901,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Joram Berger, Mutopia Project, Mutopia-2015/09/29-2052"
+ },
+ "ftp/RachmaninoffS/O23/rach-prelude23-10/rach-prelude23-10.ly": {
+  "id": "rachmaninoff-prelude-op-23-no-10",
+  "title": "Prelude, Op. 23 No. 10",
+  "composer": "Sergei Rachmaninoff",
+  "year": 1901,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Joshua Nichols, Mutopia Project, Mutopia-2015/10/24-2058"
+ },
+ "ftp/RachmaninoffS/O3/rach-prelude-op3-no2/rach-prelude-op3-no2.ly": {
+  "id": "rachmaninoff-prelude-c-sharp-minor",
+  "title": "Prelude in C-sharp minor",
+  "composer": "Sergei Rachmaninoff",
+  "year": 1892,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Petro Kostandy, Mutopia Project, Mutopia-2015/07/09-2033"
+ },
+ "ftp/RameauJP/plaintes/plaintes.ly": {
+  "id": "rameau-les-tendres-plaintes",
+  "title": "Les Tendres Plaintes",
+  "composer": "Jean-Philippe Rameau",
+  "year": 1724,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Ludovic Sardain, Mutopia Project, Mutopia-2013/03/22-414"
+ },
+ "ftp/RameauJP/sauvages/sauvages.ly": {
+  "id": "rameau-les-sauvages",
+  "title": "Les Sauvages",
+  "composer": "Jean-Philippe Rameau",
+  "year": 1728,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Ludovic Sardain, Mutopia Project, Mutopia-2013/02/21-407"
+ },
+ "ftp/RameauJP/tambourin/tambourin.ly": {
+  "id": "rameau-tambourin",
+  "title": "Tambourin",
+  "composer": "Jean-Philippe Rameau",
+  "year": 1724,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Ludovic Sardain, Mutopia Project, Mutopia-2015/01/17-487"
+ },
+ "ftp/Rimsky-KorsakovN/O11/rimsky-korsakov-op11-1/rimsky-korsakov-op11-1.ly": {
+  "id": "rimsky-korsakov-impromptu",
+  "title": "Impromptu",
+  "composer": "Nikolai Rimsky-Korsakov",
+  "year": 1878,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Thomas Amthor, Mutopia Project, Mutopia-2008/04/16-1382"
+ },
+ "ftp/Rimsky-KorsakovN/O11/rimsky-korsakov-op11-2/rimsky-korsakov-op11-2.ly": {
+  "id": "rimsky-korsakov-novellette",
+  "title": "Novellette",
+  "composer": "Nikolai Rimsky-Korsakov",
+  "year": 1878,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Thomas Amthor, Mutopia Project, Mutopia-2008/05/21-1425"
+ },
+ "ftp/Rimsky-KorsakovN/O11/rimsky-korsakov-op11-3/rimsky-korsakov-op11-3.ly": {
+  "id": "rimsky-korsakov-scherzino",
+  "title": "Scherzino",
+  "composer": "Nikolai Rimsky-Korsakov",
+  "year": 1878,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Thomas Amthor, Mutopia Project, Mutopia-2008/08/23-1530"
+ },
+ "ftp/Rimsky-KorsakovN/O11/rimsky-korsakov-op11-4/rimsky-korsakov-op11-4.ly": {
+  "id": "rimsky-korsakov-etude",
+  "title": "Etude",
+  "composer": "Nikolai Rimsky-Korsakov",
+  "year": 1878,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Thomas Amthor, Mutopia Project, Mutopia-2008/11/24-1600"
+ },
+ "ftp/SatieE/Chapitres/Celle/Celle.ly": {
+  "id": "satie-celle-qui-parle-trop",
+  "title": "Celle qui parle trop",
+  "composer": "Erik Satie",
+  "year": 1913,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Knute Snortum, Mutopia Project, Mutopia-2015/06/23-2025"
+ },
+ "ftp/SatieE/Chapitres/Le_porteur/Le_porteur.ly": {
+  "id": "satie-le-porteur-de-grosses-pierres",
+  "title": "Le porteur de grosses pierres",
+  "composer": "Erik Satie",
+  "year": 1913,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Knute Snortum, Mutopia Project, Mutopia-2015/06/23-2026"
+ },
+ "ftp/SatieE/Chapitres/Regrets/Regrets.ly": {
+  "id": "satie-regrets-des-enfermes-janas-et-latude",
+  "title": "Regrets des Enfermés (Janas et Latude)",
+  "composer": "Erik Satie",
+  "year": 1913,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Knute Snortum, Mutopia Project, Mutopia-2015/06/24-2027"
+ },
+ "ftp/SatieE/Croquis/Danse/Danse-lys/Danse.ly": {
+  "id": "satie-danse-maigre",
+  "title": "Danse maigre",
+  "composer": "Erik Satie",
+  "year": 1913,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Knute Snortum, Mutopia Project, Mutopia-2015/06/22-2022"
+ },
+ "ftp/SatieE/Croquis/Espanana/Espanana.ly": {
+  "id": "satie-espanana",
+  "title": "Españaña",
+  "composer": "Erik Satie",
+  "year": 1913,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Knute Snortum, Mutopia Project, Mutopia-2015/06/22-2023"
+ },
+ "ftp/SatieE/Croquis/Tyrolienne/Tyrolienne.ly": {
+  "id": "satie-tyrolienne-turque",
+  "title": "Tyrolienne turque",
+  "composer": "Erik Satie",
+  "year": 1913,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Knute Snortum, Mutopia Project, Mutopia-2015/06/23-2024"
+ },
+ "ftp/SatieE/Gnossienne/no_1/no_1.ly": {
+  "id": "gnossienne-1",
+  "title": "Gnossienne No. 1",
+  "composer": "Erik Satie",
+  "year": 1890,
+  "subjects": [
+   "Classical",
+   "Movies"
+  ],
+  "heardIn": [
+   "The Painted Veil (2006)",
+   "Hugo (2011)"
+  ],
+  "melody": true,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Knute Snortum, Mutopia Project, Mutopia-2015/07/23-2035"
+ },
+ "ftp/SatieE/Gnossienne/no_2/no_2.ly": {
+  "id": "gnossienne-2",
+  "title": "Gnossienne No. 2",
+  "composer": "Erik Satie",
+  "year": 1890,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Frédéric Duperray, Mutopia Project, Mutopia-2023/03/07"
+ },
+ "ftp/SatieE/Gnossienne/no_3/no_3.ly": {
+  "id": "gnossienne-3",
+  "title": "Gnossienne No. 3",
+  "composer": "Erik Satie",
+  "year": 1890,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Frédéric Duperray, Mutopia Project, Mutopia-2016/08/17-2131"
+ },
+ "ftp/SatieE/Trois_Valses/Sa_Taille/Sa_Taille.ly": {
+  "id": "satie-sa-taille",
+  "title": "Sa Taille",
+  "composer": "Erik Satie",
+  "year": 1914,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Knute Snortum, Mutopia Project, Mutopia-2015/06/22-2021"
+ },
+ "ftp/SatieE/Trois_Valses/Ses_Jambes/Ses_Jambes.ly": {
+  "id": "satie-ses-jambes",
+  "title": "Ses Jambes",
+  "composer": "Erik Satie",
+  "year": 1914,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Knute Snortum, Mutopia Project, Mutopia-2015/07/02-2029"
+ },
+ "ftp/SatieE/Trois_Valses/Son_Binocle/Son_Binocle-lys/Son_Binocle.ly": {
+  "id": "satie-son-binocle",
+  "title": "Son Binocle",
+  "composer": "Erik Satie",
+  "year": 1914,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Knute Snortum, Mutopia Project, Mutopia-2015/06/22-2020"
+ },
+ "ftp/SatieE/enfantillages_pittoresques/enfantillages_pittoresques-lys/enfantillages_pittoresques.ly": {
+  "id": "satie-enfantillages-pittoresques",
+  "title": "Enfantillages Pittoresques",
+  "composer": "Erik Satie",
+  "year": 1890,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Frédéric Duperray, Mutopia Project, Mutopia-2016/09/14-2132"
+ },
+ "ftp/SatieE/gymnopedie_1/gymnopedie_1.ly": {
+  "id": "gymnopedie-1",
+  "title": "Gymnopédie No. 1",
+  "composer": "Erik Satie",
+  "year": 1888,
+  "subjects": [
+   "Classical",
+   "Movies"
+  ],
+  "heardIn": [
+   "My Dinner with Andre (1981)"
+  ],
+  "melody": true,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Evin Robertson, Mutopia Project, Mutopia-2014/12/14-37"
+ },
+ "ftp/SatieE/gymnopedie_2/gymnopedie_2.ly": {
+  "id": "gymnopedie-2",
+  "title": "Gymnopédie No. 2",
+  "composer": "Erik Satie",
+  "year": 1888,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": true,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Evin Robertson, Mutopia Project, Mutopia-2012/12/23-38"
+ },
+ "ftp/SatieE/gymnopedie_3/gymnopedie_3.ly": {
+  "id": "gymnopedie-3",
+  "title": "Gymnopédie No. 3",
+  "composer": "Erik Satie",
+  "year": 1888,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": true,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Evin Robertson, Mutopia Project, Mutopia-2012/12/23-39"
+ },
+ "ftp/ScarlattiD/K11/sonatensatz/sonatensatz.ly": {
+  "id": "scarlatti-sonata-xi-from-the-essercizi-per-gravicembalo",
+  "title": "Sonata XI from the Essercizi per Gravicembalo",
+  "composer": "Domenico Scarlatti",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/01/08-141"
+ },
+ "ftp/ScarlattiD/K455/scarlatti-k455/scarlatti-k455.ly": {
+  "id": "scarlatti-keyboard-sonata-in-g-major",
+  "title": "Keyboard Sonata in G Major",
+  "composer": "Domenico Scarlatti",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Knute Snortum, Mutopia Project, Mutopia-2016/01/25-2104"
+ },
+ "ftp/ScarlattiD/K491/scarlatti-k491/scarlatti-k491.ly": {
+  "id": "scarlatti-keyboard-sonata-in-d-major",
+  "title": "Keyboard Sonata in D Major",
+  "composer": "Domenico Scarlatti",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Knute Snortum, Mutopia Project, Mutopia-2015/12/24-2088"
+ },
+ "ftp/ScarlattiD/ds_sonate_c/ds_sonate_c.ly": {
+  "id": "scarlatti-sonata-in-c-major",
+  "title": "Sonata in C major",
+  "composer": "Domenico Scarlatti",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/01/08-139"
+ },
+ "ftp/SchubertF/D780/MomentsNo3/MomentsNo3.ly": {
+  "id": "moment-musical-3",
+  "title": "Moment musical No. 3",
+  "composer": "Franz Schubert",
+  "year": 1823,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": true,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Claude Chaudron, Mutopia Project, Mutopia-2007/08/11-1023"
+ },
+ "ftp/SchubertF/D817/Ungarische/Ungarische.ly": {
+  "id": "schubert-ungarische-melodie",
+  "title": "Ungarische Melodie",
+  "composer": "Franz Schubert",
+  "year": 1824,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Felix Braun, Mutopia Project, Mutopia-2006/05/08-758"
+ },
+ "ftp/SchubertF/D899/SchubertF-D899-1-Impromptu/SchubertF-D899-1-Impromptu.ly": {
+  "id": "schubert-impromptu-in-c-minor-op-90-no-1",
+  "title": "Impromptu in C minor, Op. 90 No. 1",
+  "composer": "Franz Schubert",
+  "year": 1827,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Ph. Raynaud, Mutopia Project, Mutopia-2007/12/29-1192"
+ },
+ "ftp/SchubertF/D899/SchubertF-D899-2-Impromptu/SchubertF-D899-2-Impromptu.ly": {
+  "id": "schubert-impromptu-in-e-flat-op-90-no-2",
+  "title": "Impromptu in E-flat, Op. 90 No. 2",
+  "composer": "Franz Schubert",
+  "year": 1827,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Ph. Raynaud, Mutopia Project, Mutopia-2008/09/28-1551"
+ },
+ "ftp/SchubertF/D899/SchubertF-D899-3-Impromptu/SchubertF-D899-3-Impromptu.ly": {
+  "id": "schubert-impromptu-in-g-flat-op-90-no-3",
+  "title": "Impromptu in G-flat, Op. 90 No. 3",
+  "composer": "Franz Schubert",
+  "year": 1827,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Ph. Raynaud, Mutopia Project, Mutopia-2015/11/26-1193"
+ },
+ "ftp/SchubertF/D899/SchubertF-D899-4-Impromptu/SchubertF-D899-4-Impromptu.ly": {
+  "id": "schubert-impromptu-in-a-flat-op-90-no-4",
+  "title": "Impromptu in A-flat, Op. 90 No. 4",
+  "composer": "Franz Schubert",
+  "year": 1827,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Ph. Raynaud, Mutopia Project, Mutopia-2008/09/28-1552"
+ },
+ "ftp/SchubertF/D935/SchubertF-D935-1-Impromptu/SchubertF-D935-1-Impromptu.ly": {
+  "id": "schubert-impromptu-in-f-minor-op-142-no-1",
+  "title": "Impromptu in F minor, Op. 142 No. 1",
+  "composer": "Franz Schubert",
+  "year": 1827,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Ph. Raynaud, Mutopia Project, Mutopia-2007/12/29-1194"
+ },
+ "ftp/SchubertF/D935/SchubertF-D935-2-Impromptu/SchubertF-D935-2-Impromptu.ly": {
+  "id": "schubert-impromptu-in-a-flat-op-142-no-2",
+  "title": "Impromptu in A-flat, Op. 142 No. 2",
+  "composer": "Franz Schubert",
+  "year": 1827,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Ph. Raynaud, Mutopia Project, Mutopia-2007/12/29-1195"
+ },
+ "ftp/SchubertF/D935/SchubertF-D935-3-Impromptu/SchubertF-D935-3-Impromptu.ly": {
+  "id": "schubert-impromptu-in-b-flat-op-142-no-3",
+  "title": "Impromptu in B-flat, Op. 142 No. 3",
+  "composer": "Franz Schubert",
+  "year": 1827,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Simon Otten, Mutopia Project, Mutopia-2009/11/01-1721"
+ },
+ "ftp/SchubertF/D935/SchubertF-D935-4-Impromptu/SchubertF-D935-4-Impromptu.ly": {
+  "id": "schubert-impromptu-in-f-minor-op-142-no-4",
+  "title": "Impromptu in F minor, Op. 142 No. 4",
+  "composer": "Franz Schubert",
+  "year": 1827,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Simon Otten, Mutopia Project, Mutopia-2009/07/16-1689"
+ },
+ "ftp/SchumannR/O124/16-berceuse/16-berceuse-lys/16-berceuse-midi.ly": {
+  "id": "schumann-feuilles-d-album",
+  "title": "Feuilles d'album",
+  "composer": "Robert Schumann",
+  "year": 1841,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Philippe Hézaine, Mutopia Project, Mutopia-2006/02/10-665"
+ },
+ "ftp/SchumannR/O15/SchumannOp15No01/SchumannOp15No01.ly": {
+  "id": "foreign-lands",
+  "title": "Of Foreign Lands and Peoples",
+  "composer": "Robert Schumann",
+  "year": null,
+  "subjects": [
+   "Classical",
+   "Movies"
+  ],
+  "heardIn": [
+   "Sophie's Choice (1982)"
+  ],
+  "melody": true,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Ying-Chun Liu, Mutopia Project, Mutopia-2006/01/01-354"
+ },
+ "ftp/SchumannR/O15/SchumannOp15No02/SchumannOp15No02.ly": {
+  "id": "schumann-a-curious-story",
+  "title": "A Curious Story",
+  "composer": "Robert Schumann",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY 4.0",
+  "credit": "Typeset by Ying-Chun Liu, Mutopia Project, Mutopia-2013/01/05-355"
+ },
+ "ftp/SchumannR/O15/SchumannOp15No03/SchumannOp15No03.ly": {
+  "id": "schumann-blind-man-s-bluff",
+  "title": "Blind Man's Bluff",
+  "composer": "Robert Schumann",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY 4.0",
+  "credit": "Typeset by Ying-Chun Liu, Mutopia Project, Mutopia-2013/01/05-365"
+ },
+ "ftp/SchumannR/O15/SchumannOp15No04/SchumannOp15No04.ly": {
+  "id": "schumann-pleading-child",
+  "title": "Pleading Child",
+  "composer": "Robert Schumann",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY 4.0",
+  "credit": "Typeset by Ying-Chun Liu, Mutopia Project, Mutopia-2013/01/05-366"
+ },
+ "ftp/SchumannR/O15/SchumannOp15No05/SchumannOp15No05.ly": {
+  "id": "schumann-happy-enough",
+  "title": "Happy Enough",
+  "composer": "Robert Schumann",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Ying-Chun Liu, Mutopia Project, Mutopia-2006/02/01-372"
+ },
+ "ftp/SchumannR/O15/SchumannOp15No06/SchumannOp15No06.ly": {
+  "id": "schumann-an-important-event",
+  "title": "An Important Event",
+  "composer": "Robert Schumann",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY 4.0",
+  "credit": "Typeset by Ying-Chun Liu, Mutopia Project, Mutopia-2013/01/05-374"
+ },
+ "ftp/SchumannR/O15/SchumannOp15No07/SchumannOp15No07.ly": {
+  "id": "traumerei",
+  "title": "Träumerei (Dreaming)",
+  "composer": "Robert Schumann",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": true,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Ying-Chun Liu, Mutopia Project, Mutopia-2005/12/27-504"
+ },
+ "ftp/SchumannR/O28/romanze-op28-2/romanze-op28-2-lys/schumann-romanze-op28-2-a4.ly": {
+  "id": "schumann-romanzen",
+  "title": "Romanzen",
+  "composer": "Robert Schumann",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by rune@zedeler.dk, Mutopia Project, Mutopia-2014/11/20-314"
+ },
+ "ftp/SchumannR/O68/schumann-op68-01-melodie/schumann-op68-01-melodie.ly": {
+  "id": "schumann-melody",
+  "title": "Melody",
+  "composer": "Robert Schumann",
+  "year": 1848,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": true,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Philippe Hézaine, Mutopia Project, Mutopia-2007/02/11-647"
+ },
+ "ftp/SchumannR/O68/schumann-op68-02-marche-militaire/schumann-op68-02-marche-militaire.ly": {
+  "id": "schumann-soldiers-march",
+  "title": "Soldiers' March",
+  "composer": "Robert Schumann",
+  "year": 1848,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": true,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Philippe Hézaine, Mutopia Project, Mutopia-2007/02/11-650"
+ },
+ "ftp/SchumannR/O68/schumann-op68-03-chanson-fredonnee/schumann-op68-03-chanson-fredonnee.ly": {
+  "id": "schumann-humming-song",
+  "title": "Humming Song",
+  "composer": "Robert Schumann",
+  "year": 1848,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Philippe Hézaine, Mutopia Project, Mutopia-2011/09/18-651"
+ },
+ "ftp/SchumannR/O68/schumann-op68-04-choral/schumann-op68-04-choral.ly": {
+  "id": "schumann-chorale",
+  "title": "Chorale",
+  "composer": "Robert Schumann",
+  "year": 1848,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Philippe Hézaine, Mutopia Project, Mutopia-2007/02/11-782"
+ },
+ "ftp/SchumannR/O68/schumann-op68-05-petite-piece/schumann-op68-05-petite-piece.ly": {
+  "id": "schumann-little-piece",
+  "title": "Little Piece",
+  "composer": "Robert Schumann",
+  "year": 1848,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Philippe Hézaine, Mutopia Project, Mutopia-2007/02/11-653"
+ },
+ "ftp/SchumannR/O68/schumann-op68-06-pauvre-orpheline/schumann-op68-06-pauvre-orpheline.ly": {
+  "id": "schumann-poor-orphan",
+  "title": "Poor Orphan",
+  "composer": "Robert Schumann",
+  "year": 1848,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Philippe Hézaine, Mutopia Project, Mutopia-2007/02/11-687"
+ },
+ "ftp/SchumannR/O68/schumann-op68-07-chanson-du-chasseur/schumann-op68-07-chanson-du-chasseur.ly": {
+  "id": "schumann-hunting-song",
+  "title": "Hunting Song",
+  "composer": "Robert Schumann",
+  "year": 1848,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Philippe Hézaine, Mutopia Project, Mutopia-2007/05/20-691"
+ },
+ "ftp/SchumannR/O68/schumann-op68-08-cavalier-sauvage/schumann-op68-08-cavalier-sauvage.ly": {
+  "id": "schumann-the-wild-horseman",
+  "title": "The Wild Horseman",
+  "composer": "Robert Schumann",
+  "year": 1848,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Philippe Hézaine, Mutopia Project, Mutopia-2007/02/11-655"
+ },
+ "ftp/SchumannR/O68/schumann-op68-09-chanson-populaire/schumann-op68-09-chanson-populaire.ly": {
+  "id": "schumann-folk-song",
+  "title": "Folk Song",
+  "composer": "Robert Schumann",
+  "year": 1848,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Philippe Hézaine, Mutopia Project, Mutopia-2007/02/11-675"
+ },
+ "ftp/SchumannR/O68/schumann-op68-10-gai-laboureur/schumann-op68-10-gai-laboureur.ly": {
+  "id": "schumann-the-happy-farmer",
+  "title": "The Happy Farmer",
+  "composer": "Robert Schumann",
+  "year": 1848,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": true,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Philippe Hézaine, Mutopia Project, Mutopia-2007/02/11-659"
+ },
+ "ftp/SchumannR/O68/schumann-op68-11-sicilienne/schumann-op68-11-sicilienne.ly": {
+  "id": "schumann-sicilienne",
+  "title": "Sicilienne",
+  "composer": "Robert Schumann",
+  "year": 1848,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Philippe Hézaine, Mutopia Project, Mutopia-2007/02/11-783"
+ },
+ "ftp/SchumannR/O68/schumann-op68-12-Pere-Fouettard/schumann-op68-12-Pere-Fouettard.ly": {
+  "id": "schumann-knecht-ruprecht",
+  "title": "Knecht Ruprecht",
+  "composer": "Robert Schumann",
+  "year": 1848,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Philippe Hézaine, Mutopia Project, Mutopia-2007/02/11-784"
+ },
+ "ftp/SchumannR/O68/schumann-op68-13-Mai-cher-Mai/schumann-op68-13-Mai-cher-Mai.ly": {
+  "id": "schumann-may-sweet-may",
+  "title": "May, Sweet May",
+  "composer": "Robert Schumann",
+  "year": 1848,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Philippe Hézaine, Mutopia Project, Mutopia-2007/02/11-662"
+ },
+ "ftp/SchumannR/O68/schumann-op68-14-petite-etude/schumann-op68-14-petite-etude.ly": {
+  "id": "schumann-little-study",
+  "title": "Little Study",
+  "composer": "Robert Schumann",
+  "year": 1848,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Philippe Hézaine, Mutopia Project, Mutopia-2007/02/11-786"
+ },
+ "ftp/SchumannR/O68/schumann-op68-16-premier-chagrin/schumann-op68-16-premier-chagrin.ly": {
+  "id": "schumann-first-loss",
+  "title": "First Loss",
+  "composer": "Robert Schumann",
+  "year": 1848,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Philippe Hézaine, Mutopia Project, Mutopia-2007/02/11-676"
+ },
+ "ftp/SchumannR/O68/schumann-op68-18-moissonneurs/schumann-op68-18-moissonneurs.ly": {
+  "id": "schumann-the-reaper-s-song",
+  "title": "The Reaper's Song",
+  "composer": "Robert Schumann",
+  "year": 1848,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Philippe Hézaine, Mutopia Project, Mutopia-2007/02/11-663"
+ },
+ "ftp/SchumannR/O68/schumann-op68-25-theater/schumann-op68-25-theater.ly": {
+  "id": "schumann-echoes-from-the-theatre",
+  "title": "Echoes from the Theatre",
+  "composer": "Robert Schumann",
+  "year": 1848,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Philippe Hézaine, Mutopia Project, Mutopia-2007/02/11-787"
+ },
+ "ftp/SchumannR/O68/schumann-op68-26-sans-titre/schumann-op68-26-sans-titre.ly": {
+  "id": "schumann-untitled-no-26",
+  "title": "Untitled (No. 26)",
+  "composer": "Robert Schumann",
+  "year": 1848,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Philippe Hézaine, Mutopia Project, Mutopia-2007/02/11-788"
+ },
+ "ftp/SchumannR/O68/schumann-op68-32-sheherazade/schumann-op68-32-sheherazade-lys/schumann-op68-32-sheherazade.ly": {
+  "id": "schumann-sheherazade",
+  "title": "Sheherazade",
+  "composer": "Robert Schumann",
+  "year": 1848,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Philippe Hézaine, Mutopia Project, Mutopia-2007/02/11-692"
+ },
+ "ftp/SchumannR/O68/schumann-op68-36-chant-de-marins-italiens/schumann-op68-36-chant-de-marins-italiens.ly": {
+  "id": "schumann-italian-sailors-song",
+  "title": "Italian Sailors' Song",
+  "composer": "Robert Schumann",
+  "year": 1848,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Philippe Hézaine, Mutopia Project, Mutopia-2007/02/11-688"
+ },
+ "ftp/ScriabinA/O11/Scriabin_prelude_op11no1/Scriabin_prelude_op11no1.ly": {
+  "id": "scriabin-prelude",
+  "title": "Prelude",
+  "composer": "Alexander Scriabin",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Keith OHara, Mutopia Project, Mutopia-2010/12/21-1779"
+ },
+ "ftp/ScriabinA/O16/scriabine-op16-no1/scriabine-op16-no1.ly": {
+  "id": "scriabin-prelude-op-16-no-1",
+  "title": "Prelude, Op. 16 No. 1",
+  "composer": "Alexander Scriabin",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Philippe Hézaine, Mutopia Project, Mutopia-2007/02/17-759"
+ },
+ "ftp/ScriabinA/O16/scriabine-op16-no2/scriabine-op16-no2.ly": {
+  "id": "scriabin-prelude-op-16-no-2",
+  "title": "Prelude, Op. 16 No. 2",
+  "composer": "Alexander Scriabin",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Philippe Hézaine, Mutopia Project, Mutopia-2007/02/17-760"
+ },
+ "ftp/ScriabinA/O16/scriabine-op16-no3/scriabine-op16-no3.ly": {
+  "id": "scriabin-prelude-op-16-no-3",
+  "title": "Prelude, Op. 16 No. 3",
+  "composer": "Alexander Scriabin",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Philippe Hézaine, Mutopia Project, Mutopia-2007/02/17-761"
+ },
+ "ftp/ScriabinA/O16/scriabine-op16-no4/scriabine-op16-no4-lys/scriabine-op16-no4.ly": {
+  "id": "scriabin-prelude-op-16-no-4",
+  "title": "Prelude, Op. 16 No. 4",
+  "composer": "Alexander Scriabin",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Philippe Hézaine, Mutopia Project, Mutopia-2007/02/17-762"
+ },
+ "ftp/ScriabinA/O16/scriabine-op16-no5/scriabine-op16-no5.ly": {
+  "id": "scriabin-prelude-op-16-no-5",
+  "title": "Prelude, Op. 16 No. 5",
+  "composer": "Alexander Scriabin",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Philippe Hézaine, Mutopia Project, Mutopia-2007/02/17-763"
+ },
+ "ftp/ScriabinA/O59/prelude/prelude.ly": {
+  "id": "scriabin-prelude-2",
+  "title": "Prelude (2)",
+  "composer": "Alexander Scriabin",
+  "year": 1910,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Federico Bruni, Mutopia Project, Mutopia-2014/02/24-445"
+ },
+ "ftp/SidwellA/little-toy-lost/little-toy-lost.ly": {
+  "id": "sidwell-little-toy-lost",
+  "title": "Little Toy Lost",
+  "composer": "A. Sidwell",
+  "year": 2006,
+  "subjects": [
+   "Modern"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Andrew Sidwell, Mutopia Project, Mutopia-2006/10/06-834"
+ },
+ "ftp/SidwellA/miniature-2/miniature-2.ly": {
+  "id": "sidwell-miniature-no-2",
+  "title": "Miniature No.2",
+  "composer": "A. Sidwell",
+  "year": 2007,
+  "subjects": [
+   "Modern"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Andrew Sidwell, Mutopia Project, Mutopia-2007/01/21-910"
+ },
+ "ftp/SousaJP/ElCapitanMarch/ElCapitanMarch.ly": {
+  "id": "sousa-el-capitan",
+  "title": "El Capitan",
+  "composer": "John Philip Sousa",
+  "year": 1895,
+  "subjects": [
+   "Marches"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Benjamin Bloomfield, Mutopia Project, Mutopia-2005/11/20-600"
+ },
+ "ftp/SousaJP/HandsacrosstheSea/HandsacrosstheSea.ly": {
+  "id": "sousa-hands-across-the-sea",
+  "title": "Hands across the Sea",
+  "composer": "John Philip Sousa",
+  "year": 1899,
+  "subjects": [
+   "Marches"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Benjamin Bloomfield, Mutopia Project, Mutopia-2005/10/17-609"
+ },
+ "ftp/SousaJP/KingCotton/KingCotton.ly": {
+  "id": "sousa-king-cotton",
+  "title": "King Cotton",
+  "composer": "John Philip Sousa",
+  "year": 1895,
+  "subjects": [
+   "Marches"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Benjamin Bloomfield, Mutopia Project, Mutopia-2005/11/20-634"
+ },
+ "ftp/SousaJP/TheInvincibleEagle/TheInvincibleEagle.ly": {
+  "id": "sousa-the-invincible-eagle",
+  "title": "The Invincible Eagle",
+  "composer": "John Philip Sousa",
+  "year": 1901,
+  "subjects": [
+   "Marches"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Benjamin Bloomfield, Mutopia Project, Mutopia-2005/11/09-624"
+ },
+ "ftp/SousaJP/TheLibertyBell/TheLibertyBell.ly": {
+  "id": "sousa-the-liberty-bell-march",
+  "title": "The Liberty Bell March",
+  "composer": "John Philip Sousa",
+  "year": 1893,
+  "subjects": [
+   "Marches"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Benjamin Bloomfield, Mutopia Project, Mutopia-2005/11/09-625"
+ },
+ "ftp/SousaJP/TheStarsAndStripesForever/TheStarsAndStripesForever.ly": {
+  "id": "sousa-the-stars-and-stripes-forever",
+  "title": "The Stars and Stripes Forever",
+  "composer": "John Philip Sousa",
+  "year": 1896,
+  "subjects": [
+   "Marches"
+  ],
+  "heardIn": [],
+  "melody": true,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Benjamin Bloomfield, Mutopia Project, Mutopia-2017/11/06-626"
+ },
+ "ftp/SousaJP/sousa_washington_post/sousa_washington_post.ly": {
+  "id": "sousa-the-washington-post",
+  "title": "The Washington Post",
+  "composer": "John Philip Sousa",
+  "year": null,
+  "subjects": [
+   "Marches"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Renato Biolcati Rinaldi, Mutopia Project, Mutopia-2009/03/19-1321"
+ },
+ "ftp/Spagnoletti/farnham/farnham.ly": {
+  "id": "spagnoletti-the-countess-of-farnham-s-waltz",
+  "title": "The Countess of Farnham's Waltz",
+  "composer": "Spagnoletti",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Martin Usher, Mutopia Project, Mutopia-2006/02/25-682"
+ },
+ "ftp/Spagnoletti/ladorset/ladorset.ly": {
+  "id": "spagnoletti-la-dorset",
+  "title": "La Dorset",
+  "composer": "Spagnoletti",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Martin Usher, Mutopia Project, Mutopia-2006/02/25-677"
+ },
+ "ftp/StanchinskyAV/pilm/pilm.ly": {
+  "id": "stanchinsky-prelude-in-lydian-mode",
+  "title": "Prelude in Lydian Mode",
+  "composer": "Alexei Stanchinsky",
+  "year": 1908,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY 4.0",
+  "credit": "Typeset by Robert Clausecker, Mutopia Project, Mutopia-2014/07/13-1957"
+ },
+ "ftp/StraussJJ/O314/blue_danube/blue_danube.ly": {
+  "id": "blue-danube",
+  "title": "The Blue Danube",
+  "composer": "Johann Strauss II",
+  "year": 1867,
+  "subjects": [
+   "Classical",
+   "Movies"
+  ],
+  "heardIn": [
+   "2001: A Space Odyssey (1968)"
+  ],
+  "melody": true,
+  "license": "CC BY-SA 4.0",
+  "credit": "Typeset by Nikos Kouremenos, Mutopia Project, Mutopia-2014/03/24-519"
+ },
+ "ftp/StraussJJ/O324/blitz/blitz.ly": {
+  "id": "ii-thunder-and-lightning-polka",
+  "title": "Thunder and Lightning Polka",
+  "composer": "Johann Strauss II",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stan Sanderson, Mutopia Project, Mutopia-2005/10/17-610"
+ },
+ "ftp/TchaikovskyPI/O37/Tschaikowsky-op37.1/Tschaikowsky-op37.1.ly": {
+  "id": "tchaikovsky-the-seasons-january",
+  "title": "The Seasons: January",
+  "composer": "Pyotr Ilyich Tchaikovsky",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Till Rettig, Mutopia Project, Mutopia-2007/11/26-1171"
+ },
+ "ftp/TchaikovskyPI/O37/Tschaikowsky-op37.2/Tschaikowsky-op37.2.ly": {
+  "id": "tchaikovsky-the-seasons-february",
+  "title": "The Seasons: February",
+  "composer": "Pyotr Ilyich Tchaikovsky",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Till Rettig, Mutopia Project, Mutopia-2008/04/21-1398"
+ },
+ "ftp/TchaikovskyPI/O37/Tschaikowsky-op37.8/Tschaikowsky-op37.8.ly": {
+  "id": "tchaikovsky-the-seasons-august",
+  "title": "The Seasons: August",
+  "composer": "Pyotr Ilyich Tchaikovsky",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Till Rettig, Mutopia Project, Mutopia-2006/08/21-803"
+ },
+ "ftp/TchaikovskyPI/O39/01MorningPrayer/01MorningPrayer.ly": {
+  "id": "tchaikovsky-morning-prayer",
+  "title": "Morning Prayer",
+  "composer": "Pyotr Ilyich Tchaikovsky",
+  "year": 1878,
+  "subjects": [
+   "Classical",
+   "Kids"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Rem Zolotykh, Mutopia Project, Mutopia-2015/07/09-2032"
+ },
+ "ftp/TchaikovskyPI/O39/05MarchOfTheWoodenSoldiers/05MarchOfTheWoodenSoldiers.ly": {
+  "id": "tchaikovsky-march-of-the-wooden-soldiers",
+  "title": "March of the Wooden Soldiers",
+  "composer": "Pyotr Ilyich Tchaikovsky",
+  "year": null,
+  "subjects": [
+   "Classical",
+   "Kids"
+  ],
+  "heardIn": [],
+  "melody": true,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Anonymous, Mutopia Project, Mutopia-2015/01/17-1806"
+ },
+ "ftp/TchaikovskyPI/O39/11RussianSong/11RussianSong.ly": {
+  "id": "tchaikovsky-russian-song",
+  "title": "Russian Song",
+  "composer": "Pyotr Ilyich Tchaikovsky",
+  "year": 1878,
+  "subjects": [
+   "Classical",
+   "Kids"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Yiyu Zhou, Mutopia Project"
+ },
+ "ftp/TchaikovskyPI/O39/16OldFrenchSong/16OldFrenchSong.ly": {
+  "id": "tchaikovsky-old-french-song",
+  "title": "Old French Song",
+  "composer": "Pyotr Ilyich Tchaikovsky",
+  "year": 1878,
+  "subjects": [
+   "Classical",
+   "Kids"
+  ],
+  "heardIn": [],
+  "melody": true,
+  "license": "CC0 1.0",
+  "credit": "Typeset by David McNamara, Mutopia Project, Mutopia-2015/11/27-2080"
+ },
+ "ftp/TchaikovskyPI/O59/dumka/dumka.ly": {
+  "id": "tchaikovsky-doumka",
+  "title": "Doumka",
+  "composer": "Pyotr Ilyich Tchaikovsky",
+  "year": 1886,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Vassily Checkin, Mutopia Project, Mutopia-2014/02/25-341"
+ },
+ "ftp/TchaikovskyPI/dansenapolitaine/dansenapolitaine.ly": {
+  "id": "tchaikovsky-neapolitan-dance-swan-lake",
+  "title": "Neapolitan Dance (Swan Lake)",
+  "composer": "Pyotr Ilyich Tchaikovsky",
+  "year": null,
+  "subjects": [
+   "Classical",
+   "Opera"
+  ],
+  "heardIn": [],
+  "melody": true,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Laurence Sardain, Mutopia Project, Mutopia-2006/12/22-896"
+ },
+ "ftp/Traditional/traditioner_af_swenska_folk_dansar.1.1/traditioner_af_swenska_folk_dansar.1.1.ly": {
+  "id": "swedish-swedish-folk-dance-1-1",
+  "title": "Swedish Folk Dance 1.1",
+  "composer": "Traditional Swedish",
+  "year": null,
+  "subjects": [
+   "Folk"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY 4.0",
+  "credit": "Typeset by Erik Sjölund, Mutopia Project, Mutopia-2006/12/01-815"
+ },
+ "ftp/Traditional/traditioner_af_swenska_folk_dansar.1.3/traditioner_af_swenska_folk_dansar.1.3.ly": {
+  "id": "swedish-swedish-folk-dance-1-3",
+  "title": "Swedish Folk Dance 1.3",
+  "composer": "Traditional Swedish",
+  "year": null,
+  "subjects": [
+   "Folk"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY 4.0",
+  "credit": "Typeset by Erik Sjölund, Mutopia Project, Mutopia-2006/12/01-823"
+ },
+ "ftp/Traditional/traditioner_af_swenska_folk_dansar.1.4/traditioner_af_swenska_folk_dansar.1.4.ly": {
+  "id": "swedish-swedish-folk-dance-1-4",
+  "title": "Swedish Folk Dance 1.4",
+  "composer": "Traditional Swedish",
+  "year": null,
+  "subjects": [
+   "Folk"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY 4.0",
+  "credit": "Typeset by Erik Sjölund, Mutopia Project, Mutopia-2006/12/01-826"
+ },
+ "ftp/Traditional/traditioner_af_swenska_folk_dansar.1.5/traditioner_af_swenska_folk_dansar.1.5.ly": {
+  "id": "swedish-swedish-folk-dance-1-5",
+  "title": "Swedish Folk Dance 1.5",
+  "composer": "Traditional Swedish",
+  "year": null,
+  "subjects": [
+   "Folk"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY 4.0",
+  "credit": "Typeset by Erik Sjölund, Mutopia Project, Mutopia-2006/12/01-827"
+ },
+ "ftp/Traditional/traditioner_af_swenska_folk_dansar.1.6/traditioner_af_swenska_folk_dansar.1.6.ly": {
+  "id": "swedish-swedish-folk-dance-1-6",
+  "title": "Swedish Folk Dance 1.6",
+  "composer": "Traditional Swedish",
+  "year": null,
+  "subjects": [
+   "Folk"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC BY 4.0",
+  "credit": "Typeset by Erik Sjölund, Mutopia Project, Mutopia-2006/12/01-828"
+ },
+ "ftp/TurpinT/turpin/turpin.ly": {
+  "id": "turpin-the-st-louis-rag",
+  "title": "The St. Louis Rag",
+  "composer": "Tom Turpin",
+  "year": 1903,
+  "subjects": [
+   "Jazz"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stan Sanderson, Mutopia Project, Mutopia-2015/01/17-369"
+ },
+ "ftp/TurpinT/turpinhar/turpinhar.ly": {
+  "id": "turpin-the-harlem-rag",
+  "title": "The Harlem Rag",
+  "composer": "Tom Turpin",
+  "year": 1899,
+  "subjects": [
+   "Jazz"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Stan Sanderson, Mutopia Project, Mutopia-2015/01/17-443"
+ },
+ "ftp/VerdiG/Traviata_02/Traviata_02.ly": {
+  "id": "libiamo",
+  "title": "La Traviata: Brindisi (Libiamo)",
+  "composer": "Giuseppe Verdi",
+  "year": null,
+  "subjects": [
+   "Classical",
+   "Opera"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Alberto Corella, Mutopia Project, Mutopia-2008/01/13-1215"
+ },
+ "ftp/WanhalJ/O42/wanhal-rondo/wanhal-rondo.ly": {
+  "id": "wanhal-rondo",
+  "title": "Rondo",
+  "composer": "Johann Baptist Wanhal",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Bas Wassink, Mutopia Project, Mutopia-2013/01/13-192"
+ },
+ "ftp/Yaniewicz/leslanciers/leslanciers.ly": {
+  "id": "yaniewicz-les-lanciers",
+  "title": "Les Lanciers",
+  "composer": "Felix Yaniewicz",
+  "year": null,
+  "subjects": [
+   "Classical"
+  ],
+  "heardIn": [],
+  "melody": false,
+  "license": "CC0 1.0",
+  "credit": "Typeset by Martin Usher, Mutopia Project, Mutopia-2006/02/25-681"
+ },
+ "ftp/MussorgskyM/nobm/nobm.ly": {
+  "id": "night-on-bald-mountain",
+  "title": "Night on Bald Mountain",
+  "composer": "Modest Mussorgsky",
+  "year": null,
+  "subjects": [
+   "Classical",
+   "Movies",
+   "Disney"
+  ],
+  "heardIn": [
+   "Fantasia (1940)"
+  ],
+  "melody": false,
+  "license": "CC BY 4.0",
+  "credit": "Typeset by Robert Clausecker, Mutopia Project, Mutopia-2017/11/24-1892"
+ }
+}

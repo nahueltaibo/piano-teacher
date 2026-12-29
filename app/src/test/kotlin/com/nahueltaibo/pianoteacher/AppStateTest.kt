@@ -1,0 +1,87 @@
+package com.nahueltaibo.pianoteacher
+
+import android.content.Context
+import androidx.test.core.app.ApplicationProvider
+import com.nahueltaibo.pianoteacher.content.PieceRef
+import com.nahueltaibo.pianoteacher.data.Store
+import com.nahueltaibo.pianoteacher.play.Mode
+import com.nahueltaibo.pianoteacher.ui.todayText
+import org.junit.Assert.*
+import org.junit.Test
+import org.junit.runner.RunWith
+import org.robolectric.RobolectricTestRunner
+import org.robolectric.annotation.Config
+
+@RunWith(RobolectricTestRunner::class)
+@Config(sdk = [34])
+class AppStateTest {
+    private val context = ApplicationProvider.getApplicationContext<Context>()
+    private val app = AppState(LibraryTest.library, Store(context), context.getSharedPreferences("t", 0))
+
+    private fun player(name: String) { app.addProfile(); app.edit(app.profiles.last().copy(name = name)); app.choose(app.profiles.last()) }
+    private fun play(percent: Int): Screen {
+        val at = app.screen as Screen.Player
+        return app.finish(at, Mode.LEARN, percent).also(app::replace)
+    }
+
+    @Test fun `a lesson goes through its pieces and opens the next one`() {
+        player("Ana"); app.startLesson(1)
+        assertEquals(PieceRef.Drill(1, 1), (play(90) as Screen.Results).next)
+        app.replace(Screen.Player(PieceRef.Drill(1, 1), 1))
+        assertEquals(1, app.progress.lesson)
+        assertTrue(play(100) is Screen.LessonDone)
+        assertEquals(2, app.progress.lesson); assertEquals(mapOf(1 to 3), app.progress.lessonStars)
+    }
+
+    @Test fun `a score below the pass mark does not move on`() {
+        player("Ana"); app.startLesson(1)
+        assertNull((play(79) as Screen.Results).next); assertEquals(1, app.progress.lesson)
+    }
+
+    @Test fun `a piece passed before still leads on after a worse try`() {
+        player("Ana"); app.startLesson(1); play(90)
+        app.replace(Screen.Player(PieceRef.Drill(1, 0), 1)); assertEquals(PieceRef.Drill(1, 1), (play(40) as Screen.Results).next)
+    }
+
+    @Test fun `a poor try at the end of a passed lesson shows the score`() {
+        player("Ana"); app.startLesson(1); play(90); app.replace(Screen.Player(PieceRef.Drill(1, 1), 1)); play(90)
+        app.replace(Screen.Player(PieceRef.Drill(1, 1), 1)); val r = play(40) as Screen.Results
+        assertNull(r.next); assertEquals(90, r.before)
+    }
+
+    @Test fun `the goal is only counted until it is reached`() {
+        assertEquals("6 of 10 minutes played today, 5 days in a row", todayText(6, 5))
+        assertEquals("12 minutes played today, 1 day in a row", todayText(12, 1))
+        assertEquals("0 of 10 minutes played today", todayText(0, 0))
+    }
+
+    @Test fun `a lesson left halfway starts where it was left`() {
+        player("Ana"); app.startLesson(1); play(90); app.tab(Screen.Lessons); app.startLesson(1)
+        assertEquals(PieceRef.Drill(1, 1), (app.screen as Screen.Player).piece)
+    }
+
+    @Test fun `repeating a passed lesson earns its bonus once`() {
+        player("Ana"); app.startLesson(1); play(90); app.replace(Screen.Player(PieceRef.Drill(1, 1), 1)); play(90)
+        app.tab(Screen.Lessons); app.startLesson(1)
+        assertEquals(PieceRef.Drill(1, 0), (app.screen as Screen.Player).piece)
+        assertEquals(PieceRef.Drill(1, 1), (play(90) as Screen.Results).next)
+        app.replace(Screen.Player(PieceRef.Drill(1, 1), 1)); assertEquals(37, (play(90) as Screen.LessonDone).xp)
+    }
+
+    @Test fun `results compare with the best before`() {
+        player("Ana"); app.playSong("ode-to-joy", "Melody")
+        assertNull((play(87) as Screen.Results).before)
+        app.replace(Screen.Player(PieceRef.OfSong("ode-to-joy", "Melody"), null)); assertEquals(87, (play(93) as Screen.Results).before)
+    }
+
+    @Test fun `players do not share progress or settings`() {
+        player("Ana"); app.changeSpeed(60); app.playSong("ode-to-joy", "Melody"); play(90)
+        player("Leo"); assertEquals(0, app.progress.xp); assertEquals(80, app.speed)
+        app.choose(app.profiles.first()); assertEquals(60, app.speed); assertTrue(app.progress.xp > 0)
+    }
+
+    @Test fun `new players get an animal nobody uses`() {
+        repeat(3) { app.addProfile() }
+        assertEquals(listOf("🦊", "🐼", "🦁"), app.profiles.map { it.animal })
+    }
+}

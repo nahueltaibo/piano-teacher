@@ -1,0 +1,120 @@
+package com.nahueltaibo.pianoteacher
+
+import android.Manifest.permission.RECORD_AUDIO
+import android.app.Application
+import android.content.Intent
+import android.net.Uri
+import android.os.Bundle
+import android.provider.Settings
+import androidx.activity.ComponentActivity
+import androidx.activity.compose.BackHandler
+import androidx.activity.compose.setContent
+import androidx.activity.enableEdgeToEdge
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.activity.viewModels
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.imePadding
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalConfiguration
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.unit.Density
+import androidx.core.view.WindowCompat
+import androidx.core.view.WindowInsetsCompat
+import androidx.core.view.WindowInsetsControllerCompat
+import androidx.lifecycle.AndroidViewModel
+import androidx.lifecycle.viewModelScope
+import com.nahueltaibo.pianoteacher.content.AssetFiles
+import com.nahueltaibo.pianoteacher.content.Library
+import com.nahueltaibo.pianoteacher.data.Store
+import com.nahueltaibo.pianoteacher.listen.Piano
+import com.nahueltaibo.pianoteacher.ui.*
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+
+class MainModel(application: Application) : AndroidViewModel(application) {
+    val piano = Piano(application)
+    var app by mutableStateOf<AppState?>(null)
+        private set
+
+    init {
+        viewModelScope.launch {
+            val library = withContext(Dispatchers.IO) { Library.load(AssetFiles(application.assets)) }
+            app = AppState(library, Store(application), application.getSharedPreferences("settings", 0))
+        }
+    }
+}
+
+class MainActivity : ComponentActivity() {
+    private val model: MainModel by viewModels()
+    private var asked = false
+    private val permission = registerForActivityResult(ActivityResultContracts.RequestPermission()) { model.piano.tryMic() }
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        enableEdgeToEdge()
+        setContent { model.app?.let { Root(it, model.piano, ::askForMic, ::finish) } ?: Box(Modifier.fillMaxSize().background(Felt)) }
+    }
+
+    override fun onStart() { super.onStart(); model.piano.start() }
+    override fun onStop() { model.piano.stop(); super.onStop() }
+
+    override fun onWindowFocusChanged(hasFocus: Boolean) {
+        super.onWindowFocusChanged(hasFocus)
+        if (hasFocus) WindowCompat.getInsetsController(window, window.decorView).run {
+            systemBarsBehavior = WindowInsetsControllerCompat.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE
+            hide(WindowInsetsCompat.Type.systemBars())
+        }
+    }
+
+    /**
+     * The microphone isn't needed with the cable, so nobody is asked for it until there's something to hear without one.
+     * @param insist the player pressed a button for it.
+     */
+    private fun askForMic(insist: Boolean) {
+        if (model.piano.cable || model.piano.micAllowed || (asked && !insist)) return
+        // Android stops showing its question after two refusals. From then on only the settings can change it.
+        val blocked = asked && insist && !shouldShowRequestPermissionRationale(RECORD_AUDIO)
+        asked = true
+        if (blocked) startActivity(Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.fromParts("package", packageName, null)))
+        else permission.launch(RECORD_AUDIO)
+    }
+}
+
+@Composable
+fun Root(app: AppState, piano: Piano, askForMic: (Boolean) -> Unit, close: () -> Unit) {
+    val density = LocalDensity.current
+    // The screens fill the display exactly, so very large text settings would push things off it.
+    CompositionLocalProvider(LocalDensity provides Density(density.density, density.fontScale.coerceIn(1f, 1.1f))) {
+        Box(Modifier.fillMaxSize().background(Felt).imePadding()) {
+            val phone = LocalConfiguration.current.screenHeightDp < 480
+            CompositionLocalProvider(LocalPhone provides phone) {
+                BackHandler { if (!app.back()) close() }
+                val screen = app.screen
+                key(screen) {
+                    when (screen) {
+                        Screen.Who -> WhoScreen(app)
+                        is Screen.Profiles -> ProfilesScreen(app, screen.selected)
+                        Screen.Lessons -> LessonsScreen(app, piano)
+                        Screen.Songs -> SongsScreen(app, piano)
+                        Screen.Progress -> ProgressScreen(app, piano)
+                        Screen.Connect -> ConnectScreen(app, piano, askForMic)
+                        Screen.Credits -> CreditsScreen(app)
+                        is Screen.SongPage -> app.library.song(screen.song)?.let { SongScreen(app, it) }
+                        is Screen.Player -> PlayerScreen(app, piano, screen) { askForMic(false) }
+                        is Screen.Results -> ResultsScreen(app, screen)
+                        is Screen.LessonDone -> LessonDoneScreen(app, screen)
+                    }
+                }
+            }
+        }
+    }
+}

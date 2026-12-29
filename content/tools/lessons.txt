@@ -1,0 +1,50 @@
+# unit | title | short text
+# lesson: title | goal | teach: notes per hand and ideas | drills | songs
+# drills: "R <mel>" or "L <mel>" in tunes.txt notation, "LC <chords>" for left-hand chords held a whole bar, "B <mel> // <mel>" for both hands
+= First notes | Right hand, three keys next to each other, starting on middle C.
+- Meet middle C | Find C and play it with a steady beat. | R:C4 quarter half whole 4/4 | R c4 c c c \| c2 c \| c4 c c2 \| c1 ;; R c4 c c2 \| c2 c4 c \| c4 c c c \| c1 | 
+- Add D | Move between two fingers without looking down. | R:D4 | R c4 d c d \| c2 d \| d4 d c c \| c1 ;; R d4 c d2 \| c4 d c2 \| d4 d c d \| c1 | 
+- Add E | Read three notes going up and down. | R:E4 | R c4 d e d \| c2 e \| e4 d c d \| c1 ;; R c4 c d d \| e e d2 \| c4 d e d \| c e c2 | hot-cross-buns/Melody
+- Skips | Jump from C to E and back. | | R c4 e c e \| d2 d \| e4 c e c \| d1 ;; R e4 c d e \| c2 e \| d4 e d2 \| c1 | 
+= Five fingers | One finger per key, C to G. The first real songs.
+- Add G | Reach the fifth finger. | R:G4 | R c4 e g e \| g2 g \| e4 g e d \| c1 | mary-had-a-little-lamb/Melody
+- Add F | All five fingers in a row. | R:F4 | R c4 d e f \| g2 g \| f4 e d d \| c1 ;; R g'4 f e f \| g e c2 \| f4 d g f \| e2 c | lightly-row/Melody
+- Eighth notes | Two notes in one beat. | eighth | R c8 c c c c4 c \| d8 d d d d4 d \| e8 d c d e4 e \| c1 ;; R e8 f g f e4 d \| c8 d e d c2 \| g'8 f e d c4 d \| c1 | go-tell-aunt-rhody/Melody
+- Dotted quarters | Hold a note for a beat and a half. | dotted-quarter | R c4. d8 e4 e \| d4. e8 f4 f \| e4. d8 c4 d \| c1 ;; R g'4. f8 e2 \| f4. e8 d2 \| e4. d8 c4 c \| c1 | jingle-bells/Melody
+= Stretch the hand | A few keys below and above the five fingers.
+- Reach down to B and G | Move the thumb under middle C. | R:G3 A3 B3 | R c4 b c2 \| d4 b c2 \| c4 g c2 \| d4 g, c2 ;; R e4 d c b \| c2 g \| c4 d e c \| c1 | skip-to-my-lou/Melody ode-to-joy/Melody
+- Add A | Stretch one key past the hand. | R:A4 dotted-half | R g'4 a g2 \| e4 g a g \| f a g f \| e2 c ;; R c4 c g' g \| a a g2 \| a4 g f e \| d2 c | twinkle-twinkle/Melody london-bridge/Melody this-old-man/Melody frere-jacques/Melody old-macdonald/Melody
+- Up to high C | Play a whole octave. | R:B4 C5 | R c4 d e f \| g a b c \| c b a g \| f e d c ;; R g'4 a b c \| c b a g \| c2 g \| e4 d c2 | new-world-largo/Melody
+- Three beats in a bar | Count 1-2-3. | 3/4 dotted-half | R3 c4 e g \| g2. \| a4 g e \| d2. \| c4 e g \| c2 b4 \| g4 e d \| c2. | first-noel/Melody amazing-grace/Melody
+- Rolling beats: 6/8 | Feel two swings in each bar. | 6/8 dotted-half | R6 c4 c8 c4 d8 \| e4. e \| g4 e8 d4 c8 \| d4. c | row-your-boat/Melody pop-goes-the-weasel/Melody itsy-bitsy-spider/Melody
+= Left hand | The same five fingers on the other side.
+- Left hand: C to G | Little finger on low C. | L:C3 D3 E3 F3 G3 | L c,4 d e f \| g2 g \| f4 e d d \| c1 ;; L c,4 e g e \| f d g2 \| e4 c d d \| c1 | 
+- Low G, A and B | Bass notes that support a song. | L:G2 A2 B2 | L c,2 g \| c4 g c2 \| f2 g \| c,1 ;; L c,4 b a g \| c2 f \| g4 g, a b \| c1 | 
+- Both hands together | Left hand holds while the right hand plays. | both | B c4 d e d \| c2 e \| d4 e f d \| c1 // c,1 \| c \| g \| c ;; B e4 e f g \| g f e d \| c c d e \| d2 c // c,2 g \| c g \| c c \| g c | hot-cross-buns/Easy mary-had-a-little-lamb/Easy ode-to-joy/Easy
+- Songs with bass notes | Change bass notes in time with the tune. | L:F2 | B c4 e g e \| f a g f \| e g f d \| c1 // c,1 \| f2 f, \| g1 \| c | twinkle-twinkle/Easy jingle-bells/Easy!D3 row-your-boat/Easy when-the-saints/Easy
+= Black keys | Sharps, flats and the first minor songs.
+- F sharp and G major | One black key changes the scale. | R:F#4 D5 L:F#3 | R g'4 fs g2 \| g4 a b a \| g fs e d \| g1 ;; R g'4 a b c \| d2 b \| c4 a fs d \| g1 | au-clair-de-la-lune/Melody deck-the-halls/Melody good-king-wenceslas/Melody bingo/Melody
+- B flat and F major | The other very common black key. | R:Bb4 L:Bb2 | R f4 g a bf \| c2 a \| bf4 g e c \| f1 ;; R c'4 bf a g \| f a c2 \| bf4 a g e \| f1 | auld-lang-syne/Melody auld-lang-syne/Easy
+- Dotted rhythms | Long-short, long-short. | sixteenth dotted-eighth | R c8. c16 c4 d8. d16 d4 \| e8. d16 c4 c2 ;; R f8. f16 g8. a16 g4 f \| e8. d16 e8. f16 e2 | happy-birthday/Melody o-christmas-tree/Melody happy-birthday/Easy clementine/Melody
+- A minor and G sharp | The sad scale and its special note. | R:G#4 E5 F5 F#5 G5 A5 D#5 L:E3 G#3 E2 | R a'4 b c d \| e2 c \| b4 gs e gs \| a1 ;; R a'8 b c d e4 e \| d8 c b a gs4 b \| a2 e \| a1 | greensleeves/Melody fur-elise/Melody mountain-king/Melody!Bb4
+= Chords | Three keys at once. Best with the cable: the mic has not been proven on chords.
+- C, F and G chords | The three chords behind most songs. | L:B3 C4 D4 A3 chords | LC C \| F \| G \| C ;; LC C \| G \| F \| C \| C \| F \| G \| C | hot-cross-buns/Medium mary-had-a-little-lamb/Medium lightly-row/Medium
+- Chords under a tune | Change chords without stopping the tune. | L:F#3 G#3 Bb3 | LC C \| F \| C \| G \| C \| F \| G \| C | ode-to-joy/Medium twinkle-twinkle/Medium amazing-grace/Medium
+- Minor chords | Am, Dm and Em. | L:C#4 D#4 | LC Am \| Dm \| Em \| Am ;; LC C \| Am \| F \| G \| C \| Am \| Dm \| Em \| Am | greensleeves/Medium rainy-window/Medium drunken-sailor/Medium
+- Four chords, many songs | C, G, Am, F: the pop pattern. | | LC C \| G \| Am \| F \| C \| G \| F \| C | four-chord-pop/Easy four-chord-pop/Medium
+= Moving left hand | The left hand gets its own rhythm.
+- Broken chords | Play the chord one key at a time. | L:C#3 D#3 Eb3 | L c,8 g' e g c, g' e g \| f, c' a c f, c' a c \| g d' b d g, d' b d \| c1 | ode-to-joy/Full twinkle-twinkle/Full four-chord-pop/Full
+- Waltz | Bass, chord, chord. | | L3 c,4 e e \| g, d' d \| c2. | amazing-grace/Full first-noel/Full castle-ballroom/Full
+- Two notes in one hand | Add a second voice under the tune. | R:chords L:C2 | R c4 d e f \| g f e d \| c1 | brahms-lullaby/Full silent-night/Full greensleeves/Full
+= Styles | Blues, pop, ragtime and film sounds.
+- Blues | Flat notes that bend the mood. | R:Eb4 Eb5 C#5 | R c4 ef8 e g4 a \| c2 a4 g \| c,4 ef8 e c2 | twelve-bar-blues/Melody twelve-bar-blues/Easy twelve-bar-blues/Full
+- Syncopation | Play between the beats. | syncopation R:D#4 | R c8 e4 c8 e4 c \| d8 f4 d8 f2 \| c8 e4 c8 g'2 | the-entertainer/Melody the-entertainer/Easy the-entertainer/Medium
+- Film themes | Big tunes from the screen. | L:G#2 | R a'8 b c d e c e4 \| a,8 b c d e c a4 | mountain-king/Full swan-lake-theme/Full carol-of-the-bells/Full
+- Speed and fun | Short, fast and clean. | R:Bb3 C#4 | R c8 d e f g a b c \| c b a g f e d c | can-can/Full william-tell/Full robot-dance/Full
+= Real piano pieces | Unsimplified music, exactly as the composer wrote it.
+- Schumann for beginners | Your first complete original. | originals | | schumann-melody/Original schumann-soldiers-march/Original schumann-humming-song/Original
+- Dances | Three famous little dances. | | | bach-minuet-in-g-major/Original bach-minuet-in-g-minor/Original tchaikovsky-old-french-song/Original
+- Finger work | Clean, even runs. | | | burgmuller-innocence-la-candeur/Original burgmuller-arabesque/Original bach-prelude-c/Original
+- Slow and beautiful | Tone, patience and the pedal. | | | gymnopedie-1/Original foreign-lands/Original chopin-prelude-4/Original
+- The big favourites | The pieces everyone asks for. | | | fur-elise/Original the-entertainer/Original turkish-march/Original
+- Concert pieces | For later. Take them a page at a time. | | | moonlight-sonata-1/Original clair-de-lune/Original chopin-nocturne-9-2/Original

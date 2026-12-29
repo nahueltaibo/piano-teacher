@@ -1,0 +1,95 @@
+package com.nahueltaibo.pianoteacher
+
+import com.nahueltaibo.pianoteacher.music.*
+import com.nahueltaibo.pianoteacher.play.*
+import com.nahueltaibo.pianoteacher.play.Mark.*
+import org.junit.Assert.*
+import org.junit.Test
+
+class PerformanceTest {
+    private fun Performance.run(seconds: Double) { repeat((seconds * 100).toInt()) { advance(0.01) } }
+    private fun learn(names: String) = Performance(piece(line(names)), Mode.LEARN, 100)
+
+    @Test fun `learn mode waits at the note`() {
+        val p = learn("C4 D4")
+        p.run(10.0)
+        assertTrue(p.waiting); assertEquals(0.0, p.pos, 1e-9); assertEquals(setOf(60), p.wanted)
+    }
+
+    @Test fun `a right note moves on and counts`() {
+        val p = learn("C4 D4"); p.run(3.0); p.heard(intArrayOf(60)); p.run(0.5)
+        assertEquals(GOOD, p.marks[0]); assertEquals(0.5, p.pos, 0.02)
+    }
+
+    @Test fun `a wrong note turns red, waits, and costs the first try`() {
+        val p = learn("C4 D4"); p.run(3.0); p.heard(intArrayOf(62)); p.run(1.0)
+        assertTrue(p.wrong); assertEquals(0.0, p.pos, 1e-9)
+        p.heard(intArrayOf(60))
+        assertFalse(p.wrong); assertEquals(FIXED, p.marks[0])
+        p.run(2.0); p.heard(intArrayOf(62)); p.run(3.0)
+        assertTrue(p.done); assertEquals(50, p.percent)
+    }
+
+    @Test fun `it stops waiting as soon as the note is right`() {
+        val p = learn("C4 D4"); p.run(3.0); p.heard(intArrayOf(60)); assertFalse(p.waiting)
+    }
+
+    @Test fun `chords can arrive one key at a time`() {
+        val p = Performance(piece(notes(Hand.RIGHT, Triple(0.0, 1.0, "C4"), Triple(0.0, 1.0, "E4"))), Mode.LEARN, 100)
+        p.run(3.0); p.heard(intArrayOf(64))
+        assertTrue(p.waiting); assertEquals(setOf(60), p.wanted)
+        p.heard(intArrayOf(60)); p.run(2.0)
+        assertTrue(p.done); assertEquals(100, p.percent)
+    }
+
+    @Test fun `one key plays the same note written for both hands`() {
+        val p = Performance(piece(line("C4") + line("C4", hand = Hand.LEFT)), Mode.LEARN, 100)
+        p.run(3.0); p.heard(intArrayOf(60)); assertEquals(listOf(GOOD, GOOD), p.marks.toList())
+    }
+
+    @Test fun `the same strike heard twice is not a mistake`() {
+        val p = learn("C4 D4"); p.run(3.0); p.heard(intArrayOf(60)); p.run(0.05); p.heard(intArrayOf(60)); p.run(2.0)
+        assertFalse(p.wrong); p.heard(intArrayOf(62)); assertEquals(GOOD, p.marks[1])
+    }
+
+    @Test fun `playing long before the first note does nothing`() {
+        val p = learn("C4 D4"); p.heard(intArrayOf(62)); p.heard(intArrayOf(60)); p.run(3.0)
+        assertTrue(p.waiting); assertFalse(p.wrong)
+    }
+
+    @Test fun `perform mode never waits and misses what is not played`() {
+        val p = Performance(piece(line("C4 D4")), Mode.PERFORM, 100); p.run(7.0)
+        assertTrue(p.done); assertEquals(listOf(MISSED, MISSED), p.marks.toList()); assertEquals(0, p.percent)
+    }
+
+    @Test fun `perform mode scores notes and timing`() {
+        fun play(late: Double): Int {
+            val p = Performance(piece(line("C4 D4")), Mode.PERFORM, 100)
+            p.run(4.0 + late); p.heard(intArrayOf(60)); p.run(1.0); p.heard(intArrayOf(62)); p.run(3.0)
+            return p.percent
+        }
+        assertEquals(100, play(0.05))
+        assertTrue(play(0.28) in 50..80)
+    }
+
+    @Test fun `the time a sound took to be recognised is taken off`() {
+        val p = Performance(piece(line("C4")), Mode.PERFORM, 100); p.run(4.45); p.heard(intArrayOf(60), 0.4)
+        assertEquals(GOOD, p.marks[0]); assertEquals(100, p.percent)
+    }
+
+    @Test fun `half speed takes twice as long`() {
+        val p = Performance(piece(line("C4 D4")), Mode.PERFORM, 50); p.run(8.0); assertEquals(0.0, p.pos, 0.02)
+    }
+
+    @Test fun `keys the piano does not have are skipped and not scored`() {
+        val p = learn("C8 C4"); p.run(3.0)
+        assertEquals(SKIPPED, p.marks[0]); assertEquals(setOf(60), p.wanted)
+        p.heard(intArrayOf(60)); p.run(2.0); assertEquals(100, p.percent)
+    }
+
+    @Test fun `counts right notes so far`() {
+        val p = learn("C4 D4 E4"); assertEquals(0 to 0, p.tally)
+        p.run(3.0); p.heard(intArrayOf(60)); p.run(1.0); p.heard(intArrayOf(60)); p.heard(intArrayOf(62))
+        assertEquals(1 to 2, p.tally)
+    }
+}

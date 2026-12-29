@@ -1,0 +1,78 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Piano songs and lessons</title>
+<meta name="claude:search" content="A library of piano songs and lessons to browse and listen to. Filter by level, style, hands or title, press a version to hear it with a moving view of the notes, go through a lesson plan with playable drills, and see which film and pop songs still need sheet music. Red felt header with a white song list, like a piano songbook.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1b1213);--ink:light-dark(#1d1416,#f6ecec);--soft:light-dark(#6a5a5d,#bba9ab);--line:light-dark(#e6dcdd,#3c2b2e);--felt:light-dark(#9c1530,#6d1124);--key:light-dark(#f8f1f1,#2a1d1f);--lh:#8fd3c8;--rh:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+header,main{padding-inline:max(5vw,16px)}
+header{background:var(--felt);color:#fff;padding-block:24px 18px}
+h1,h2{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.1;margin:0}
+h1{font-size:clamp(32px,5vw,46px)}h2{font-size:26px;margin:32px 0 2px}
+h3{font-size:17px;margin:0}p{margin:4px 0;max-width:68ch}.soft{color:var(--soft)}
+#roll{display:block;width:100%;height:clamp(150px,26vh,250px);margin:16px 0 10px;background:#00000038;border-radius:8px}
+.bar{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}
+button,select,input[type=search]{font:inherit;color:inherit;min-height:44px;border-radius:8px;border:1px solid var(--line);background:var(--bg);padding:0 14px}
+button{cursor:pointer}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #2f9e8f;outline-offset:2px}
+header button{background:#fff;color:#7d0f25;border:0;font-weight:600;min-width:92px}
+#now{flex:1 1 240px}#now b{display:block}input[type=range]{width:130px;accent-color:#fff;min-height:44px}
+nav{display:flex;gap:6px;padding:14px max(5vw,16px);border-bottom:1px solid var(--line);overflow-x:auto}
+nav button{flex:none;border-color:transparent}nav [aria-pressed=true]{background:var(--ink);color:var(--bg)}
+main{padding-block:18px 60px;max-width:1240px;margin:auto}
+.filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:10px;margin-bottom:12px}
+.row{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:6px 18px;padding:13px 0;border-top:1px solid var(--line);align-items:center}
+.vs{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end}.vs button{background:var(--key);padding:0 11px;font-size:15px}
+.vs button[aria-pressed=true]{background:var(--felt);color:#fff}
+small{font-size:14px}a{color:inherit}
+@media(max-width:700px){.row{grid-template-columns:minmax(0,1fr)}.vs{justify-content:flex-start}}
+</style></head><body>
+<header><h1>Piano songs and lessons</h1><canvas id="roll" role="img" aria-label="Moving view of the notes being played"></canvas>
+<div class="bar"><button id="play">Play</button><div id="now"><b>Loading the songs</b><span></span></div>
+<label>Speed <input type="range" id="speed" min="40" max="120" step="10" value="100"> <output id="pc">100%</output></label></div></header>
+<nav><button data-tab="songs" aria-pressed="true">Songs</button><button data-tab="lessons">Lessons</button><button data-tab="wanted">Needs your sheet music</button></nav>
+<main>
+<section id="songs"><div class="filters">
+<input type="search" id="q" placeholder="Title, composer or film" aria-label="Search"><select id="subject" aria-label="Style"></select><select id="level" aria-label="Level"></select>
+<select id="hands" aria-label="Hands"><option value="">One or two hands</option><option value="1">Right hand only</option><option value="2">Both hands</option></select>
+<select id="keys" aria-label="Keyboard size"><option value="">Any keyboard</option><option value="1">Fits 61 keys</option></select><select id="reached" aria-label="Lesson reached"></select></div>
+<p class="soft" id="count"></p><div id="list"></div><button id="more">Show more</button></section>
+<section id="lessons" hidden></section>
+<section id="wanted" hidden><p>These are under copyright or have no free score I could use, so the library doesn't include them yet. Send Claude sheet music you bought, as MusicXML or MIDI if you can choose, or as a PDF or photo.</p><p id="wf" class="bar"></p><div id="wl"></div></section>
+</main>
+<script>{
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const get=n=>fetch('data/'+n+'.json').then(r=>{if(!r.ok)throw Error(n);return r.json()});
+let songs=[],units=[],wanted=[],shown=40,cur=null,ac=null,playing=false,t0=0,pos=0,next=0,timer=0,wantStyle='Disney';
+const files={},S={C:0,D:2,E:4,F:5,G:7,A:9,B:11};
+const midi=n=>{const m=/^([A-G])([#b]*)(-?\d)$/.exec(n);return S[m[1]]+[...m[2]].reduce((a,c)=>a+(c=='#'?1:-1),0)+12*(+m[3]+1)};
+const load=(title,sub,v)=>{stop();const ev=[];for(const [h,l] of [['r',v.rh],['l',v.lh]])for(const [t,d,n] of l)ev.push({t,d,n,m:midi(n),h});ev.sort((a,b)=>a.t-b.t);
+ cur={ev,bpm:v.bpm,end:Math.max(...ev.map(e=>e.t+e.d)),lo:Math.min(...ev.map(e=>e.m)),hi:Math.max(...ev.map(e=>e.m))};pos=-1;$('now').firstChild.textContent=title;$('now').lastChild.textContent=sub;draw()};
+const rate=()=>cur.bpm/60*$('speed').value/100;
+function tone(e,at,len){const f=440*2**((e.m-69)/12),g=ac.createGain(),dur=Math.max(.25,Math.min(len*1.1,3));g.gain.setValueAtTime(0,at);g.gain.linearRampToValueAtTime(e.h=='r'?.2:.13,at+.006);g.gain.exponentialRampToValueAtTime(.04,at+dur*.6);g.gain.exponentialRampToValueAtTime(.0008,at+dur+.15);g.connect(out);
+ for(const [k,a,ty] of [[1,1,'triangle'],[2,.35,'sine'],[3,.12,'sine']]){const o=ac.createOscillator(),q=ac.createGain();o.type=ty;o.frequency.value=f*k;q.gain.value=a;o.connect(q).connect(g);o.start(at);o.stop(at+dur+.2)}}
+let out;
+function start(){if(!cur)return;if(!ac){ac=new (window.AudioContext||window.webkitAudioContext)();out=ac.createDynamicsCompressor();out.connect(ac.destination)}ac.resume();if(pos>=cur.end)pos=-1;playing=true;$('play').textContent='Stop';t0=ac.currentTime-pos/rate();next=cur.ev.findIndex(e=>e.t>=pos);clearInterval(timer);timer=setInterval(tick,40);tick();requestAnimationFrame(frame)}
+function stop(){playing=false;clearInterval(timer);$('play').textContent='Play'}
+function tick(){const r=rate(),now=ac.currentTime;while(next>=0&&next<cur.ev.length&&cur.ev[next].t/r+t0<now+.15){const e=cur.ev[next++];tone(e,Math.max(now,e.t/r+t0),e.d/r)}if((now-t0)*r>cur.end+1){stop();pos=cur.end}}
+function frame(){if(!playing)return;pos=(ac.currentTime-t0)*rate();draw();requestAnimationFrame(frame)}
+function draw(){const c=$('roll'),w=c.clientWidth,h=c.clientHeight,p=devicePixelRatio||1;c.width=w*p;c.height=h*p;const x=c.getContext('2d');x.scale(p,p);if(!cur)return;const line=w/3,b=Math.max(34,w/14),n=Math.max(14,cur.hi-cur.lo+3),rh=h/n;x.fillStyle='#ffffff55';x.fillRect(line,0,2,h);x.font='600 '+Math.min(15,Math.max(11,rh*1.1))+'px Figtree,sans-serif';x.textBaseline='middle';
+ for(const e of cur.ev){const a=line+(e.t-pos)*b,l=e.d*b-3;if(a>w)break;if(a+l<0)continue;const y=h-(e.m-cur.lo+2)*rh,on=pos>=e.t&&pos<e.t+e.d;x.globalAlpha=a+l<line?.4:1;x.fillStyle=on?'#ffd3da':e.h=='r'?'#fff':'#8fd3c8';x.beginPath();x.roundRect(a,y,Math.max(4,l),Math.max(4,rh-1),4);x.fill();if(rh>9&&l>20){x.fillStyle='#4d0716';x.fillText(e.n.replace(/-?\d$/,'').replace('b','♭').replace('#','♯'),a+5,y+rh/2)}}x.globalAlpha=1}
+async function pick(id,name,go=true){const s=songs.find(s=>s.id==id),v=s.v.find(v=>v[0]==name);$('now').lastChild.textContent='Loading';try{files[s.f]??=get('notes-'+s.f);const n=(await files[s.f]).find(x=>x.id==id).versions.find(x=>x.name==name);load(s.t,`${name}, level ${v[1]}, ${v[2]==1?'right hand':'both hands'}, ${n.bpm} beats a minute${v[4]?'':', goes past 61 keys'}`,n);mark(id+'/'+name);if(go)start()}catch{delete files[s.f];$('now').lastChild.textContent="Couldn't load the notes. Try again."}}
+let on='';const mark=k=>{on=k;document.querySelectorAll('[data-v]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v==on))};
+const btn=(s,v,t)=>`<button data-v="${esc(s+'/'+v)}" aria-pressed="${on==s+'/'+v}">${esc(t)}</button>`;
+function list(){const q=$('q').value.toLowerCase(),u=$('subject').value,l=+$('level').value,h=+$('hands').value,k=$('keys').value,o=+$('reached').value;let nv=0;
+ const r=songs.map(s=>({s,v:s.v.filter(v=>(!l||v[1]==l)&&(!h||v[2]==h)&&(!k||v[4])&&(!o||v[6]<=o))})).filter(({s,v})=>v.length&&(!u||s.s.includes(u))&&(!q||(s.t+s.c+s.h.join()).toLowerCase().includes(q)));r.forEach(x=>nv+=x.v.length);
+ $('count').textContent=`${r.length} songs, ${nv} versions. Press a version to hear it, and again to stop. The number is its level, from 1 to 10.`;
+ $('list').innerHTML=r.slice(0,shown).map(({s,v})=>`<div class="row"><div><h3>${esc(s.t)}</h3><small class="soft">${esc([s.c,s.y>1500?s.y:'',s.s.join(', ')].filter(Boolean).join(' · '))}${s.h.length?'<br>Heard in '+esc(s.h.join(', ')):''}${s.cr?'<br>'+esc(s.cr+', '+s.v.at(-1)[5]):''}</small></div><div class="vs">${v.map(v=>btn(s.id,v[0],v[0]+' '+v[1])).join('')}</div></div>`).join('')||'<p>No songs match. Clear a filter to see more.</p>';$('more').hidden=r.length<=shown}
+function lessons(){$('lessons').innerHTML=units.map(u=>`<h2>${u.number}. ${esc(u.title)}</h2><p class="soft">${esc(u.about)}</p>`+u.lessons.map(l=>`<div class="row"><div><h3>${esc(l.title)}</h3><small>${esc(l.goal)}</small>${l.newNotes.length?`<br><small class="soft">New notes: ${esc(['right','left'].map(h=>{const a=l.newNotes.filter(n=>n.hand==h).map(n=>n.note);return a.length?h+' hand '+a.join(' '):''}).filter(Boolean).join(', '))}</small>`:''}</div><div class="vs">${l.drills.map((d,i)=>`<button data-v="${l.id}/${i}" data-d="1">${esc(d.title)}</button>`).join('')}${l.songs.map(s=>btn(s.song,s.version,s.title+' '+s.level)).join('')}</div></div>`).join('')).join('')}
+function want(){const st=['Disney','Movies','Modern','Jazz'];$('wf').innerHTML=st.map(s=>`<button data-w="${s}" aria-pressed="${s==wantStyle}">${s}</button>`).join('');$('wl').innerHTML=wanted.filter(w=>w.subjects.includes(wantStyle)&&(wantStyle!='Movies'||!w.subjects.includes('Disney'))).map(w=>`<div class="row"><div><h3>${esc(w.title)}</h3><small class="soft">${esc(w.from)}, ${w.year}${w.note?'<br>'+esc(w.note):''}</small></div>${w.midiSoldAt?`<a href="${esc(w.midiSoldAt)}">MIDI sold by Synthesia</a>`:''}</div>`).join('')}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.v&&b.dataset.v==on&&playing)stop();else if(b.dataset.d){const [id,i]=b.dataset.v.split('/');for(const u of units)for(const l of u.lessons)if(l.id==id){load(l.title,l.drills[i].title+', '+l.drills[i].bpm+' beats a minute',l.drills[i]);mark(b.dataset.v);start()}}else if(b.dataset.v){const i=b.dataset.v.lastIndexOf('/');pick(b.dataset.v.slice(0,i),b.dataset.v.slice(i+1))}else if(b.dataset.w){wantStyle=b.dataset.w;want()}else if(b.dataset.tab)tab(b.dataset.tab)});
+const tab=t=>{for(const i of ['songs','lessons','wanted'])$(i).hidden=i!=t;document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.tab==t))};
+$('play').onclick=()=>playing?stop():start();$('speed').oninput=()=>{$('pc').textContent=$('speed').value+'%';if(playing)t0=ac.currentTime-pos/rate()};
+for(const i of ['q','subject','level','hands','keys','reached'])$(i).oninput=()=>{shown=40;list()};$('more').onclick=()=>{shown+=60;list()};
+new ResizeObserver(draw).observe($('roll'));
+Promise.all(['songs','units','wanted'].map(get)).then(([a,b,c])=>{songs=a;units=b;wanted=c;const n={};a.forEach(s=>s.s.forEach(x=>n[x]=(n[x]||0)+1));const names={Jazz:'Jazz and ragtime',Hymns:'Hymns and gospel',Opera:'Opera and dance'};
+ $('subject').innerHTML='<option value="">All styles</option>'+Object.keys(n).sort((x,y)=>n[y]-n[x]).map(x=>`<option value="${esc(x)}">${esc(names[x]||x)} (${n[x]})</option>`).join('');$('level').innerHTML='<option value="">All levels</option>'+[...Array(10)].map((_,i)=>`<option value="${i+1}">Level ${i+1}</option>`).join('');$('reached').innerHTML='<option value="">Any lesson reached</option>'+b.flatMap(u=>u.lessons).map(l=>`<option value="${l.number}">At lesson ${l.number}: ${esc(l.title)}</option>`).join('');list();lessons();want();pick('ode-to-joy','Easy',false)}).catch(()=>{$('now').firstChild.textContent="Couldn't load the songs. Reload the page."});
+}</script></body></html>
