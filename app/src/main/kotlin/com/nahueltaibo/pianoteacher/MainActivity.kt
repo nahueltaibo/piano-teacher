@@ -22,10 +22,9 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalDensity
-import androidx.compose.ui.unit.Density
 import androidx.core.view.WindowCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.core.view.WindowInsetsControllerCompat
@@ -36,12 +35,15 @@ import com.nahueltaibo.pianoteacher.content.Library
 import com.nahueltaibo.pianoteacher.data.Store
 import com.nahueltaibo.pianoteacher.listen.Piano
 import com.nahueltaibo.pianoteacher.ui.*
+import com.nahueltaibo.pianoteacher.update.Updater
+import com.nahueltaibo.pianoteacher.update.androidUpdater
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
 class MainModel(application: Application) : AndroidViewModel(application) {
     val piano = Piano(application)
+    val updater = androidUpdater(application, viewModelScope) { stop -> addCloseable { stop() } }
     var app by mutableStateOf<AppState?>(null)
         private set
 
@@ -61,10 +63,17 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
-        setContent { model.app?.let { Root(it, model.piano, ::askForMic, ::finish) } ?: Box(Modifier.fillMaxSize().background(Felt)) }
+        setContent { model.app?.let { Root(it, model.piano, model.updater, ::askForMic, ::finish) } ?: Box(Modifier.fillMaxSize().background(Felt)) }
     }
 
-    override fun onStart() { super.onStart(); model.piano.start() }
+    override fun onStart() {
+        super.onStart()
+        model.piano.start()
+        model.updater.cameBack()
+        // Builds made while working on the app only look for updates when asked.
+        if (!BuildConfig.DEBUG) model.updater.checkIfDue()
+    }
+
     override fun onStop() { model.piano.stop(); super.onStop() }
 
     override fun onWindowFocusChanged(hasFocus: Boolean) {
@@ -90,11 +99,11 @@ class MainActivity : ComponentActivity() {
 }
 
 @Composable
-fun Root(app: AppState, piano: Piano, askForMic: (Boolean) -> Unit, close: () -> Unit) {
+fun Root(app: AppState, piano: Piano, updater: Updater, askForMic: (Boolean) -> Unit, close: () -> Unit) {
     // The screens fill the display exactly, so very large text settings would push things off it.
     FitScreen(LocalDensity.current.fontScale.coerceIn(1f, 1.1f)) {
         Box(Modifier.fillMaxSize().background(Felt).imePadding()) {
-            Box(Modifier.fillMaxSize()) {
+            CompositionLocalProvider(LocalUpdater provides updater) {
                 BackHandler { if (!app.back()) close() }
                 val screen = app.screen
                 key(screen) {
@@ -112,6 +121,8 @@ fun Root(app: AppState, piano: Piano, askForMic: (Boolean) -> Unit, close: () ->
                         is Screen.LessonDone -> LessonDoneScreen(app, screen)
                     }
                 }
+                // Never over a song being played.
+                if (screen == Screen.Who || screen == Screen.Lessons || screen == Screen.Songs || screen == Screen.Progress) UpdateOffer(updater, Modifier.align(Alignment.BottomCenter))
             }
         }
     }
