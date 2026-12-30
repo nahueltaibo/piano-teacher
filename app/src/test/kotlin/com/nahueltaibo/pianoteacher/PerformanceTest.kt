@@ -118,6 +118,53 @@ class PerformanceTest {
         p.heard(intArrayOf(60)); p.run(2.0); assertEquals(100, p.percent)
     }
 
+    @Test fun `going back plays the notes again, and the new try counts`() {
+        val p = learn("C4 D4 E4"); p.run(3.0)
+        p.heard(intArrayOf(60)); p.run(2.0); p.heard(intArrayOf(65)); p.heard(intArrayOf(62)); p.run(2.0)
+        assertEquals(listOf(GOOD, FIXED, AHEAD), p.marks.toList())
+        p.move(-0.9)
+        assertEquals("nothing is lost while looking", listOf(GOOD, FIXED, AHEAD), p.marks.toList())
+        p.resume()
+        assertEquals(listOf(GOOD, AHEAD, AHEAD), p.marks.toList()); assertEquals(1.0, p.pos, 1e-9)
+        p.run(0.5); assertTrue(p.waiting); assertEquals(setOf(62), p.wanted)
+        p.heard(intArrayOf(62)); p.run(2.0); p.heard(intArrayOf(64)); p.run(2.0)
+        assertTrue(p.done); assertEquals(100, p.percent)
+    }
+
+    @Test fun `looking back and returning keeps what was played`() {
+        val p = learn("C4 D4 E4"); p.run(3.0); p.heard(intArrayOf(60)); p.run(2.0); p.heard(intArrayOf(62)); p.run(2.0)
+        p.move(-2.0); p.move(2.0); p.resume()
+        assertEquals(listOf(GOOD, GOOD, AHEAD), p.marks.toList())
+    }
+
+    @Test fun `it cannot be moved past the first or the last note`() {
+        val p = learn("C4 D4 E4"); p.run(3.0)
+        assertEquals(2.0, p.move(50.0), 1e-9); assertEquals(-2.0, p.move(-50.0), 1e-9); assertEquals(0.0, p.pos, 1e-9)
+        assertFalse(p.done)
+    }
+
+    @Test fun `notes jumped over are not waited for and score nothing`() {
+        val p = learn("C4 D4 E4 F4"); p.run(3.0); p.move(2.0); p.resume(); p.run(0.1)
+        assertEquals(setOf(64), p.wanted); assertEquals(2.0, p.next!!, 1e-9)
+        p.heard(intArrayOf(64)); p.run(2.0); p.heard(intArrayOf(65)); p.run(2.0)
+        assertTrue(p.done); assertEquals(50, p.percent)
+    }
+
+    @Test fun `perform mode gives four beats to get ready, and does not judge the notes that go by`() {
+        val p = Performance(piece(line("C4 D4 E4 F4 G4 A4")), Mode.PERFORM, 100); p.run(9.5)
+        p.move(5.0 - p.pos); p.resume()
+        assertEquals(1.0, p.pos, 1e-9)
+        val before = p.marks.take(5)
+        p.run(4.0); assertEquals(before, p.marks.take(5)); assertEquals(AHEAD, p.marks[5])
+        p.heard(intArrayOf(69)); assertEquals(GOOD, p.marks[5])
+    }
+
+    @Test fun `pausing perform mode twice does not go back twice`() {
+        val p = Performance(piece(line("C4 D4")), Mode.PERFORM, 100); p.run(4.0); p.heard(intArrayOf(60)); p.run(0.5)
+        p.resume(); assertEquals(-3.0, p.pos, 1e-9); p.run(1.0); p.resume(); assertEquals(-3.0, p.pos, 1e-9)
+        assertEquals(listOf(GOOD, AHEAD), p.marks.toList())
+    }
+
     @Test fun `counts right notes so far`() {
         val p = learn("C4 D4 E4"); assertEquals(0 to 0, p.tally)
         p.run(3.0); p.heard(intArrayOf(60)); p.run(1.0); p.heard(intArrayOf(60)); p.heard(intArrayOf(62))

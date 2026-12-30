@@ -9,6 +9,7 @@ https://github.com/user-attachments/assets/42264edc-b2f5-4dff-b768-04bf602a40cd
 - **Lessons:** 38 of them, from middle C to real piano pieces.
 - **Learn mode:** the music waits until you play the right note.
 - **Perform mode:** it keeps going, and scores your notes and timing.
+- **Practice a part:** pause, drag the notes back or ahead, and play from there. Or start again.
 - **Songs:** 517, filtered by type, level and hands. 96 of them come in more than one version, from just the tune to the full piece.
 - **Your own songs:** put MusicXML files in a folder on the device and they join the list.
 - **Players:** everyone keeps their own lessons, scores and streak.

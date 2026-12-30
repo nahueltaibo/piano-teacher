@@ -51,6 +51,9 @@ fun staffSizes(phone: Boolean, two: Boolean) = when {
     else -> StaffSizes(248, 196, 12f, listOf(72f, 166f), 285f, 18f, 88f, 84f, 16f, 58f, 26, 19)
 }
 
+/** How wide a beat is drawn, in dp. */
+fun beatWidth(e: Engraving, sizes: StaffSizes) = spacing(e.piece, sizes.beat, sizes.space * 1.9f)
+
 private val Fixed = Color(0xFF8A5A00)
 private val Missed = Color(0xFF667C74)
 
@@ -70,7 +73,7 @@ fun StaffView(e: Engraving, performance: Performance, frame: LongState, letters:
 /** Draws in dp: the canvas is already scaled. */
 private class StaffPainter(private val e: Engraving, private val z: StaffSizes, private val measurer: TextMeasurer) {
     private val s = z.space
-    private val ppb = spacing(e.piece, z.beat, s * 1.9f)
+    private val ppb = beatWidth(e, z)
     private val texts = HashMap<Triple<String, Float, Boolean>, TextLayoutResult>()
     private val stem = max(2f, s * 0.13f)
     private val keySteps = fifths(e.piece.key).coerceIn(-7, 7)
@@ -112,8 +115,7 @@ private class StaffPainter(private val e: Engraving, private val z: StaffSizes, 
             val at = x(b) - s * 1.5f - if (accidentalAt(b)) s * 0.75f else 0f
             drawRect(Ink, Offset(at, top), Size(1.5f, bottom - top))
         }
-        val now = p.wanted
-        val target = if (now.isEmpty()) -1.0 else e.piece.notes.indices.first { p.marks[it] == Mark.AHEAD }.let { e.piece.notes[it].start }
+        val target = p.next ?: -1.0
         for (c in visible(e.chords, from, to) { it.beat }) chord(c, x(c.beat), p, c.beat == target, px)
         for (t in visible(e.tiles, from - e.longest, to) { it.beat }) tile(t, x(t.beat), p, abs(t.beat - target) < 0.001, letters, px)
 

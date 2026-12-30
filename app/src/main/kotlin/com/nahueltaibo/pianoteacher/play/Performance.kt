@@ -3,6 +3,7 @@ package com.nahueltaibo.pianoteacher.play
 import com.nahueltaibo.pianoteacher.music.Piece
 import kotlin.math.abs
 import kotlin.math.max
+import kotlin.math.min
 import kotlin.math.roundToInt
 
 enum class Mode { LEARN, PERFORM }
@@ -21,11 +22,12 @@ class Performance(val piece: Piece, val mode: Mode, var speed: Int) {
         private const val ON_TIME = 0.15
         private const val ECHO = 0.15
         private const val LATE_CREDIT = 0.6
+        private const val GET_READY = 4.0 // beats before the next note when Perform mode starts or goes on
     }
 
     val marks = Array(piece.notes.size) { if (piece.notes[it].pitch.midi in KEYS) Mark.AHEAD else Mark.SKIPPED }
     /** Beats. Starts below zero so there's time to get ready. */
-    var pos = if (mode == Mode.LEARN) -2.0 else -4.0
+    var pos = if (mode == Mode.LEARN) -2.0 else -GET_READY
         private set
     var waiting = false
         private set
@@ -36,6 +38,9 @@ class Performance(val piece: Piece, val mode: Mode, var speed: Int) {
     private val slipped = BooleanArray(piece.steps.size)
     private val credit = DoubleArray(piece.notes.size)
     private var target = 0
+    /** The line was moved, and playing hasn't gone on yet. */
+    var moved = false
+        private set
     private var clock = 0.0
     private var waitingSince = 0.0
     private var lastKeys = emptySet<Int>()
@@ -54,12 +59,45 @@ class Performance(val piece: Piece, val mode: Mode, var speed: Int) {
     /** Keys still to be played in the next step. */
     val wanted: Set<Int> get() = if (target < piece.steps.size) open(target).map(::midi).toSet() else emptySet()
 
+    /** The beat of the next step to play, or null after the last one. */
+    val next: Double? get() = piece.steps.getOrNull(target)?.beat
+
     /** Right notes, and notes judged so far. */
     val tally get() = marks.count { it == Mark.GOOD } to marks.count { it == Mark.GOOD || it == Mark.FIXED || it == Mark.MISSED }
 
     val percent: Int get() {
         val judged = marks.count { it != Mark.SKIPPED }
         return if (judged == 0) 0 else (100 * credit.sum() / judged).roundToInt()
+    }
+
+    /** The step closest to the line, where playing goes on after a [move]. */
+    val nearest: Double get() = piece.steps.minByOrNull { abs(it.beat - pos) }?.beat ?: pos
+
+    /** Moves the line, without judging or forgetting anything yet. Call [resume] before going on. @return how far it could go. */
+    fun move(beats: Double): Double {
+        val from = pos
+        pos = (pos + beats).coerceIn(min(pos, 0.0), max(pos, piece.steps.lastOrNull()?.beat ?: 0.0))
+        moved = true
+        waiting = false
+        return pos - from
+    }
+
+    /** Goes on after a pause. If the line was moved, what comes after it is played afresh, and only the new try counts. */
+    fun resume() {
+        if (moved) {
+            pos = nearest
+            target = piece.steps.indexOfFirst { it.beat >= pos }.coerceAtLeast(0)
+            for (step in target until piece.steps.size) {
+                slipped[step] = false
+                for (note in piece.steps[step].notes) if (marks[note] != Mark.SKIPPED) { marks[note] = Mark.AHEAD; credit[note] = 0.0 }
+            }
+            lastKeys = emptySet()
+            wrong = false
+            moved = false
+            settle()
+        }
+        // Learn mode waits at the note anyway.
+        if (mode == Mode.PERFORM) next?.let { pos = min(pos, it - GET_READY) }
     }
 
     fun advance(seconds: Double) {

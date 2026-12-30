@@ -130,6 +130,7 @@ const val STAR = "M12 2.2l3 6.3 6.9.9-5 4.8 1.2 6.9L12 17.8l-6.1 3.3 1.2-6.9-5-4
 const val PLUG = "M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0zM12 17v4"
 const val MIC = "M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0v-5a3 3 0 0 1 3-3zM5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3"
 const val BACK = "M15 5l-7 7 7 7"
+const val TO_START = "M5 5h3v14H5zM19 5v14L9 12z"
 const val PLUS = "M12 5v14M5 12h14"
 const val FOLDER = "M3 6h6l2 2.5h10V19H3z"
 const val CLOSE = "M6 6l12 12M18 6L6 18"
