@@ -41,6 +41,18 @@ class Store(context: Context) : SQLiteOpenHelper(context, "piano.db", null, 1) {
 
     override fun onUpgrade(db: SQLiteDatabase, old: Int, new: Int) = Unit
 
+    /** Copies whole tables in, or nothing if any row fails. */
+    fun fill(tables: Map<String, List<ContentValues>>) {
+        val db = writableDatabase
+        db.beginTransaction()
+        try {
+            for ((table, rows) in tables) for (row in rows) db.insertOrThrow(table, null, row)
+            db.setTransactionSuccessful()
+        } finally {
+            db.endTransaction()
+        }
+    }
+
     fun profiles() = query("SELECT id, name, animal FROM profile ORDER BY id") { Profile(getLong(0), getString(1), getString(2)) }
 
     fun addProfile(name: String, animal: String) =

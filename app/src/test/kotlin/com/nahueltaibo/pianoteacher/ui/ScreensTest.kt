@@ -36,7 +36,6 @@ import com.nahueltaibo.pianoteacher.listen.Piano
 import com.nahueltaibo.pianoteacher.music.Engraving
 import com.nahueltaibo.pianoteacher.play.Mark
 import com.nahueltaibo.pianoteacher.play.Mode
-import com.nahueltaibo.pianoteacher.update.NewApp
 import com.nahueltaibo.pianoteacher.update.ReleaseHttp
 import com.nahueltaibo.pianoteacher.update.Updater
 import kotlinx.coroutines.CoroutineScope
@@ -90,19 +89,10 @@ abstract class ScreensTest(private val phone: Boolean, private val size: String 
     @Test fun who() { family(); app.who(); shoot("Main") { WhoScreen(app) }; rule.onNodeWithText("Leo").performClick(); assertEquals("Leo", app.profile?.name) }
     @Test fun nobodyYet() { shoot("MainEmpty") { WhoScreen(app) } }
     /** An updater that found a newer version. */
-    private fun updater(problem: String? = null, newApp: NewApp? = null) = Updater(1, "1.0.1", "", object : ReleaseHttp {
+    private fun updater(problem: String? = null) = Updater(1, "1.0.1", "", object : ReleaseHttp {
         override suspend fun text(url: String) = """{"tag_name":"v1.1.7","assets":[{"name":"a.apk","browser_download_url":"https://example.com/a.apk"}]}"""
         override suspend fun download(url: String, file: File, progress: (Float) -> Unit) {}
-    }, { problem }, File(""), CoroutineScope(Dispatchers.Unconfined), newApp)
-
-    @Test fun movedToTheNewApp() {
-        family(); app.who()
-        var opened = false
-        val updates = updater(newApp = object : NewApp { override fun installed() = true; override fun open() { opened = true } }).apply { check() }
-        shoot("Moved") { Box { WhoScreen(app); UpdateOffer(updates, Modifier.align(Alignment.BottomCenter)) } }
-        rule.onNodeWithText("Open it").performClick()
-        assertTrue(opened)
-    }
+    }, { problem }, File(""), CoroutineScope(Dispatchers.Unconfined))
 
     @Test fun updateOffer() {
         family(); app.who()
