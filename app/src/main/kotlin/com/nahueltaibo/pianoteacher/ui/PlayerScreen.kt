@@ -1,6 +1,12 @@
 package com.nahueltaibo.pianoteacher.ui
 
+import androidx.compose.animation.core.animate
 import androidx.compose.foundation.background
+import androidx.compose.foundation.gestures.Orientation
+import androidx.compose.foundation.gestures.rememberScrollableState
+import androidx.compose.foundation.gestures.scrollable
+import androidx.compose.foundation.interaction.DragInteraction
+import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -25,6 +31,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.runtime.withFrameNanos
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.selected
@@ -51,6 +58,7 @@ private const val SAVE_EVERY = 15.0
 class Session(val engraving: Engraving, mode: Mode, speed: Int) {
     var performance by mutableStateOf(Performance(engraving.piece, mode, speed))
     var running by mutableStateOf(true)
+        private set
     var result by mutableStateOf<Screen?>(null)
     var tally by mutableStateOf(0 to 0)
     /** Keys on the screen's keyboard: the ones to find, and the ones just played right. */
@@ -68,6 +76,23 @@ class Session(val engraving: Engraving, mode: Mode, speed: Int) {
         result = null
         tally = 0 to 0
         running = true
+    }
+
+    fun pause() { running = false }
+
+    fun resume() {
+        performance.resume()
+        running = true
+        show()
+    }
+
+    /** Moves the music under the line, only while paused. @return how far it could go, in beats. */
+    fun move(beats: Double): Double {
+        if (running || performance.done) return 0.0
+        val by = performance.move(beats)
+        show()
+        frame.longValue++
+        return by
     }
 
     fun heard(keys: IntArray, ago: Double) {
@@ -130,7 +155,7 @@ private fun LiveSession(app: AppState, piano: Piano, session: Session) {
             if (wanted != expected) { piano.expect(wanted); expected = wanted }
         }
     }
-    LifecycleEventEffect(Lifecycle.Event.ON_PAUSE) { session.running = false; session.save(app::played) }
+    LifecycleEventEffect(Lifecycle.Event.ON_PAUSE) { session.pause(); session.save(app::played) }
     val view = LocalView.current
     DisposableEffect(view) { view.keepScreenOn = true; onDispose { view.keepScreenOn = false } }
 }
@@ -151,7 +176,7 @@ fun PlayerContent(app: AppState, at: Screen.Player, session: Session, canTap: Bo
         Row(Modifier.weight(1f), verticalAlignment = Alignment.CenterVertically) {
             Box(Modifier.offset(x = (-8).dp).press(label = "Back") { app.back() }.size(44.dp), contentAlignment = Alignment.CenterStart) { Icon(BACK, 20.dp, Ink, stroke = 2.4f) }
             Txt(app.title(at.piece), pick(20, 17), Modifier.offset(x = (-8).dp), weight = 600, lines = 1)
-            Txt(about(app, at, e), 14, Modifier.weight(1f).padding(start = 6.dp), color = Soft, lines = 1)
+            Txt(if (session.running || done) about(app, at, e) else "Drag to go back", 14, Modifier.weight(1f).padding(start = 6.dp), color = Soft, lines = 1)
         }
         Row(horizontalArrangement = Arrangement.spacedBy(pick(20, 12).dp), verticalAlignment = Alignment.CenterVertically) {
             val (good, seen) = session.tally
@@ -170,13 +195,16 @@ fun PlayerContent(app: AppState, at: Screen.Player, session: Session, canTap: Bo
                 Box(Modifier.widthIn(min = 44.dp), contentAlignment = Alignment.Center) { Txt("${app.speed}%", pick(16, 14), weight = 600, lines = 1) }
                 Box(Modifier.press(label = "Faster") { speed(10) }.size(44.dp), contentAlignment = Alignment.Center) { Txt("+", 22) }
             }
-            Box(Modifier.press(RoundedCornerShape(8.dp), if (session.running) "Pause" else "Play") { session.running = !session.running }.size(48.dp, 44.dp).background(Ink), contentAlignment = Alignment.Center) {
+            Box(Modifier.press(RoundedCornerShape(8.dp), "Start again") { session.restart(p.mode, app.speed) }.size(44.dp).background(White), contentAlignment = Alignment.Center) {
+                Icon(TO_START, 22.dp, Ink)
+            }
+            Box(Modifier.press(RoundedCornerShape(8.dp), if (session.running) "Pause" else "Play") { if (session.running) session.pause() else session.resume() }.size(48.dp, 44.dp).background(Ink), contentAlignment = Alignment.Center) {
                 Icon(if (session.running) "M7 5h4v14H7zM13 5h4v14h-4z" else "M8 5l11 7-11 7z", 22.dp, White)
             }
         }
     }
     Box(Modifier.fillMaxWidth().height(sizes.height.dp)) {
-        StaffView(e, p, session.frame, app.letters, Modifier.fillMaxSize().semantics { contentDescription = "Notes to play" })
+        StaffView(e, p, session.frame, app.letters, Modifier.fillMaxSize().dragNotes(session, beatWidth(e, sizes), !done).semantics { contentDescription = "Notes to play" })
         val result = session.result
         if (result != null) Row(Modifier.fillMaxSize().background(White), Arrangement.spacedBy(20.dp, Alignment.CenterHorizontally), Alignment.CenterVertically) {
             Txt(if (at.piece is PieceRef.Drill) "Drill finished" else "Song finished", 26, weight = 700)
@@ -185,6 +213,20 @@ fun PlayerContent(app: AppState, at: Screen.Player, session: Session, canTap: Bo
     }
     val range = remember(e) { keyRange(e) }
     Keyboard(range, session.wanted, session.right, app.letters, Modifier.weight(1f).fillMaxWidth(), if (canTap) { key -> session.heard(intArrayOf(key), 0.0) } else null)
+}
+
+/** Dragging the notes pauses, and moves them back or ahead. They come to rest with a note on the line. */
+@Composable
+private fun Modifier.dragNotes(session: Session, beat: Float, enabled: Boolean): Modifier {
+    val px = with(LocalDensity.current) { beat.dp.toPx() }
+    val state = rememberScrollableState { by -> (-session.move(-by / px.toDouble()) * px).toFloat() }
+    val touches = remember { MutableInteractionSource() }
+    LaunchedEffect(session) { touches.interactions.collect { if (it is DragInteraction.Start) session.pause() } }
+    LaunchedEffect(session, state.isScrollInProgress, session.running) {
+        val p = session.performance
+        if (!state.isScrollInProgress && p.moved) animate(p.pos.toFloat(), p.nearest.toFloat()) { to, _ -> session.move(to - p.pos) }
+    }
+    return scrollable(state, Orientation.Horizontal, enabled, interactionSource = touches)
 }
 
 private fun about(app: AppState, at: Screen.Player, e: Engraving): String {

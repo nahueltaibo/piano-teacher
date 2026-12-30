@@ -11,6 +11,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.hasText
@@ -20,6 +21,8 @@ import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
+import androidx.compose.ui.test.performTouchInput
+import androidx.compose.ui.test.swipe
 import androidx.compose.ui.test.performScrollToNode
 import androidx.test.core.app.ApplicationProvider
 import com.nahueltaibo.pianoteacher.AppState
@@ -218,6 +221,23 @@ abstract class ScreensTest(private val phone: Boolean, private val size: String 
     @Test fun playerTwoHands() { player("PlayerPerform", twoHands(1..5), 14, mode = Mode.PERFORM) }
     @Test fun playerHardest() { player("PlayerHard", twoHands(10..10), 12, mode = Mode.PERFORM) }
     @Test fun playerDrill() { player("PlayerDrill", PieceRef.Drill(12, 0), 3, lesson = 12) }
+    @Test fun playerDraggedBack() {
+        val s = player("PlayerRunning", ode, 5)
+        val at = s.performance.pos
+        rule.onNodeWithContentDescription("Pause").assertIsDisplayed()
+        rule.onNodeWithContentDescription("Notes to play").performTouchInput { swipe(center, center + Offset(width / 4f, 0f), 600) }
+        rule.waitForIdle()
+        save("PlayerPaused")
+        val back = s.performance.pos
+        assertFalse(s.running); assertTrue("$back is before $at", back < at)
+        assertTrue("rests on a note", s.engraving.piece.steps.any { kotlin.math.abs(it.beat - back) < 1e-4 })
+        assertEquals(5 to 5, s.tally)
+        rule.onNodeWithContentDescription("Play").performClick()
+        assertTrue(s.running); assertTrue(s.tally.second < 5)
+        s.tick(0.1) {}; assertTrue(s.performance.waiting); assertEquals(back, s.performance.pos, 1e-3)
+        rule.onNodeWithContentDescription("Start again").performClick()
+        assertTrue(s.running); assertEquals(0 to 0, s.tally); assertEquals(-2.0, s.performance.pos, 1e-9)
+    }
     @Test fun playerFinished() { val s = player("PlayerDone", PieceRef.Drill(1, 0), 500, lesson = 1); assertTrue(s.performance.done); rule.onNodeWithText("See your score").assertIsDisplayed().performClick() }
     @Test fun keysOnScreenPlay() {
         val s = player("PlayerStart", ode, 0)
