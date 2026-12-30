@@ -45,7 +45,8 @@ import kotlinx.coroutines.withContext
 
 class MainModel(application: Application) : AndroidViewModel(application) {
     val piano = Piano(application)
-    val updater = androidUpdater(application, viewModelScope) { stop -> addCloseable { stop() } }
+    /** Null in the Google Play build. */
+    val updater: Updater? = androidUpdater(application, viewModelScope) { stop -> addCloseable { stop() } }
     var app by mutableStateOf<AppState?>(null)
         private set
     val folder = SongFolder(AndroidFolders(application.contentResolver), application.getSharedPreferences("settings", 0), viewModelScope) { app?.useSongs(it) }
@@ -72,10 +73,10 @@ class MainActivity : ComponentActivity() {
     override fun onStart() {
         super.onStart()
         model.piano.start()
-        model.updater.cameBack()
+        model.updater?.cameBack()
         model.folder.refresh()
         // Builds made while working on the app only look for updates when asked.
-        if (!BuildConfig.DEBUG) model.updater.checkIfDue()
+        if (!BuildConfig.DEBUG) model.updater?.checkIfDue()
     }
 
     override fun onStop() { model.piano.stop(); super.onStop() }
@@ -103,7 +104,7 @@ class MainActivity : ComponentActivity() {
 }
 
 @Composable
-fun Root(app: AppState, piano: Piano, updater: Updater, folder: SongFolder, askForMic: (Boolean) -> Unit, close: () -> Unit) {
+fun Root(app: AppState, piano: Piano, updater: Updater?, folder: SongFolder, askForMic: (Boolean) -> Unit, close: () -> Unit) {
     // The screens fill the display exactly, so very large text settings would push things off it.
     FitScreen(LocalDensity.current.fontScale.coerceIn(1f, 1.1f)) {
         Box(Modifier.fillMaxSize().background(Felt).imePadding()) {
@@ -127,7 +128,7 @@ fun Root(app: AppState, piano: Piano, updater: Updater, folder: SongFolder, askF
                     }
                 }
                 // Never over a song being played.
-                if (screen == Screen.Who || screen == Screen.Lessons || screen == Screen.Songs || screen == Screen.Progress) UpdateOffer(updater, Modifier.align(Alignment.BottomCenter))
+                if (screen == Screen.Who || screen == Screen.Lessons || screen == Screen.Songs || screen == Screen.Progress) if (updater != null) UpdateOffer(updater, Modifier.align(Alignment.BottomCenter))
             }
         }
     }
