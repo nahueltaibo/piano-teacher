@@ -23,6 +23,7 @@ import java.io.IOException
 import java.net.HttpURLConnection
 import java.net.URL
 
+const val NEW_APP = "ca.taibo.pianoteacher"
 private const val STATUS = "com.nahueltaibo.pianoteacher.UPDATE_STATUS"
 
 /** The updater for this device. [onClear] gets what stops it listening to Android's installer. */
@@ -31,8 +32,14 @@ fun androidUpdater(context: Context, scope: CoroutineScope, onClear: (() -> Unit
     val folder = File(context.cacheDir, "updates").apply { deleteRecursively(); mkdirs() }
     val installer = AndroidInstaller(context)
     onClear(installer::stop)
-    return Updater(PackageInfoCompat.getLongVersionCode(info).toInt(), info.versionName.orEmpty(), BuildConfig.UPDATE_FEED, UrlHttp, installer, folder, scope)
-        .also { installer.onFailed = it::installFailed; installer.onAsked = it::installAsked }
+    return Updater(PackageInfoCompat.getLongVersionCode(info).toInt(), info.versionName.orEmpty(), BuildConfig.UPDATE_FEED, UrlHttp, installer, folder, scope, AndroidNewApp(context))
+        .also { installer.onFailed = it::installFailed; installer.onAsked = it::installAsked; installer.onInstalled = it::installed }
+}
+
+private class AndroidNewApp(private val context: Context) : NewApp {
+    private fun start() = context.packageManager.getLaunchIntentForPackage(NEW_APP)
+    override fun installed() = start() != null
+    override fun open() { start()?.let { context.startActivity(it.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)) } }
 }
 
 object UrlHttp : ReleaseHttp {
@@ -74,6 +81,7 @@ object UrlHttp : ReleaseHttp {
 private class AndroidInstaller(private val context: Context) : UpdateInstaller {
     var onFailed: (String) -> Unit = {}
     var onAsked: () -> Unit = {}
+    var onInstalled: () -> Unit = {}
     @Volatile private var session = -1
 
     private val receiver = object : BroadcastReceiver() {
@@ -89,8 +97,7 @@ private class AndroidInstaller(private val context: Context) : UpdateInstaller {
                     IntentCompat.getParcelableExtra(intent, Intent.EXTRA_INTENT, Intent::class.java)
                         ?.let { context.startActivity(it.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK)) }
                 }
-                // A finished install ends this process, so there is nothing left to say.
-                PackageInstaller.STATUS_SUCCESS -> {}
+                PackageInstaller.STATUS_SUCCESS -> onInstalled()
                 PackageInstaller.STATUS_FAILURE_ABORTED -> onFailed("The update wasn’t installed.")
                 PackageInstaller.STATUS_FAILURE_BLOCKED -> onFailed("This device doesn’t allow the update.")
                 PackageInstaller.STATUS_FAILURE_STORAGE -> onFailed("There isn’t enough space for the update.")
@@ -110,10 +117,12 @@ private class AndroidInstaller(private val context: Context) : UpdateInstaller {
             return "Allow Piano teacher to install apps, then try again."
         }
         withContext(Dispatchers.IO) {
+            val app = context.packageManager.getPackageArchiveInfo(file.path, 0)?.packageName
+            if (app != context.packageName && app != NEW_APP) throw IOException("The download is $app")
             val installer = context.packageManager.packageInstaller
             installer.mySessions.forEach { runCatching { installer.abandonSession(it.sessionId) } }
             val params = PackageInstaller.SessionParams(PackageInstaller.SessionParams.MODE_FULL_INSTALL).apply {
-                setAppPackageName(context.packageName)
+                setAppPackageName(app)
                 if (Build.VERSION.SDK_INT >= 31) setRequireUserAction(PackageInstaller.SessionParams.USER_ACTION_NOT_REQUIRED)
             }
             val id = installer.createSession(params)

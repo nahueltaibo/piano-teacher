@@ -36,6 +36,12 @@ interface ReleaseHttp {
     suspend fun download(url: String, file: File, progress: (Float) -> Unit)
 }
 
+/** The app under its new name, ca.taibo.pianoteacher. To Android that's another app, so it installs next to this one. */
+interface NewApp {
+    fun installed(): Boolean
+    fun open()
+}
+
 fun interface UpdateInstaller {
     /** @return what the player has to do first, or null once Android has the update. */
     suspend fun install(file: File): String?
@@ -46,6 +52,8 @@ sealed interface UpdateState {
     data object Checking : UpdateState
     data object UpToDate : UpdateState
     data object CheckFailed : UpdateState
+    /** The app with the new name is on the device. This one has nothing left to do. */
+    data object Moved : UpdateState
     data class Available(val release: Release) : UpdateState
     data class Downloading(val release: Release, val done: Float) : UpdateState
     data class Installing(val release: Release, val file: File) : UpdateState
@@ -62,6 +70,7 @@ class Updater(
     private val installer: UpdateInstaller,
     private val folder: File,
     private val scope: CoroutineScope,
+    private val newApp: NewApp? = null,
     private val now: () -> Long = System::currentTimeMillis,
 ) {
     var state by mutableStateOf<UpdateState>(UpdateState.Idle)
@@ -87,11 +96,12 @@ class Updater(
     /** Checks when the last check is hours old. Call it whenever the app comes to the front. */
     fun checkIfDue() {
         val last = checkedAt
-        if (last == null || now() - last >= CHECK_EVERY) check()
+        if (newApp?.installed() == true || last == null || now() - last >= CHECK_EVERY) check()
     }
 
     fun check() {
         if (busy) return
+        if (newApp?.installed() == true) { state = UpdateState.Moved; return }
         val before = state
         state = UpdateState.Checking
         job = scope.launch {
@@ -111,6 +121,7 @@ class Updater(
     /** Downloads and installs the update found, or carries on from where it failed. */
     fun update() {
         val s = state
+        if (s is UpdateState.Moved) { newApp?.open(); return }
         val release = (s as? UpdateState.Available)?.release ?: (s as? UpdateState.Failed)?.release ?: return
         val ready = (s as? UpdateState.Failed)?.file
         state = if (ready == null) UpdateState.Downloading(release, 0f) else UpdateState.Installing(release, ready)
@@ -141,6 +152,12 @@ class Updater(
     fun installFailed(message: String) {
         val s = state as? UpdateState.Installing ?: return
         state = UpdateState.Failed(s.release, message, s.file)
+    }
+
+    /** An update of this app ends it, so hearing about an install means the new app is there. */
+    fun installed() {
+        state = UpdateState.Moved
+        newApp?.open()
     }
 
     /** Android is asking the player to confirm the install. */
