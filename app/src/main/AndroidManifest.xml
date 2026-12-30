@@ -4,6 +4,8 @@
     <uses-feature android:name="android.hardware.microphone" android:required="false" />
     <uses-feature android:name="android.software.midi" android:required="false" />
     <uses-feature android:name="android.hardware.usb.host" android:required="false" />
+    <!-- The app's old name. Its players and progress are copied from it. -->
+    <queries><package android:name="com.nahueltaibo.pianoteacher" /></queries>
     <application
         android:allowBackup="true"
         android:icon="@mipmap/ic_launcher"

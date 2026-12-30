@@ -25,13 +25,7 @@ class UpdaterTest {
             progress(0.5f)
         }
     }
-    private var hasNewApp = false
-    private var opened = 0
-    private val newApp = object : NewApp {
-        override fun installed() = hasNewApp
-        override fun open() { opened++ }
-    }
-    private val updater = Updater(1_001_006, "1.1.6", "feed", http, { installed += it; problem }, File("updates"), CoroutineScope(Dispatchers.Unconfined), newApp) { time }
+    private val updater = Updater(1_001_006, "1.1.6", "feed", http, { installed += it; problem }, File("updates"), CoroutineScope(Dispatchers.Unconfined)) { time }
 
     private fun release(tag: String, asset: String = "piano-teacher.apk", more: String = "") =
         """{"tag_name":"$tag"$more,"assets":[{"name":"notes.txt","browser_download_url":"https://example.com/notes.txt"},{"name":"$asset","browser_download_url":"https://example.com/$asset"}]}"""
@@ -107,17 +101,6 @@ class UpdaterTest {
         assertTrue(updater.state is UpdateState.Failed)
         updater.update()
         assertEquals(1, downloads); assertEquals(2, installed.size)
-    }
-
-    @Test fun `once the new app is installed it opens that one and stops looking for updates`() {
-        updater.check(); updater.update()
-        updater.installAsked(); updater.cameBack()
-        hasNewApp = true; updater.installed()
-        assertEquals(UpdateState.Moved, updater.state); assertEquals(1, opened)
-        updater.update()
-        assertEquals(2, opened); assertEquals(1, installed.size)
-        updater.checkIfDue()
-        assertEquals(UpdateState.Moved, updater.state)
     }
 
     @Test fun `it checks again only after hours, or when the last check failed`() {

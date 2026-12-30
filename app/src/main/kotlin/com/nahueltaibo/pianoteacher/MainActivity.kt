@@ -35,6 +35,7 @@ import com.nahueltaibo.pianoteacher.content.AssetFiles
 import com.nahueltaibo.pianoteacher.content.Library
 import com.nahueltaibo.pianoteacher.content.SongFolder
 import com.nahueltaibo.pianoteacher.data.Store
+import com.nahueltaibo.pianoteacher.data.bringOldPlayers
 import com.nahueltaibo.pianoteacher.listen.Piano
 import com.nahueltaibo.pianoteacher.ui.*
 import com.nahueltaibo.pianoteacher.update.Updater
@@ -54,7 +55,9 @@ class MainModel(application: Application) : AndroidViewModel(application) {
     init {
         viewModelScope.launch {
             val library = withContext(Dispatchers.IO) { Library.load(AssetFiles(application.assets)) }
-            app = AppState(library, Store(application), application.getSharedPreferences("settings", 0)).apply { useSongs(folder.songs) }
+            val store = Store(application)
+            withContext(Dispatchers.IO) { bringOldPlayers(application, store) }
+            app = AppState(library, store, application.getSharedPreferences("settings", 0)).apply { useSongs(folder.songs) }
         }
     }
 }
