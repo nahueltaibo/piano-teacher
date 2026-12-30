@@ -30,12 +30,10 @@ android {
     defaultConfig {
         applicationId = "com.nahueltaibo.pianoteacher"
         minSdk = 26
-        targetSdk = 35
+        targetSdk = 36
         // The release workflow passes both.
         versionCode = providers.gradleProperty("versionCode").orNull?.toInt() ?: 2
         versionName = providers.gradleProperty("versionName").orNull ?: "1.0.1"
-        val feed = providers.gradleProperty("updateFeed").orNull ?: "https://api.github.com/repos/nahueltaibo/piano-teacher/releases/latest"
-        buildConfigField("String", "UPDATE_FEED", "\"$feed\"")
     }
     signingConfigs {
         // One key for every build, so a new version installs over the old one and keeps everyone's progress.
@@ -46,13 +44,32 @@ android {
             keyAlias = "androiddebugkey"
             keyPassword = "android"
         }
+        // Proves to Google Play who uploads. Play then signs with the key above.
+        System.getenv("UPLOAD_KEYSTORE")?.let {
+            create("upload") {
+                storeFile = file(it)
+                storePassword = System.getenv("UPLOAD_KEYSTORE_PASSWORD")
+                keyAlias = System.getenv("UPLOAD_KEY_ALIAS")
+                keyPassword = System.getenv("UPLOAD_KEY_PASSWORD")
+            }
+        }
+    }
+    // The same app from two places, so either can update the other. Only the GitHub one updates itself.
+    flavorDimensions += "store"
+    productFlavors {
+        create("github") {
+            isDefault = true
+            val feed = providers.gradleProperty("updateFeed").orNull ?: "https://api.github.com/repos/nahueltaibo/piano-teacher/releases/latest"
+            buildConfigField("String", "UPDATE_FEED", "\"$feed\"")
+            signingConfig = signingConfigs.getByName("debug")
+        }
+        create("play") { signingConfig = signingConfigs.findByName("upload") }
     }
     buildTypes {
         release {
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"))
-            signingConfig = signingConfigs.getByName("debug")
         }
     }
     buildFeatures { compose = true; buildConfig = true }

@@ -24,10 +24,11 @@ Install it from the [latest release](https://github.com/nahueltaibo/piano-teache
 
 ## Build
 
-Needs JDK 17 or newer and the Android SDK (platform 35). Put its path in `local.properties` as `sdk.dir=...`.
+Needs JDK 17 or newer and the Android SDK (platform 36). Put its path in `local.properties` as `sdk.dir=...`.
 
-    ./gradlew assembleRelease      # app/build/outputs/apk/release/app-release.apk
-    ./gradlew testDebugUnitTest    # add -Pshots=<folder> to save a picture of every screen
+    ./gradlew assembleGithubRelease      # app/build/outputs/apk/github/release/app-github-release.apk
+    ./gradlew bundlePlayRelease          # app/build/outputs/bundle/playRelease/app-play-release.aab
+    ./gradlew testGithubDebugUnitTest    # add -Pshots=<folder> to save a picture of every screen
 
 `debug.keystore` signs every build and stays out of git. Without the same file a new version can't install over the old one, and the players' progress would be lost.
 
@@ -38,3 +39,17 @@ Every push to `main` runs [release.yml](.github/workflows/release.yml), which te
 The app reads this repo's latest release when it opens, at most every 6 hours, and offers a newer version on the main screens. **Manage profiles** shows the installed version and checks on demand. Android asks once to let the app install apps. Debug builds only check on demand.
 
 The `SIGNING_KEYSTORE_BASE64` secret holds `debug.keystore`. The workflow stops if the APK isn't signed with that key.
+
+## Google Play
+
+The app isn't on Play yet. Every run also builds `piano-teacher-play.aab`, the same app without the updater, because [Play doesn't let apps update themselves](https://support.google.com/googleplay/android-developer/answer/16559646?hl=en). The package name and version code match the GitHub APK. With the same signing key too, Play can update a GitHub install and keep everyone's progress.
+
+To set it up:
+
+1. Create an upload key, which only proves who uploads: `keytool -genkeypair -v -keystore upload.jks -alias upload -keyalg RSA -keysize 4096 -validity 10000`. Keep it out of git.
+2. Set the secrets `UPLOAD_KEYSTORE_BASE64`, `UPLOAD_KEYSTORE_PASSWORD`, `UPLOAD_KEY_ALIAS` and `UPLOAD_KEY_PASSWORD`. The next push to `main` signs the bundle.
+3. Create the Play app and upload the bundle from that run to internal testing.
+4. On the Play app signing page, choose **Change key** and give Play a copy of `debug.keystore`. This only works [before the first open testing or production release](https://support.google.com/googleplay/android-developer/answer/9842756?hl=en).
+5. Check that Play shows the same SHA-256 as `SIGNER` in `release.yml`. If it doesn't, don't release: Play couldn't update any GitHub install.
+
+**Play may refuse `debug.keystore`.** Its certificate is named "Android Debug", and [Play doesn't accept apps signed with a debug certificate](https://developer.android.com/studio/publish/app-signing). Google doesn't say whether that covers the key in step 4. If it's refused, move the GitHub APK to a new key first with `apksigner rotate` and give Play the new one. Installed copies on Android 9 or newer accept that. Android 8 doesn't, and needs a reinstall.

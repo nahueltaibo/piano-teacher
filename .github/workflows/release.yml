@@ -1,6 +1,7 @@
 name: Release
 
 # Pull requests build and test. Every push to main also publishes a release, where the app looks for updates.
+# The bundle for Google Play is the same app without the updater. It's kept with the run, to upload by hand.
 on:
   pull_request:
   push:
@@ -40,6 +41,16 @@ jobs:
           [ -n "$KEYSTORE" ] || { echo "::error::The SIGNING_KEYSTORE_BASE64 secret is missing."; exit 1; }
           echo "$KEYSTORE" | base64 -d > debug.keystore
 
+      # Optional until the app is on Google Play. Without it the bundle isn't signed.
+      - name: Load the Play upload key
+        if: github.event_name == 'push'
+        env:
+          KEYSTORE: ${{ secrets.UPLOAD_KEYSTORE_BASE64 }}
+        run: |
+          [ -n "$KEYSTORE" ] || { echo "::notice::No UPLOAD_KEYSTORE_BASE64 secret, so the Play bundle isn't signed."; exit 0; }
+          echo "$KEYSTORE" | base64 -d > "$RUNNER_TEMP/upload.keystore"
+          echo "UPLOAD_KEYSTORE=$RUNNER_TEMP/upload.keystore" >> "$GITHUB_ENV"
+
       # Updater.versionCodeOf in the app does the same sum. Change MINOR or MAJOR here for a bigger step.
       - name: Version
         env:
@@ -52,9 +63,22 @@ jobs:
           echo "VERSION_CODE=$((MAJOR * 1000000 + MINOR * 1000 + n))" >> "$GITHUB_ENV"
 
       - name: Test and build
+        env:
+          UPLOAD_KEYSTORE_PASSWORD: ${{ secrets.UPLOAD_KEYSTORE_PASSWORD }}
+          UPLOAD_KEY_ALIAS: ${{ secrets.UPLOAD_KEY_ALIAS }}
+          UPLOAD_KEY_PASSWORD: ${{ secrets.UPLOAD_KEY_PASSWORD }}
         run: |
-          ./gradlew testDebugUnitTest assembleRelease -PversionName="$VERSION" -PversionCode="$VERSION_CODE"
-          cp app/build/outputs/apk/release/app-release.apk piano-teacher.apk
+          ./gradlew testGithubDebugUnitTest assembleGithubRelease bundlePlayRelease -PversionName="$VERSION" -PversionCode="$VERSION_CODE"
+          cp app/build/outputs/apk/github/release/app-github-release.apk piano-teacher.apk
+          cp app/build/outputs/bundle/playRelease/app-play-release.aab piano-teacher-play.aab
+
+      - name: Check the Play bundle can't update itself
+        run: |
+          unzip -p piano-teacher-play.aab base/manifest/AndroidManifest.xml > play-manifest
+          grep -aq com.nahueltaibo.pianoteacher play-manifest
+          if grep -aqE "REQUEST_INSTALL_PACKAGES|UPDATE_PACKAGES_WITHOUT_USER_ACTION" play-manifest; then
+            echo "::error::The Play bundle asks to install packages, which Google Play restricts."; exit 1
+          fi
 
       - name: Check who signed it
         if: github.event_name == 'push'
@@ -67,6 +91,11 @@ jobs:
         with:
           name: piano-teacher
           path: piano-teacher.apk
+
+      - uses: actions/upload-artifact@v5
+        with:
+          name: piano-teacher-play
+          path: piano-teacher-play.aab
 
       - name: Publish
         if: github.event_name == 'push'
