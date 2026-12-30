@@ -28,7 +28,7 @@ android {
     namespace = "com.nahueltaibo.pianoteacher"
     compileSdk = 36
     defaultConfig {
-        applicationId = "com.nahueltaibo.pianoteacher"
+        applicationId = "ca.taibo.pianoteacher"
         minSdk = 26
         targetSdk = 36
         // The release workflow passes both.
@@ -36,21 +36,14 @@ android {
         versionName = providers.gradleProperty("versionName").orNull ?: "1.0.1"
     }
     signingConfigs {
-        // One key for every build, so a new version installs over the old one and keeps everyone's progress.
-        val key = rootProject.file("debug.keystore")
-        if (key.exists()) getByName("debug") {
-            storeFile = key
-            storePassword = "android"
-            keyAlias = "androiddebugkey"
-            keyPassword = "android"
-        }
-        // Proves to Google Play who uploads. Play then signs with the key above.
-        System.getenv("UPLOAD_KEYSTORE")?.let {
-            create("upload") {
+        // APP_SIGNING is the app's key, which Google Play holds too, so either place can update the other.
+        // UPLOAD only proves to Play who uploads.
+        for (name in listOf("APP_SIGNING", "UPLOAD")) System.getenv("${name}_KEYSTORE")?.let {
+            create(name) {
                 storeFile = file(it)
-                storePassword = System.getenv("UPLOAD_KEYSTORE_PASSWORD")
-                keyAlias = System.getenv("UPLOAD_KEY_ALIAS")
-                keyPassword = System.getenv("UPLOAD_KEY_PASSWORD")
+                storePassword = System.getenv("${name}_KEYSTORE_PASSWORD")
+                keyAlias = System.getenv("${name}_KEY_ALIAS")
+                keyPassword = System.getenv("${name}_KEY_PASSWORD")
             }
         }
     }
@@ -61,9 +54,9 @@ android {
             isDefault = true
             val feed = providers.gradleProperty("updateFeed").orNull ?: "https://api.github.com/repos/nahueltaibo/piano-teacher/releases/latest"
             buildConfigField("String", "UPDATE_FEED", "\"$feed\"")
-            signingConfig = signingConfigs.getByName("debug")
+            signingConfig = signingConfigs.findByName("APP_SIGNING") ?: signingConfigs.getByName("debug")
         }
-        create("play") { signingConfig = signingConfigs.findByName("upload") }
+        create("play") { signingConfig = signingConfigs.findByName("UPLOAD") }
     }
     buildTypes {
         release {
