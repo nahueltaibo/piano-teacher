@@ -3,6 +3,7 @@ package com.nahueltaibo.pianoteacher
 import android.os.Looper
 import androidx.compose.ui.test.*
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
+import com.nahueltaibo.pianoteacher.content.PieceRef
 import org.junit.Assert.*
 import org.junit.Rule
 import org.junit.Test
@@ -38,9 +39,22 @@ class AppFlowTest {
             if (rule.onAllNodesWithContentDescription("C").fetchSemanticsNodes().isNotEmpty()) rule.onAllNodesWithContentDescription("C")[0].performClick()
             shows("See your score")
         }
-        play(); tap("See your score"); assertTrue(shows("100% right"))
+        // Perform doesn't wait, so each key is pressed when its note gets to the line.
+        fun perform(drill: Int) {
+            rule.onNodeWithText("Play it in Perform").performClick(); until("the music is ready") { shows("Learn") }
+            val piece = LibraryTest.library.piece(PieceRef.Drill(1, drill))
+            val times = piece.steps.map { (it.beat + 4) / (piece.bpm / 60 * 0.8) }.toMutableList()
+            val start = rule.mainClock.currentTime
+            until("the piece ends") {
+                if (times.isNotEmpty() && rule.mainClock.currentTime - start >= times[0] * 1000) { rule.onAllNodesWithContentDescription("C")[0].performClick(); times.removeAt(0) }
+                shows("See your score")
+            }
+        }
+        play(); tap("See your score"); assertTrue(shows("100% right")); assertFalse(shows("Next"))
+        perform(0); tap("See your score"); assertTrue(shows("100% right"))
         tap("Next"); until("the music is ready") { shows("Learn") }
-        play(); tap("See your score"); assertTrue(shows("Lesson 1 done"))
+        play(); tap("See your score"); assertFalse(shows("Lesson 1 done"))
+        perform(1); tap("See your score"); assertTrue(shows("Lesson 1 done"))
         tap("See the path"); assertTrue(shows("Start lesson 2"))
         tap("Progress"); assertTrue(shows("Beat your best"))
         rule.activity.onBackPressedDispatcher.onBackPressed(); settle()

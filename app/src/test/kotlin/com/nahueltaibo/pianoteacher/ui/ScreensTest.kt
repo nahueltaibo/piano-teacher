@@ -174,7 +174,7 @@ abstract class ScreensTest(private val phone: Boolean, private val size: String 
         }
         rule.onNodeWithText("Test Tune").performScrollTo().assertIsDisplayed()
         folder.stop(); rule.onNodeWithText("Test Tune").assertDoesNotExist()
-        app.open(Screen.Results(piece, "Test Tune", null, 70, 60, 20, null)); rule.onNodeWithText("Play it again").assertDoesNotExist()
+        app.open(Screen.Results(piece, "Test Tune", null, 70, 60, 20, null, Mode.LEARN)); rule.onNodeWithText("Play it again").assertDoesNotExist()
         app.open(Screen.SongPage(piece.song)); rule.onNodeWithText("This song isn’t in your folder any more.").assertIsDisplayed()
         folder.choose(scores); rule.onNodeWithText("Test Tune").assertIsDisplayed()
         app.tab(Screen.Songs); app.filter = app.filter.copy(query = "test tune", harder = true); rule.onNodeWithText("Test Tune").assertIsDisplayed()
@@ -194,9 +194,22 @@ abstract class ScreensTest(private val phone: Boolean, private val size: String 
     @Test fun connectNothing() = shoot("ConnectNothing") { ConnectContent(false, "", MicState.NOT_ALLOWED, emptySet(), {}, {}, {}) }
 
     private val ode = PieceRef.OfSong("ode-to-joy", "Melody")
-    @Test fun results() { family(); shoot("Results") { ResultsScreen(app, Screen.Results(ode, "Ode to Joy", null, 93, 87, 38, null)) } }
-    @Test fun resultsBelowTheMark() { family(); shoot("ResultsLow") { ResultsScreen(app, Screen.Results(ode, "Ode to Joy", 8, 63, 87, 29, null)) } }
-    @Test fun resultsWithMoreToCome() { family(); shoot("ResultsNext") { ResultsScreen(app, Screen.Results(ode, "Ode to Joy", 8, 83, null, 29, PieceRef.Drill(8, 1))) } }
+    @Test fun results() { family(); shoot("Results") { ResultsScreen(app, Screen.Results(ode, "Ode to Joy", null, 93, 87, 38, null, Mode.PERFORM)) } }
+    @Test fun resultsBelowTheMark() { family(); shoot("ResultsLow") { ResultsScreen(app, Screen.Results(ode, "Ode to Joy", 8, 63, 71, 29, null, Mode.PERFORM)) } }
+    @Test fun resultsWithMoreToCome() { family(); shoot("ResultsNext") { ResultsScreen(app, Screen.Results(ode, "Ode to Joy", 8, 83, null, 29, PieceRef.Drill(8, 1), Mode.PERFORM)) } }
+    @Test fun resultsAskForPerform() {
+        family()
+        shoot("ResultsPerform") { ResultsScreen(app, Screen.Results(ode, "Ode to Joy", 8, 92, null, 29, null, Mode.LEARN, nowPerform = true)) }
+        rule.onNodeWithText("Ode to Joy. Now get 80% in Perform to go on.").assertIsDisplayed()
+        rule.onNodeWithText("Next").assertDoesNotExist(); rule.onNodeWithText("Play it again").assertIsDisplayed(); rule.onNodeWithText("Back to lessons").assertIsDisplayed()
+        rule.onNodeWithText("Play it in Perform").assertIsDisplayed().performClick()
+        assertEquals(Screen.Player(ode, 8, Mode.PERFORM), app.screen)
+    }
+    @Test fun switchingModeInALessonKeepsTheSetting() {
+        val s = player("PlayerSwitch", PieceRef.Drill(1, 0), 0, lesson = 1)
+        rule.onNodeWithText("Perform").performClick()
+        assertEquals(Mode.PERFORM, s.performance.mode); assertEquals(Mode.LEARN, app.mode)
+    }
     @Test fun lessonDone() { family(); shoot("LessonDone") { LessonDoneScreen(app, Screen.LessonDone(9, 3, 70)) } }
     @Test fun lessonDoneWithVersions() { family(); shoot("LessonDoneVersions") { LessonDoneScreen(app, Screen.LessonDone(app.library.lessons.first { l -> app.library.lesson(l.number + 1)?.newSongs?.isEmpty() == true && app.library.songs.any { s -> s.versions.any { it.opensAt == l.number + 1 } } }.number, 2, 70)) } }
 
