@@ -21,9 +21,9 @@ class AppStateTest {
     private val app = AppState(LibraryTest.library, Store(context), context.getSharedPreferences("t", 0))
 
     private fun player(name: String) { app.addProfile(); app.edit(app.profiles.last().copy(name = name)); app.choose(app.profiles.last()) }
-    private fun play(percent: Int): Screen {
+    private fun play(percent: Int, mode: Mode = Mode.PERFORM): Screen {
         val at = app.screen as Screen.Player
-        return app.finish(at, Mode.LEARN, percent).also(app::replace)
+        return app.finish(at, mode, percent).also(app::replace)
     }
 
     @Test fun `a lesson goes through its pieces and opens the next one`() {
@@ -33,6 +33,48 @@ class AppStateTest {
         assertEquals(1, app.progress.lesson)
         assertTrue(play(100) is Screen.LessonDone)
         assertEquals(2, app.progress.lesson); assertEquals(mapOf(1 to 3), app.progress.lessonStars)
+    }
+
+    @Test fun `passing in learn asks for perform and does not move on`() {
+        player("Ana"); app.startLesson(1)
+        val r = play(100, Mode.LEARN) as Screen.Results
+        assertNull(r.next); assertTrue(r.nowPerform)
+        app.tab(Screen.Lessons); app.startLesson(1)
+        assertEquals(PieceRef.Drill(1, 0), (app.screen as Screen.Player).piece)
+    }
+
+    @Test fun `the last piece passed in learn does not finish the lesson`() {
+        player("Ana"); app.startLesson(1); play(90); app.replace(Screen.Player(PieceRef.Drill(1, 1), 1))
+        assertTrue((play(100, Mode.LEARN) as Screen.Results).nowPerform); assertEquals(1, app.progress.lesson)
+        app.replace(Screen.Player(PieceRef.Drill(1, 1), 1)); assertTrue(play(80) is Screen.LessonDone); assertEquals(2, app.progress.lesson)
+    }
+
+    @Test fun `perform is not asked for before learn is passed, after a perform try, or outside a lesson`() {
+        player("Ana"); app.startLesson(1)
+        assertFalse((play(79, Mode.LEARN) as Screen.Results).nowPerform)
+        app.replace(Screen.Player(PieceRef.Drill(1, 0), 1)); assertFalse((play(79) as Screen.Results).nowPerform)
+        app.tab(Screen.Songs); app.playSong("ode-to-joy", "Melody"); assertFalse((play(90, Mode.LEARN) as Screen.Results).nowPerform)
+    }
+
+    @Test fun `a piece in a lesson starts in learn, and in perform once learn is passed`() {
+        player("Ana"); app.changeMode(Mode.PERFORM); app.startLesson(1)
+        assertEquals(Mode.LEARN, app.modeFor(app.screen as Screen.Player))
+        play(90, Mode.LEARN); app.tab(Screen.Lessons); app.startLesson(1)
+        assertEquals(Mode.PERFORM, app.modeFor(app.screen as Screen.Player))
+        assertEquals(Mode.LEARN, app.modeFor(Screen.Player(PieceRef.Drill(1, 0), 1, Mode.LEARN)))
+        app.playSong("ode-to-joy", "Melody"); assertEquals(Mode.PERFORM, app.modeFor(app.screen as Screen.Player))
+    }
+
+    @Test fun `in a lesson a perform score is compared with perform scores`() {
+        player("Ana"); app.startLesson(1); play(100, Mode.LEARN)
+        app.replace(Screen.Player(PieceRef.Drill(1, 0), 1)); assertNull((play(60) as Screen.Results).before)
+        app.replace(Screen.Player(PieceRef.Drill(1, 0), 1)); assertEquals(60, (play(70) as Screen.Results).before)
+    }
+
+    @Test fun `stars of a lesson come from perform`() {
+        player("Ana"); app.startLesson(1); play(100, Mode.LEARN); app.replace(Screen.Player(PieceRef.Drill(1, 0), 1)); play(82)
+        for (mode in listOf(Mode.LEARN, Mode.PERFORM)) { app.replace(Screen.Player(PieceRef.Drill(1, 1), 1)); play(if (mode == Mode.LEARN) 100 else 84, mode) }
+        assertEquals(2, (app.screen as Screen.LessonDone).stars)
     }
 
     @Test fun `a score below the pass mark does not move on`() {

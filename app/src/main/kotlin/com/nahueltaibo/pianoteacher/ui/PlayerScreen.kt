@@ -132,7 +132,7 @@ fun PlayerScreen(app: AppState, piano: Piano, at: Screen.Player, askForMic: () -
     val engraving by produceState<Engraving?>(null, at.piece) { value = withContext(Dispatchers.Default) { Engraving(app.library.piece(at.piece)) } }
     val ready = engraving
     if (ready == null) { Box(Modifier.fillMaxSize()); return }
-    val session = remember(ready) { Session(ready, app.mode, app.speed) }
+    val session = remember(ready) { Session(ready, app.modeFor(at), app.speed) }
     LaunchedEffect(Unit) { askForMic() }
     LiveSession(app, piano, session)
     PlayerContent(app, at, session, canTap = !piano.hears)
@@ -169,7 +169,12 @@ fun PlayerContent(app: AppState, at: Screen.Player, session: Session, canTap: Bo
     val done = remember(p) { androidx.compose.runtime.derivedStateOf { session.frame.longValue; p.done } }.value
     LaunchedEffect(done) { if (done) { session.save(app::played); session.result = app.finish(at, p.mode, p.percent) } }
 
-    fun change(mode: Mode) { if (mode != app.mode || session.result != null) { app.changeMode(mode); session.restart(mode, app.speed) } }
+    fun change(mode: Mode) {
+        if (mode == p.mode && session.result == null) return
+        // A lesson decides how each piece starts, so a change there is only for this try.
+        if (at.lesson == null) app.changeMode(mode)
+        session.restart(mode, app.speed)
+    }
     fun speed(by: Int) { app.changeSpeed(app.speed + by); p.speed = app.speed }
 
     Row(Modifier.fillMaxWidth().height(pick(64, 48).dp).padding(horizontal = pick(28, 20).dp), Arrangement.spacedBy(16.dp), Alignment.CenterVertically) {

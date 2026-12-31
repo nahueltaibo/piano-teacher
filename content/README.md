@@ -2,7 +2,7 @@
 
 - `catalog.json`: every song with its subjects, films and versions (level 1-10, hands, tempo, length, `fits61Keys`, license). Enough for the song list and its filters.
 - `songs/<id>.json`: the notes. Each version has `rh` and `lh`, lists of `[start, length, "F#4"]` in quarter-note beats (`bpm` counts quarter notes too), plus `time`, `sigs` (time signature changes), `key`, `pickup` (beats before bar 1) and, for our own arrangements, `chords`.
-- `lessons.json`: 9 units, 38 lessons, with new notes, drills (same note format) and the songs to play. Pass mark 80%. Each lesson has `newSongs`: ids of the songs whose first version opens there, so its length is the count to show.
+- `lessons.json`: 9 units, 38 lessons, with new notes, drills (same note format) and the songs to play. Pass mark 80%, in Perform. Each lesson has `newSongs`: ids of the songs whose first version opens there, so its length is the count to show.
 - `opensAtLesson` in `catalog.json`: the lesson a player must have reached for that version to show as playable. `tools/lessons.py` sets it from the notes, rhythms and level of the version. Show the rest only when the player asks for songs beyond their level.
 - `CREDITS.md`: who typeset the Mutopia scores, with each license. Show it in the app's About screen.
 

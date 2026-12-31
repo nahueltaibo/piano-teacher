@@ -32,10 +32,17 @@ sealed interface Screen {
     data object Credits : Screen
     data object Folder : Screen
     data class SongPage(val song: String) : Screen
-    /** @param lesson the lesson this is part of, if any. */
-    data class Player(val piece: PieceRef, val lesson: Int?) : Screen
-    /** @param before the best score before this one. @param next what follows in the lesson, when this was good enough. */
-    data class Results(val piece: PieceRef, val title: String, val lesson: Int?, val percent: Int, val before: Int?, val xp: Int, val next: PieceRef?) : Screen
+    /** @param lesson the lesson this is part of, if any. @param mode how it starts, or null to leave it to [AppState.modeFor]. */
+    data class Player(val piece: PieceRef, val lesson: Int?, val mode: Mode? = null) : Screen
+    /**
+     * @param before the best score before this one; in a lesson, the best in the same [mode].
+     * @param next what follows in the lesson, once this piece is passed in Perform.
+     * @param nowPerform the piece is passed in Learn, and only Perform is left.
+     */
+    data class Results(
+        val piece: PieceRef, val title: String, val lesson: Int?, val percent: Int, val before: Int?, val xp: Int, val next: PieceRef?,
+        val mode: Mode, val nowPerform: Boolean = false,
+    ) : Screen
     data class LessonDone(val lesson: Int, val stars: Int, val xp: Int) : Screen
 }
 
@@ -147,9 +154,17 @@ class AppState(library: Library, private val store: Store, private val prefs: Sh
         open(Screen.Player(from ?: pieces.first(), number))
     }
 
+    /** How a piece starts. In a lesson that's Learn until it's passed there, whatever the player's setting is. */
+    fun modeFor(at: Screen.Player) = at.mode ?: when {
+        at.lesson == null -> mode
+        passed(at.piece, Mode.LEARN) || passed(at.piece) -> Mode.PERFORM
+        else -> Mode.LEARN
+    }
+
     fun playSong(song: String, version: String) = open(Screen.Player(PieceRef.OfSong(song, version), null))
 
-    private fun passed(p: PieceRef) = (progress.best(p) ?: 0) >= PASS_MARK
+    /** Only Perform passes a piece. Learn waits for every note, so it just gets the player ready. */
+    private fun passed(p: PieceRef, mode: Mode = Mode.PERFORM) = (progress.best(p, mode) ?: 0) >= PASS_MARK
 
     fun title(piece: PieceRef) = when (piece) {
         is PieceRef.Drill -> "Drill ${piece.index + 1}"
@@ -166,7 +181,7 @@ class AppState(library: Library, private val store: Store, private val prefs: Sh
     fun finish(player: Screen.Player, playedIn: Mode, percent: Int): Screen {
         val id = checkNotNull(profile).id
         val piece = player.piece
-        val before = progress.best(piece)
+        val before = if (player.lesson == null) progress.best(piece) else progress.best(piece, playedIn)
         val earned = xp(percent, library.version(piece)?.level ?: 1)
         store.savePlay(id, piece, playedIn, percent, earned)
         progress = store.progress(id)
@@ -175,14 +190,15 @@ class AppState(library: Library, private val store: Store, private val prefs: Sh
         if (lesson != null && passed(piece)) {
             val pieces = checkNotNull(library.lesson(lesson)).pieces
             next = if (lesson < progress.lesson) pieces.getOrNull(pieces.indexOf(piece) + 1) else pieces.firstOrNull { !passed(it) }
-            if (next == null && percent >= PASS_MARK) {
-                val stars = stars(pieces.sumOf { progress.best(it) ?: 0 } / pieces.size)
+            if (next == null && playedIn == Mode.PERFORM && percent >= PASS_MARK) {
+                val stars = stars(pieces.sumOf { progress.best(it, Mode.PERFORM) ?: 0 } / pieces.size)
                 val first = store.passLesson(id, lesson, stars, LESSON_XP)
                 progress = store.progress(id)
                 return Screen.LessonDone(lesson, stars, earned + if (first) LESSON_XP else 0)
             }
         }
-        return Screen.Results(piece, title(piece), lesson, percent, before, earned, next)
+        val nowPerform = lesson != null && playedIn == Mode.LEARN && passed(piece, Mode.LEARN) && !passed(piece)
+        return Screen.Results(piece, title(piece), lesson, percent, before, earned, next, playedIn, nowPerform)
     }
 
     /** Puts [screen] in place of the current one, so going back skips it. */

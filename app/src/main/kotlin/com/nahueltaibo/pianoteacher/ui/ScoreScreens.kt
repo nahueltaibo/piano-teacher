@@ -39,6 +39,7 @@ import com.nahueltaibo.pianoteacher.data.DAILY_MINUTES
 import com.nahueltaibo.pianoteacher.data.Play
 import com.nahueltaibo.pianoteacher.data.stars
 import com.nahueltaibo.pianoteacher.listen.Piano
+import com.nahueltaibo.pianoteacher.play.Mode
 import java.time.DayOfWeek
 import java.time.format.TextStyle as DayStyle
 import java.time.temporal.TemporalAdjusters
@@ -57,15 +58,24 @@ fun ResultsScreen(app: AppState, r: Screen.Results) = Column(
             r.percent > r.before -> "$name. Your best yet, up from ${r.before}%."
             else -> "$name. Your best is ${r.before}%."
         }
-        Txt(if (r.lesson != null && r.next == null && r.percent < PASS_MARK && (r.before ?: 0) < PASS_MARK) "$compared Get $PASS_MARK% to go on." else compared, pick(20, 16), align = TextAlign.Center)
+        val goal = when {
+            r.nowPerform -> " Now get $PASS_MARK% in Perform to go on."
+            r.lesson == null || r.next != null || maxOf(r.percent, r.before ?: 0) >= PASS_MARK -> ""
+            r.mode == Mode.LEARN -> " Get $PASS_MARK%, then play it in Perform."
+            else -> " Get $PASS_MARK% in Perform to go on."
+        }
+        Txt(compared + goal, pick(20, 16), align = TextAlign.Center)
         Txt("+${r.xp} XP", pick(20, 16), weight = 600)
     }
     Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
         val height = pick(58, 48); val size = pick(20, 16)
-        fun again() = app.replace(Screen.Player(r.piece, r.lesson))
+        fun again(mode: Mode = r.mode) = app.replace(Screen.Player(r.piece, r.lesson, mode))
         val next = r.next
         if (next != null) {
             Btn("Next", height = height, size = size, fill = Green, color = White) { app.replace(Screen.Player(next, r.lesson)) }
+            Btn("Play it again", height = height, size = size) { again() }
+        } else if (r.nowPerform) {
+            Btn("Play it in Perform", height = height, size = size, fill = Green, color = White) { again(Mode.PERFORM) }
             Btn("Play it again", height = height, size = size) { again() }
         } else if (app.has(r.piece)) Btn("Play it again", height = height, size = size, fill = Green, color = White) { again() }
         if (r.lesson != null) Btn("Back to lessons", height = height, size = size) { app.tab(Screen.Lessons) }

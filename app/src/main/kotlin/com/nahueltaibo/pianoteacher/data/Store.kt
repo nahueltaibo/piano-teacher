@@ -21,7 +21,9 @@ data class Progress(
     val seconds: Map<LocalDate, Int> = emptyMap(), val plays: List<Play> = emptyList(),
 ) {
     private val bests = plays.groupBy { it.piece }.mapValues { e -> e.value.maxOf { it.percent } }
+    private val bestsIn = plays.groupBy { it.piece to it.mode }.mapValues { e -> e.value.maxOf { it.percent } }
     fun best(piece: PieceRef) = bests[piece]
+    fun best(piece: PieceRef, mode: Mode) = bestsIn[piece to mode]
     fun minutes(day: LocalDate) = (seconds[day] ?: 0) / 60
     fun daysPlayed() = seconds.filterValues { it >= 60 }.keys
 }
